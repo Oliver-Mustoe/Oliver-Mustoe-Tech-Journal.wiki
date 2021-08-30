@@ -18,4 +18,4 @@ In "VM Hardware" I looked in the dropdown section for the Network adapters and f
 After checking that the interfaces were assigned in the same order as they appear in the VMWare configuration I set the interface IP Address selecting the option 2.  
 I then selected 1 to pick the WAN interface, I then used the following steps:  
 * 
-**After these two steps you should complete the Windows setup here: [[Windows Setup]]**
+**After these two steps you should complete the Windows setup here: [[Windows 10 workstation setup]]**
