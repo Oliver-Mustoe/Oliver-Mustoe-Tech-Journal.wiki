@@ -5,3 +5,7 @@ First I made sure that the PfSense firewall had the correct settings in its "VM 
 
 ![pre-setup-picture1](https://user-images.githubusercontent.com/71083461/131391143-3f86a77c-b4e6-479b-8f54-60c7fa92dd20.PNG)  
 
+## Setup
+### Step 1: Interfaces
+As a precautionary step first double check that the interfaces are assigne in the same order as they appear in the VMWare configuration, WAN with the first interface and LAN in the second. To skip this step click here [here](#step-2:-set-interface-IP)
+### Step 2: Set interface IP
