@@ -24,4 +24,4 @@ I then setup the network configuration with the following steps:
 
 ![Windows 10 workstation setup-pic1](https://user-images.githubusercontent.com/71083461/131420118-abe2d017-72de-4c13-a075-8c66b6fa0be2.PNG)  
 
-This setup is now done, continue with [[Fire Wall setup]]
+With this setup done I continued with [[Fire Wall setup]]
