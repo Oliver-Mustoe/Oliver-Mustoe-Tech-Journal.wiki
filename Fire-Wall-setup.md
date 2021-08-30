@@ -10,8 +10,8 @@ First I made sure that the PfSense firewall had the correct settings in its "VM 
 As a precautionary step I first double checked that the interfaces were assigned in the same order as they appear in the VMWare configuration, WAN with the first interface and LAN in the second.
 
 In "VM Hardware" I looked in the dropdown section for the Network adapters and found the MAC address assigned to the ports. After recording these I went into the Firewall's console and Entered the option 1 to assign the interfaces.
-*em0 assigns to Network adapter 1's MAC address
-*em1 assigns to Network adapter 2's MAC address
+* em0 assigns to Network adapter 1's MAC address
+* em1 assigns to Network adapter 2's MAC address
 
 **Do not configure the VLANs, and if prompted for optional interface select "ENTER"**
 ### Step 2: Set interface IP
