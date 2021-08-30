@@ -15,3 +15,6 @@ In "VM Hardware" I looked in the dropdown section for the Network adapters and f
 
 **Do not configure the VLANs, and if prompted for optional interface select "ENTER"**
 ### Step 2: Set interface IP
+After checking that the interfaces were assigned in the same order as they appear in the VMWare configuration I set the interface IP Address selecting the option 2.  
+I then selected 1 to pick the WAN interface, I then used the following steps:  
+* 
