@@ -12,7 +12,7 @@ Open file explorer
 4.  then change the name too wks01-firstname, so for me it was wks01-Oliver 
 5.  Apply, Ok, and press restart now  
 
-I also setup my own user account, different from _champuser_ [here](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit) and **REMEBER THE PASSWORD**  
+I also setup my own user account, different from _champuser_, instructions [here](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit) and **REMEBER THE PASSWORD**  
 
 I then setup the network configuration with the following steps:
 1. Enter "Control Panel into search"
