@@ -6,7 +6,7 @@ In this Lab we took our first steps to building a small enterprise network
 # Setup notes
 [[Fire Wall setup]]  
 [[Windows 10 workstation setup]]
-#3 Expanded Ideas
-*
-*
-*
+# 3 Expanded Ideas
+* 
+* 
+* 
