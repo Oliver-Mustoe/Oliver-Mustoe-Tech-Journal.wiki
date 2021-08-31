@@ -39,4 +39,4 @@ I then click on the "System" dropdown and selected "General Setup" and filled in
 
 I then clicked on the "Interfaces" dropdown and selected "WAN" and Uncheck RFC1918 Networks:  Uncheck "Block private networks from entering via WAN", It second from the bottom.  
 
-I then clicked on the "System" dropdown and selected User Manager where I set a root password. **REMEBER THIS**
+I then clicked on the "System" dropdown and selected "User Manager" where I set a root password. **REMEBER THIS**
