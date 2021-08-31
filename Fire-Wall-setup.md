@@ -27,4 +27,15 @@ Select no for DHCP
 6. Do not revert to HTTP  
 
 
-**After these two steps you should complete the Windows setup here: [[Windows 10 workstation setup]]**
+**After these two steps I completed the Windows setup: [[Windows 10 workstation setup]]**  
+
+After setting up the Windows Workstation I used Internet explorer and searched up "10.0.5.2" and bypassed the certificate warning: Click "More information" > Click "Go on the webpage"  
+
+I then signed in with the account [here](https://champlain.instructure.com/courses/1706798/pages/vcenter-vms-default-password?module_item_id=83128207) and skipped the initial setup wizard **BUT left the setting to override the DNS server on PPP/WAN checked** by pressing on the pfsense logo.  
+
+I then click on the "System" dropdown and selected "General Setup" and filled in the following information:
+* Hostname: fw1-yourname
+* Domain: yourname.local
+* Primary DNS: 8.8.8.8
+I then clicked on the "Interfaces" dropdown and selected "WAN" and Uncheck RFC1918 Networks:  Uncheck "Block private networks from entering via WAN", It second from the bottom.  
+I then clicked on the "System" dropdown and selected User Manager where I set a root password. **REMEBER THIS**
