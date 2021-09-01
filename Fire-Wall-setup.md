@@ -15,15 +15,15 @@ In "VM Hardware" I looked in the dropdown section for the Network adapters and f
 **Do not configure the VLANs, and if prompted for optional interface select "ENTER"**
 ### Step 2: Set interface IP
 After checking that the interfaces were assigned in the same order as they appear in the VMWare configuration I set the interface IP Address selecting the option 2.  
-**In the instructions it says to config the WAN interface, ignore this as it is already set**  
-I then selected option 2, the LAN interface - em1, and followed the following steps:  
-Select no for DHCP 
-1. Input the LAN IP address as 10.0.5.2 
-2. Use a 24 bit subnet mask 
-3. Leave the upstream gateway blank 
-4. Leave IPv6 config blank 
-5. Do not enable LAN DHCP server 
-6. Do not revert to HTTP  
+**In the instructions it says to config the WAN interface, ignore this as it is already set, if you must set it though: enable DHCP > select no on everything else/press ENTER to skip**  
+I selected option 2, the LAN interface - em1, and followed the following steps:  
+1. Select no for DHCP 
+2. Input the LAN IP address as 10.0.5.2 
+3. Use a 24 bit subnet mask 
+4. Leave the upstream gateway blank 
+5. Leave IPv6 config blank 
+6. Do not enable LAN DHCP server 
+7. Do not revert to HTTP  
 
 
 **After these two steps I completed the Windows setup: [[Windows 10 workstation setup]]**  
