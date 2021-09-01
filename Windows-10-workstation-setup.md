@@ -5,12 +5,12 @@ First I checked the "VM Hardware" of the VM to set the Network adapter 1 to LAN,
 To login I used the default _champuser_ account, find login info [here](https://champlain.instructure.com/courses/1706798/pages/vcenter-vms-default-password?module_item_id=83128207)
 
 Then I set the computers name with the following steps **(REQUIRES A RESTART)**:
-Open file explorer 
-1.  Right click on "This PC" and select properties 
-2.  Click "Advanced system settings" 
-3.  Click "Computer Name" then Change in the lower left 
-4.  then change the name too wks01-firstname, so for me it was wks01-Oliver 
-5.  Apply, Ok, and press restart now  
+1. Open file explorer 
+2. Right click on "This PC" and select properties 
+3. Click "Advanced system settings" 
+4. Click "Computer Name" then Change in the lower left 
+5. then change the name too wks01-firstname, so for me it was wks01-Oliver 
+6. Apply, Ok, and press restart now  
 
 I also setup my own user account, different from _champuser_, instructions [here](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit) and **REMEBER THE PASSWORD**  
 
