@@ -30,7 +30,7 @@ I selected option 2, the LAN interface - em1, and followed the following steps:
 
 After setting up the Windows Workstation I used Internet explorer and searched up "10.0.5.2" and bypassed the certificate warning: Click "More information" > Click "Go on the webpage"  
 
-I then signed in with the account [here](https://champlain.instructure.com/courses/1706798/pages/vcenter-vms-default-password?module_item_id=83128207) and skipped the initial setup wizard **BUT left the setting to override the DNS server on PPP/WAN checked** by pressing on the pfsense logo.  
+I then signed in with the account [here](https://champlain.instructure.com/courses/1706798/pages/vcenter-vms-default-password?module_item_id=83128207) and skipped the initial setup wizard **(BUT not before leaving the setting to override the DNS server on PPP/WAN checked)** by pressing on the pfsense logo.  
 
 I then click on the "System" dropdown and selected "General Setup" and filled in the following information:
 * Hostname: fw1-yourname
