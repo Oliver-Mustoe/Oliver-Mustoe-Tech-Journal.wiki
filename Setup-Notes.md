@@ -107,16 +107,12 @@ In this section I will detail how I added WKS01 to my new domain.
 **ANYTIME A NEW SYSTEM JOINS A DOMAIN IT MUST REFER TO THE DOMAIN'S DNS SERVER DESCRIBED IN THIS SECTION**  
 
 ### Notes
-First I went to where I setup the Windows machines initial IPv4 information, refer to [[Windows 10 workstation setup]] or idoc's guide [here](https://idoc.vsb.cz/xwiki/bin/view/tuonet/sit-nastaveni/tcp-ip/tcp-ip-win10/?language=en) if needed.
+First I went to where I setup the Windows machines initial IPv4 information, refer to earlier sections, [[Windows 10 workstation setup]], or idoc's guide [here](https://idoc.vsb.cz/xwiki/bin/view/tuonet/sit-nastaveni/tcp-ip/tcp-ip-win10/?language=en) if needed.  
 
+In here I set the DNS to "10.0.5.5" then clicked ok, to test this is working I pinginged firstname.local in powershell and it worked.  
 
+In the same section I set the Windows workstations name, refer to [[Windows 10 workstation setup]], I changed "Member of" to domain, then set the domain to firstname.local.  
 
+This will come with a prompt to login, where I used the adm accounts logon info created in above sections, After this restart.  
 
-
-
-
-
-
-
-
-To find the Active Directories domain, look under control panel > systme and security > System
+**From now on, on the Windows workstation, login with one of the two domain accounts made above depending on priviledge needs***
