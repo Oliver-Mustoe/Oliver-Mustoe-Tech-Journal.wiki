@@ -4,6 +4,7 @@ You should have completed "[[SYS255-Entry for: Lab 01   Virtual Firewall and Win
 
 # Setup notes
 This list is meant to be followed top to bottom or all the notes can be access on one page on number 0:  
+
 0. [[Setup Notes]]
 1. [[Server 2019]]
 2. [[Host and Network Configuration]]
