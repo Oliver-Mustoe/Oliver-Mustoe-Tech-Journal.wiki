@@ -48,6 +48,21 @@ In "Server Roles" when a list of check boxs appears I selected "Active Directory
 # Promotion
 This section will detail the steps I took to setup the server as the primary domain controller for my domain (firstname.local).
 
+### Notes
+
+After installation I clicked the link "Promote this server to a domain controller".  
+
+Firstly I clicked the "Add new forest" deployment operation and named the root domain "firstname.local". I then entered a DSRM password, **REMEBER THIS** as it is used to recover the directory in case of error.
+
+### DNS Error
+A DNS error may be shown during installation, as this is a internal domain I did not change anything.
+
+After installation and a reboot, I logged back in as the Domain admin not the local admin
+
+# DNS
+This section will detail the steps I took to setup DNS functionality
+
+### Notes
 
 
 
