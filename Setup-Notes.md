@@ -14,3 +14,9 @@ Need to go into both ad and fw forward lookups and uncheck then check update the
 ### Notes
 
 Anytime you have a new system that needs to join the domain, it needs to refer to the domain’s DNS server.  This concept may trip you up in follow on assessments if you neglect this
+
+# Joining WKS01 to your new domain
+
+### Notes
+
+To find the Active Directories domain, look under control panel > systme and security > System
