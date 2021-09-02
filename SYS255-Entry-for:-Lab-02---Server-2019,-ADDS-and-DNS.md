@@ -10,3 +10,4 @@ As the setup is quite uniform, it is contained all on 1 page:
 # Terms
 * Active Directory - 
 * DNS - 
+* Port 22 - 
