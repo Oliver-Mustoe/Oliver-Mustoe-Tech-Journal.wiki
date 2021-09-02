@@ -10,10 +10,12 @@ I then stared the VM via "Launch Remote Console" **(The VM will prompt you to pr
 
 # Host and Network Configuration
 This section will detail the steps I took to configure the server
-### Notes
-When I launch the VM this comes up automatically, but incase it doesn't search for "Server Manager" in the search bar.  
 
-Go to Local Server Manager, left selection bar, and set the following:  
+### Notes
+
+When I launch the VM Server Manager this comes up automatically, but incase it doesn't search for "Server Manager" in the search bar.  
+
+I went to Local Server Manager, left selection bar, and set the following:  
 
 **To access this click near "Ethernet0" in properties or paste "Control Panel\Network and Internet\Network Connections" into the address bar in control panel > Right click ethernet > properties **
 
@@ -25,9 +27,37 @@ Go to Local Server Manager, left selection bar, and set the following:
 * Time should be set to UTC-5:00 Eastern Time (US & Canada)
 * Computer name:  ad01-yourname (make sure you get this right).  
 
-**Double check these as it is easy to mistype** After all this reboot and the config should look like this:  
+**Double check these as it is easy to mistype** after all this I rebooted and the config should looked like this:  
 
 ![git-1](https://user-images.githubusercontent.com/71083461/131899320-81558239-0372-4582-a59c-92ea60e841d1.PNG)  
+
+### Check-1
+At this point I check that I was on the right track with the commands:  
+* whoami
+* ping google.com
+And everything worked as it should
+
+# Installing the ADDS Role
+This section will detail the steps I took to setup ADDS Roles
+
+### Notes
+From Server Manager I went to the top right to the "Manage" dropdown menu and selected "Add Roles and Features". **Many settings in this setup are default so take your time and if it is not mentioned leave it as is and press next.**  
+
+In "Server Roles" when a list of check boxs appears I selected "Active Directory Domain Services" and when it asks to "Add Features" **(MAKE SURE MANAGEMENT TOOLS IS CHECKED)** I clicked it. I then clicked the restart server option and selected yes on the confirmation, then selected yes at the "restart now" option.
+
+# Promotion
+This section will detail the steps I took to setup the server as the primary domain controller for my domain (firstname.local).
+
+
+
+
+
+
+
+
+
+
+
 
 
 
