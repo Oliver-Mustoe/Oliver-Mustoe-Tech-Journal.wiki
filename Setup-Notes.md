@@ -27,7 +27,8 @@ Go to Local Server Manager, left selection bar, and set the following:
 
 **Double check these as it is easy to mistype** After all this reboot and the config should look like this:  
 
-()
+![git-1](https://user-images.githubusercontent.com/71083461/131899320-81558239-0372-4582-a59c-92ea60e841d1.PNG)  
+
 
 
 
