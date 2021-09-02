@@ -15,7 +15,7 @@ Then I set the computers name with the following steps **(REQUIRES A RESTART)**:
 I also setup my own user account, different from _champuser_, instructions [here](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit) and **REMEBER THE PASSWORD**  
 
 I then setup the network configuration with the following steps:
-1. Enter "Control Panel into search"
+1. Enter "Control Panel"
 2. Click "Network and internet"
 3. Click "Network and Sharing center"
 4. Click on the internet adapter, located usually near the mid left and will be called something like "Ethernet01" or "Wi-Fi(Wi-Fi name)"
