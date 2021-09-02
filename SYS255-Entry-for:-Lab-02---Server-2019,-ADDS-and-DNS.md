@@ -1,0 +1,1 @@
+To send ctrl-alt-delete to only virtual machine use ctrl-alt-insert
