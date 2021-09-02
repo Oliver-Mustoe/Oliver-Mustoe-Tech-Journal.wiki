@@ -8,3 +8,4 @@ I then stared the VM via "Launch Remote Console" **(The VM will prompt you to pr
 
 # Reverse DNS
 Need to go into both ad and fw forward lookups and uncheck then check update then apply
+
