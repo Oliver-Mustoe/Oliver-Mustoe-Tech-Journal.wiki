@@ -107,7 +107,7 @@ In this section I will detail how I added WKS01 to my new domain.
 **ANYTIME A NEW SYSTEM JOINS A DOMAIN IT MUST REFER TO THE DOMAIN'S DNS SERVER DESCRIBED IN THIS SECTION**  
 
 ### Notes
-
+First I went to where I setup the Windows machines initial IPv4 information, refer to [[Windows 10 workstation setup]] if needed.
 
 
 
