@@ -1,6 +1,6 @@
 This page will detail all the steps I took in Lab-2
 # Server 2019
-This section will detail the steps I took to setup the Active Directory VM
+In this section I detail the steps I took to setup the Active Directory VM
 ### Notes
 First I edited the virtual machines properties in "VM Hardware" and adjusted the Network adapter 1 to have "DNES-255-LAN-oliver.mustoe" selected.  
 I then stared the VM via "Launch Remote Console" **(The VM will prompt you to press ctrl-alt-delete, use ctrl-alt-insert instead for VMware)** and then proceded with the setup of the VM with default setting except for:  
@@ -38,7 +38,7 @@ At this point I check that I was on the right track with the commands:
 And everything worked as it should
 
 # Installing the ADDS Role
-This section will detail the steps I took to setup ADDS Roles
+In this section I detail the steps I took to setup ADDS Roles
 
 ### Notes
 From Server Manager I went to the top right to the "Manage" dropdown menu and selected "Add Roles and Features". **Many settings in this setup are default so take your time and if it is not mentioned leave it as is and press next.**  
@@ -46,7 +46,7 @@ From Server Manager I went to the top right to the "Manage" dropdown menu and se
 In "Server Roles" when a list of check boxs appears I selected "Active Directory Domain Services" and when it asks to "Add Features" **(MAKE SURE MANAGEMENT TOOLS IS CHECKED)** I clicked it. I then clicked the restart server option and selected yes on the confirmation, then selected yes at the "restart now" option.
 
 # Promotion
-This section will detail the steps I took to setup the server as the primary domain controller for my domain (firstname.local).
+In this section I detail the steps I took to setup the server as the primary domain controller for my domain (firstname.local).
 
 ### Notes
 
@@ -60,37 +60,63 @@ A DNS error may be shown during installation, as this is a internal domain I did
 After installation and a reboot, I logged back in as the Domain admin not the local admin
 
 # DNS
-This section will detail the steps I took to setup DNS functionality
+In this section I detail the steps I took to setup DNS functionality
 
 ### Notes
 
 From the Server manager I went to the DNS section in the left sidebar > Right clicked the only server in the "Server" tab > from the dropdown select "DNS Manager" (towards the bottom).  
 
-In the "Forward Lookup Zones" section > firstname.local section I checked for a entry for ad01.firstname, which there was one, then I right clicked on firstname.local and from the dropdown menu selected "New Host". 
+### Forward DNS
 
+In the "Forward Lookup Zones" section > firstname.local section I checked for a entry for ad01.firstname, which there was one, then I right clicked on firstname.local and from the dropdown menu selected "New Host". I then filled out the following info:  
 
+![git-2](https://user-images.githubusercontent.com/71083461/131925993-7b2141fc-ac43-4462-af58-e64d6f2778c1.PNG)  
 
+This will provide an error, but that will be fixed in the next sub-section
 
+### Reverse DNS
+Next I right clicked on "Reverse Lookup Zones" and selected the first option to create a new zone. In the setup wizard I would fill in "10.0.5" in the network ID section. Then I went back to fw01-firstname and ad01-firstname and:  
+* Unchecked update
+* Apply
+* Check update
+* Apply
 
+To check this worked I looked in kept expanding the reverse lookup zones section till I found an entry for fw01 and ad01.
 
-
-
-
-
-
-
-
-# Reverse DNS
-Need to go into both ad and fw forward lookups and uncheck then check update then apply
-
-# Create Named Domain Users on ad01
+# Creating Named Domain Users
+In this section I detail how I created named domain users on ad01, creating a named domain admin and a named non-priviledged user account.  
+** *REMEMBER ALL PASSWORDS* **
 
 ### Notes
+In server manager I selected "AD DS" in the left sidebar and right clicked the only server in the servers tab and selected "Active Directory Users and Computers". I right clicked the "Users" folder and selected "New" > "User".  
 
-Anytime you have a new system that needs to join the domain, it needs to refer to the domain’s DNS server.  This concept may trip you up in follow on assessments if you neglect this
+I then configured the Admin user with my first and last name **BUT** I added (adm) to the end in the full name category.  
+
+In user logon name I filled it out with "first.lastname-adm". I continued with the wizard and gave it a password while unselecting the option to make the user have to remake password at login.  
+
+I would make a second user with the same information **EXCEPT** not including "adm" anywhere and a different password.  
+
+I then added the "adm" account to Domain Admins by:  
+1. Right clicking the account
+2. Clicking "Add to a group"
+3. Then adding "Domain Admins" to the write in section, then clicking ok.  
 
 # Joining WKS01 to your new domain
+In this section I will detail how I added WKS01 to my new domain.
+
+**ANYTIME A NEW SYSTEM JOINS A DOMAIN IT MUST REFER TO THE DOMAIN'S DNS SERVER DESCRIBED IN THIS SECTION**  
 
 ### Notes
+
+
+
+
+
+
+
+
+
+
+
 
 To find the Active Directories domain, look under control panel > systme and security > System
