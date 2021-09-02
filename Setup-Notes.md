@@ -9,3 +9,8 @@ I then stared the VM via "Launch Remote Console" **(The VM will prompt you to pr
 # Reverse DNS
 Need to go into both ad and fw forward lookups and uncheck then check update then apply
 
+# Create Named Domain Users on ad01
+
+### Notes
+
+Anytime you have a new system that needs to join the domain, it needs to refer to the domain’s DNS server.  This concept may trip you up in follow on assessments if you neglect this
