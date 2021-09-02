@@ -64,7 +64,9 @@ This section will detail the steps I took to setup DNS functionality
 
 ### Notes
 
+From the Server manager I went to the DNS section in the left sidebar > Right clicked the only server in the "Server" tab > from the dropdown select "DNS Manager" (towards the bottom).  
 
+In the "Forward Lookup Zones" section > firstname.local section I checked for a entry for ad01.firstname, which there was one, then I right clicked on firstname.local and from the dropdown menu selected "New Host". 
 
 
 
