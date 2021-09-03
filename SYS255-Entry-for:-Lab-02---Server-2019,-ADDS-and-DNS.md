@@ -8,7 +8,7 @@ As the setup is quite uniform, it is contained all on 1 page:
 [[Setup Notes]]
 
 # Terms
-* Active Directory - Active Directory Domain Services (AD DS) give a way of storying hierarchical structure information about objects on the network, also known as a directory, thereby making this information available to network admins/users. Active Directory is essentially a directory of directories. Some of the terms associated with Active Directory are:   
+Active Directory - Active Directory Domain Services (AD DS) give a way of storying hierarchical structure information about objects on the network, also known as a directory, thereby making this information available to network admins/users. Active Directory is essentially a directory of directories. Some of the terms associated with Active Directory are:   
 
 * The schema - defines the classes of attributes and objects that are contained in the directory, limits instances of the objects, and formats names
 
@@ -20,5 +20,5 @@ As the setup is quite uniform, it is contained all on 1 page:
 
 **(SOURCE: https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview)**
 
-* DNS - 
-* A number related tech-Port 22 - 
+DNS - 
+A number related tech-Port 22 - 
