@@ -73,7 +73,7 @@ In the "Forward Lookup Zones" section > firstname.local section I checked for a 
 
 ![git-2](https://user-images.githubusercontent.com/71083461/131925993-7b2141fc-ac43-4462-af58-e64d6f2778c1.PNG)  
 
-This will provide an error, but that will be fixed in the next sub-section
+This will provide an error, click ok, that will be fixed in the next sub-section
 
 ### Reverse DNS
 Next I right clicked on "Reverse Lookup Zones" and selected the first option to create a new zone. In the setup wizard I would fill in "10.0.5" in the network ID section. Then I went back to fw01-firstname and ad01-firstname and:  
