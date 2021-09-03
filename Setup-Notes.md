@@ -34,7 +34,8 @@ I went to Local Server Manager, left selection bar, and set the following:
 ### Check-1
 At this point I check that I was on the right track with the commands:  
 * whoami
-* ping google.com
+* ping google.com  
+
 And everything worked as it should
 
 # Installing the ADDS Role
