@@ -31,6 +31,6 @@ DNS also has several important core features:
 
 **(SOURCE: https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/plan/reviewing-dns-concepts)**  
 
-A number related tech-Port 22 - Port 22 is the port used for Secure Shell (SSH) communcation, for example it can allow remote admin access to a VM. This traffic is almost always encrypted and requires password authentication. It is a TCP protocol.  
+A number related tech-Port 22 - Port 22 is the port used for Secure Shell (SSH) communication, for example it can allow a remote admin access to a VM. This traffic is almost always encrypted and requires password authentication. It is a TCP protocol.  
 
 **(SOURCES: https://www.ibm.com/docs/en/storediq/7.6.0?topic=requirements-default-open-ports)**
