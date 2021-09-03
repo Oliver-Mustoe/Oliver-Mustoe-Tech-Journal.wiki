@@ -20,7 +20,7 @@ Active Directory - Active Directory Domain Services (AD DS) give a way of storyi
 
 **(SOURCE: https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview)**
 
-DNS - Domain Name System (DNS) is a database that is distributed representing a namespace. This namespace will contain all the information that a client would need to look up any name. Meaning that any DNS server will be able to answers queries about names stored within its namespace. Microsoft notes that a DNS server can answer queries in one of the following way:
+DNS - Domain Name System (DNS) is a database that is distributed representing a namespace. This namespace will contain all the information that a client would need to look up any name. Meaning that any DNS server will be able to answer queries about names stored within its namespace. Microsoft notes that a DNS server can answer queries in one of the following way:
 >1. If the answer is in its cache, it answers the query from the cache.
 >2. If the answer is in a zone hosted by the DNS server, it answers the query from its zone. A zone is a portion of the DNS tree stored on a DNS server. When a DNS server hosts a zone, it is authoritative for the names in that zone (that is, the DNS server can answer queries for any name in the zone). For example, a server hosting the zone contoso.com can answer queries for any name in contoso.com.
 >3. If the server cannot answer the query from its cache or zones, it queries other servers for the answer.  
