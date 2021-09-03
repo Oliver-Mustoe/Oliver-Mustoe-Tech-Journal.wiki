@@ -82,10 +82,10 @@ Next I right clicked on "Reverse Lookup Zones" and selected the first option to 
 * Check update
 * Apply
 
-To check this worked I looked in kept expanding the reverse lookup zones section till I found an entry for fw01 and ad01.
+To check this worked I kept expanding the reverse lookup zones section till I found an entry for fw01 and ad01.
 
 # Creating Named Domain Users
-In this section I detail how I created named domain users on ad01, creating a named domain admin and a named non-priviledged user account.  
+In this section I detail how I created 2 named domain users on ad01, a named domain admin and a named non-priviledged user account.  
 ** *REMEMBER ALL PASSWORDS* **
 
 ### Notes
@@ -97,10 +97,10 @@ In user logon name I filled it out with "first.lastname-adm". I continued with t
 
 I would make a second user with the same information **EXCEPT** not including "adm" anywhere and a different password.  
 
-I then added the "adm" account to Domain Admins by:  
+I then added the "adm" account, found by expanding users and looking in the name section, to Domain Admins by:  
 1. Right clicking the account
 2. Clicking "Add to a group"
-3. Then adding "Domain Admins" to the write in section, then clicking ok.  
+3. Then adding "Domain Admins" to the write in section, bottom text box, then clicking ok.  
 
 # Joining WKS01 to your new domain
 In this section I will detail how I added WKS01 to my new domain.
@@ -110,10 +110,10 @@ In this section I will detail how I added WKS01 to my new domain.
 ### Notes
 First I went to where I setup the Windows machines initial IPv4 information, refer to earlier sections, [[Windows 10 workstation setup]], or idoc's guide [here](https://idoc.vsb.cz/xwiki/bin/view/tuonet/sit-nastaveni/tcp-ip/tcp-ip-win10/?language=en) if needed.  
 
-In here I set the DNS to "10.0.5.5" then clicked ok, to test this is working I pinginged firstname.local in powershell and it worked.  
+In here I set the DNS to "10.0.5.5" then clicked ok, to test this is working I pinged firstname.local in powershell and it worked.  
 
 In the same section I set the Windows workstations name, refer to [[Windows 10 workstation setup]], I changed "Member of" to domain, then set the domain to firstname.local.  
 
-This will come with a prompt to login, where I used the adm accounts logon info created in above sections, After this restart.  
+This will come with a prompt to login, where I used the adm accounts logon info created in above sections to login, after this I restarted.  
 
 **From now on, on the Windows workstation, login with one of the two domain accounts made above depending on priviledge needs***
