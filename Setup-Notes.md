@@ -51,7 +51,7 @@ In this section I detail the steps I took to setup the server as the primary dom
 
 ### Notes
 
-After installation I clicked the link "Promote this server to a domain controller".  
+After the installation above I clicked the link "Promote this server to a domain controller".  
 
 Firstly I clicked the "Add new forest" deployment operation and named the root domain "firstname.local". I then entered a DSRM password, **REMEBER THIS** as it is used to recover the directory in case of error.
 
