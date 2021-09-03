@@ -86,7 +86,7 @@ To check this worked I kept expanding the reverse lookup zones section till I fo
 
 # Creating Named Domain Users
 In this section I detail how I created 2 named domain users on ad01, a named domain admin and a named non-priviledged user account.  
-** *REMEMBER ALL PASSWORDS* **
+**REMEMBER ALL PASSWORDS**
 
 ### Notes
 In server manager I selected "AD DS" in the left sidebar and right clicked the only server in the servers tab and selected "Active Directory Users and Computers". I right clicked the "Users" folder and selected "New" > "User".  
