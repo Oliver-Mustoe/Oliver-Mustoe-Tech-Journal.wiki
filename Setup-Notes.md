@@ -58,7 +58,7 @@ Firstly I clicked the "Add new forest" deployment operation and named the root d
 ### DNS Error
 A DNS error may be shown during installation, as this is a internal domain I did not change anything.
 
-After installation and a reboot, I logged back in as the Domain admin not the local admin using the Admin password set above.
+After installation and a reboot, I logged back in as the Domain admin not the local admin
 
 # DNS
 In this section I detail the steps I took to setup DNS functionality
