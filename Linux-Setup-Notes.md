@@ -7,18 +7,18 @@ From here I went:
 1. Edit a connection
 2. Pressed "Enter" on the first option
 3. Then I set the information as follows  
-* Set "IPv4 CONFIGURATION" to "Manual" from "Automatic" by clicking on "Automatic" and scrolling to "Manuel"
-* IP Address and Netmask 10.0.5.3/24
-* Gateway 10.0.5.2
-* DNS 10.0.5.5
-* Search Domain firstname.local
-* Hostname dhcp01-yourname
+* Set "IPv4 CONFIGURATION" to "Manual" from "Automatic" by pressing enter on "Automatic" and scrolling to "Manuel"
+* IP Address and Netmask - 10.0.5.3/24, should be entered in exactly like this
+* Gateway - 10.0.5.2
+* DNS - 10.0.5.5
+* Search Domain - firstname.local
+* Hostname - dhcp01-yourname
 
 (Visual of information above)  
 
 ![git-1](https://user-images.githubusercontent.com/71083461/132244739-d39ebe6e-cfb5-423a-938f-40684e5ee4ba.PNG)  
 
-After this I backed out to the same page "edit connection" was on and clicked "Set system hostname" where I set it to dhcp01-firstname > clicked ok > then exit.  
+After this I backed out to the same page "edit connection" was on and clicked "Set system hostname" where I set it to dhcp01-firstname > pressed ok > then exit.  
 
 I also used the command "clear" to get rid of the blue screen.  
 
@@ -26,7 +26,7 @@ Then I created a new name user and added them to the wheel group (Local admin on
 "useradd -mk /etc/skel -s /bin/bash -d /home/username -G wheel username"  
 
 Command breakdown:
-* useradd  adds new user to system
+* useradd  - adds new user to system
 * -mk /etc/skel - copies the contents of /etc/skel to the new user, /etc/skel provides the settings/config a new user would need  
 **Source:** https://sauravomar01.medium.com/etc-skel-directory-in-linux-dcefc0278f49#:~:text=The%20%2Fetc%2Fskel%20directory%20contains,same%20intial%20settings%20and%20environment.
 * -s /bin/bash - The shell for the new user, equivalent to cmd on Windows
@@ -34,8 +34,7 @@ Command breakdown:
 * -G wheel - Adds the new user to the group "wheel", local admin, which gives them the privileges to use sudo
 * username - the username for the account
 
-Then I set a password for the new account with the command "passwd username", which then required me to enter/re-enter a password that would be used for that account.  
-
+Then I set a password for the new account with the command "passwd username", which then required me to enter/re-enter a password that would be used for that account. **REMEBER PASSWORD**  
 
 **MAKE SURE THAT ad01-firstname IS ON BEFORE PINGS**  
 
