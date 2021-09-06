@@ -7,6 +7,9 @@ As the setup is quite uniform, it is contained all on 1 page:
 [[Linux Setup Notes]]
 
 # Commands
-* df - 
-* free - 
-* w - 
+* df - This command reports the file systems usage of disk space
+**SOURCE:** https://man7.org/linux/man-pages/man1/df.1.html
+* free - This command displays how much of the memory is free/used
+**SOURCE:** https://man7.org/linux/man-pages/man1/free.1.html
+* w - This command shows who is currently logged into the system and what they are doing
+**SOURCE:** https://man7.org/linux/man-pages/man1/w.1.html
