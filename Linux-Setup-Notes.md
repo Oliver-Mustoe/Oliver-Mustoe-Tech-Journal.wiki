@@ -40,4 +40,4 @@ Then I set a password for the new account with the command "passwd username", wh
 
 to test that everything was working I preformed pings to google.com, ad01 with the command "ad01-firstname", and fw01 with the command "fw01-firstname".  
 
-Using the information in the DNS section of the setup notes for [[SYS255-Entry for: Lab 02   Server 2019, ADDS and DNS]] I added an A, forward lookup, and an PTR, reverse lookup, record for dhcp01. **Note that a PTR record should show up for dhcp01 automatically by refreshing if the A record was setup correctly**
+Using the information in the DNS section of the setup notes for [[SYS255-Entry for: Lab 02   Server 2019, ADDS and DNS]] I added an A, forward lookup, and an PTR, reverse lookup, record for dhcp01. **Note that a PTR record should show up for dhcp01 automatically by refreshing if the A record was setup correctly.**
