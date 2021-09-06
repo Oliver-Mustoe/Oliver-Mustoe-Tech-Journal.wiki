@@ -12,7 +12,7 @@ From here I went:
 * Gateway - 10.0.5.2
 * DNS - 10.0.5.5
 * Search Domain - firstname.local
-* Hostname - dhcp01-yourname
+* Hostname - dhcp01-firstname
 
 (Visual of information above)  
 
