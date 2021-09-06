@@ -28,7 +28,7 @@ Then I created a new name user and added them to the wheel group (Local admin on
 Command breakdown:
 * useradd  adds new user to system
 * -mk /etc/skel - copies the contents of /etc/skel to the new user, /etc/skel provides the settings/config a new user would need  
-Source: https://sauravomar01.medium.com/etc-skel-directory-in-linux-dcefc0278f49#:~:text=The%20%2Fetc%2Fskel%20directory%20contains,same%20intial%20settings%20and%20environment.
+**Source:** https://sauravomar01.medium.com/etc-skel-directory-in-linux-dcefc0278f49#:~:text=The%20%2Fetc%2Fskel%20directory%20contains,same%20intial%20settings%20and%20environment.
 * -s /bin/bash - The shell for the new user, equivalent to cmd on Windows
 * -d /home/username - The home directory to be created for the new user
 * -G wheel - Adds the new user to the group "wheel", local admin, which gives them the privileges to use sudo
