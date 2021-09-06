@@ -22,10 +22,10 @@ After this I backed out to the same page "edit connection" was on and clicked "S
 
 I also used the command "clear" to get rid of the blue screen.  
 
-Then I created a new name user and added them to the wheel group (Local admin on CentOS) with the following command:  
+Then I created a new named user and added them to the wheel group (Local admin on CentOS) with the following command:  
 "useradd -mk /etc/skel -s /bin/bash -d /home/username -G wheel username"  
 
-Command breakdown:
+**Command breakdown:**
 * useradd  - adds new user to system
 * -mk /etc/skel - copies the contents of /etc/skel to the new user, /etc/skel provides the settings/config a new user would need  
 **Source:** https://sauravomar01.medium.com/etc-skel-directory-in-linux-dcefc0278f49#:~:text=The%20%2Fetc%2Fskel%20directory%20contains,same%20intial%20settings%20and%20environment.
@@ -38,6 +38,6 @@ Then I set a password for the new account with the command "passwd username", wh
 
 **MAKE SURE THAT ad01-firstname IS ON BEFORE PINGS**  
 
-to test that everything was working I preformed pings to google.com, ad01 with the command "ad01-firstname", fw01 with the command "fw01-firstname".  
+to test that everything was working I preformed pings to google.com, ad01 with the command "ad01-firstname", and fw01 with the command "fw01-firstname".  
 
-Using the information in the DNS section of the setup notes for [[SYS255-Entry for: Lab 02   Server 2019, ADDS and DNS]] I added a A, forward lookup, and a PTR, reverse lookup, record for dhcp01. **Note that a PTR record should show up for dhcp01 automatically by refreshing if the A record was setup correctly**
+Using the information in the DNS section of the setup notes for [[SYS255-Entry for: Lab 02   Server 2019, ADDS and DNS]] I added an A, forward lookup, and an PTR, reverse lookup, record for dhcp01. **Note that a PTR record should show up for dhcp01 automatically by refreshing if the A record was setup correctly**
