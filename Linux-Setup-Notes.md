@@ -16,5 +16,26 @@ From here I went:
 
 (Visual of information above)  
 
-![git-1](https://user-images.githubusercontent.com/71083461/132244739-d39ebe6e-cfb5-423a-938f-40684e5ee4ba.PNG)
+![git-1](https://user-images.githubusercontent.com/71083461/132244739-d39ebe6e-cfb5-423a-938f-40684e5ee4ba.PNG)  
 
+After this I backed out to the same page edit connection was on and clicked "Set system hostname" where I set it to dhcp01-firstname > clicked ok > then exit.  
+
+I also used the command "clear" to get rid of the blue screen.  
+
+Then I created a new name user and added them to the wheel group (Local admin on CentOS) with the following command:  
+"useradd -mk /etc/skel -s /bin/bash -d /home/username -G wheel username"  
+
+Command breakdown:
+* useradd  adds new user to system
+* -mk /etc/skel - copies the contents of /etc/skel to the new user, /etc/skel provides the settings/config a new user would need  
+Source: https://sauravomar01.medium.com/etc-skel-directory-in-linux-dcefc0278f49#:~:text=The%20%2Fetc%2Fskel%20directory%20contains,same%20intial%20settings%20and%20environment.
+* -s /bin/bash - The shell for the new user, equivalent to cmd on Windows
+* -d /home/username - The home directory to be created for the new user
+* -G wheel - Adds the new user to the group "wheel", local admin, which gives them the privileges to use sudo
+* username - the username for the account
+
+Then I set a password for the new account with the command "passwd username", which then required me to enter/re-enter a password that would be used for that account.  
+
+to test that everything was working I preformed pings to google.com, ad01 with the command "ad01-firstname", fw01 with the command "fw01-firstname".  
+
+Using the information in the DNS section of the setup notes for [[SYS255-Entry for: Lab 02   Server 2019, ADDS and DNS]] I added a A, forward lookup, and PTR, reverse lookup, record for dhcp01. **Note that a PTR record should show up for dhcp01 automatically by refreshing if the A record was setup correctly**
