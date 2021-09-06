@@ -7,7 +7,7 @@ From here I went:
 1. Edit a connection
 2. Pressed "Enter" on the first option
 3. Then I set the information as follows  
-* Set "IPv4 CONFIGURATION" to "Manual" from "Automatic" by pressing enter on "Automatic" and scrolling to "Manuel"
+* Set "IPv4 CONFIGURATION" to "Manual" from "Automatic" by pressing enter on "Automatic" and scrolling to "Manual"
 * IP Address and Netmask - 10.0.5.3/24, should be entered in exactly like this
 * Gateway - 10.0.5.2
 * DNS - 10.0.5.5
