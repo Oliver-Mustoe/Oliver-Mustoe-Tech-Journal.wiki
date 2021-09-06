@@ -7,3 +7,6 @@ As the setup is quite uniform, it is contained all on 1 page:
 [[Linux Setup Notes]]
 
 # Commands
+* df - 
+* free - 
+* w - 
