@@ -5,6 +5,6 @@ You should have completed "[[SYS255-Entry for: Lab 01   Virtual Firewall and Win
 # Setup notes
 As the setup is quite uniform, it is contained all on 1 page:  
 
-[[Setup Notes]]
+[[Linux Setup Notes]]
 
 # Terms
