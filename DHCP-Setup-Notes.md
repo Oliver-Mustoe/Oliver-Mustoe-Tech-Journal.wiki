@@ -9,7 +9,32 @@ Then I ssh'd into dhcp01-firstname by entering "dhcp01-firstname" into the field
 Here it asked me who to login as, which I used my firstname as it is the user I set in the setup notes of [[SYS255-Entry for: Introduction to Linux]], and the password I setup for that user in the same notes section.  
 
 Then after I ran the command to install the dhcp service with the command:  
-sudo yum install dhcpo  
+"sudo yum install dhcp"  
 
 Command breakdown:  
-*
+* sudo - makes so the command is run as an admin, will require password to execute
+* yum - this is the package manager, we are invoking it to do somehting
+* install - telling yum we want to install something
+* dhcp - telling yum what we want to install  
+
+For any prompts it asks I enter "y" to answer yes.  
+
+Then I became root with the command "sudo -i", which required a password. Then I entered in the command:  
+"nano /etc/dhcp/dhcpd.conf"  
+
+Command breakdown:
+* nano - using the nano text editor, telling it I want to edit something
+* /etc/dhcp/dhcpd.conf -  the something I want to edit
+
+In the text editor I manueverd down below the lines starting with #, these lines are comments, and entered in the following text:  
+**MUST BE ENTERED EXACTLY AS FOLLOWS, THE LINES STARTING WITH EITHER "option" or "range" ARE INDENTED**  
+
+subnet 10.0.5.0 netmask 255.255.255.0 {  
+    option routers 10.0.5.2;  
+    option subnet-mask 255.255.255.0;  
+    option domain-name "firstname.local";  
+    option domain-name-servers 10.0.5.5;  
+    range 10.0.5.100 10.0.5.150  
+}  
+
+
