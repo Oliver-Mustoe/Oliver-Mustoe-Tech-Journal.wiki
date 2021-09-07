@@ -50,3 +50,32 @@ Command breakdown:
 
 I then ran the command "systemctl status dhcpd", only change from above is we are asking for the status of the dhcpd service not to start it, to see if everything was running correctly. After the command was run I saw that it was active in the "Active" section of the service status.  
 
+I then ran the command "systemctl enable dhcpd" so that the dhcpd service would start on boot.  
+
+Next on dhc01 I enabled the firewall, but first I used the firewall-cmd utility to check on what could currently go through the firewall with the command:  
+
+"firewall-cmd --list-all"  
+
+That gave a list, the particular section we want to focus on is "services" which should look like this currently:  
+
+"services: dhcpv6-client ssh"  
+
+Then I used these two commands in sequence:  
+1. firewall-cmd --add-service=dhcp --permanent  
+2. firewall-cmd --reload  
+
+**THERE SHOULD BE A "success" POPUP THAT COMES AFTER EACH COMMAND**
+
+I then re-entered command from above:  
+
+"firewall-cmd --list-all"  
+
+Where now the service section looks as follows:  
+
+"services: dhcp dhcpv6-client ssh"
+
+I then entered exit numerous times until putty closed.  
+
+From here I went into my IP properties, explained on [[]], and changed the settings to "Obtain an IP address automatically" and "Obtain DNS server address automatically".  
+
+I would then use the command "ipconfig /all" to see that WKS01 settings were all good and DHCP was enabled. I would also do a ping of google.com to make sure everything worked correctly.
