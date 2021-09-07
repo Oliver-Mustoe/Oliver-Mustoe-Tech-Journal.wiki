@@ -8,9 +8,12 @@ As the setup is quite uniform, it is contained all on 1 page:
 [[DHCP Setup Notes]]
 
 # Items
-* BOOTP - 
+* BOOTP -  
+
 SOURCEs: https://www.ibm.com/docs/en/i/7.2?topic=services-bootp, https://docs.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top
-* Lease
+* Lease -  
+
 SOURCE: https://www.networkworld.com/article/3299438/dhcp-defined-and-how-it-works.html
-* Relay - 
+* Relay -  
+
 SOURCE: https://www.networkworld.com/article/3299438/dhcp-defined-and-how-it-works.html
