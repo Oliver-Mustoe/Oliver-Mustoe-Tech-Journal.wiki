@@ -1,3 +1,5 @@
+As this is done quite often I have decided to make a dedicated page to this process, excerpt taken from [[Windows 10 workstation setup]]  
+
 I then setup the network configuration with the following steps:
 1. Enter "Control Panel"
 2. Click "Network and internet"
