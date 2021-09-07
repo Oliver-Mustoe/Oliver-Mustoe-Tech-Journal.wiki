@@ -27,14 +27,26 @@ Command breakdown:
 * /etc/dhcp/dhcpd.conf -  the something I want to edit
 
 In the text editor I manueverd down below the lines starting with #, these lines are comments, and entered in the following text:  
-**MUST BE ENTERED EXACTLY AS FOLLOWS, THE LINES STARTING WITH EITHER "option" or "range" ARE INDENTED**  
+**MUST BE ENTERED EXACTLY AS FOLLOWS, THE LINES STARTING WITH "---" ARE INDENTED**  
 
 subnet 10.0.5.0 netmask 255.255.255.0 {  
-    option routers 10.0.5.2;  
-    option subnet-mask 255.255.255.0;  
-    option domain-name "firstname.local";  
-    option domain-name-servers 10.0.5.5;  
-    range 10.0.5.100 10.0.5.150  
+---option routers 10.0.5.2;  
+---option subnet-mask 255.255.255.0;  
+---option domain-name "firstname.local";  
+---option domain-name-servers 10.0.5.5;  
+---range 10.0.5.100 10.0.5.150  
 }  
 
+Then I pressed ctrl+x to save, it will ask for a name just press enter.  
+
+Then I started the service with the command:  
+
+"systemctl start dhcpd"  
+
+Command breakdown:  
+* systemctl - provides systemd control
+* start - telling systemd to start a service
+* dhcpd - what service we are telling systemd to start  
+
+I then ran the command "systemctl status dhcpd", only change from above is we are asking for the status of the dhcpd service not to start it, to see if everything was running correctly. After the command was run I saw that it was active in the "Active" section of the service status.  
 
