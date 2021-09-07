@@ -76,6 +76,6 @@ Where now the service section looks as follows:
 
 I then entered exit numerous times until putty closed.  
 
-From here I went into my IP properties, explained on [[]], and changed the settings to "Obtain an IP address automatically" and "Obtain DNS server address automatically".  
+From here I went into my IP properties, explained on [[Windows setup]], and changed the settings to "Obtain an IP address automatically" and "Obtain DNS server address automatically".  
 
 I would then use the command "ipconfig /all" to see that WKS01 settings were all good and DHCP was enabled. I would also do a ping of google.com to make sure everything worked correctly.
