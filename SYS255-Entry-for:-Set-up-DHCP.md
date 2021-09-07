@@ -6,3 +6,6 @@ You should have completed "[[SYS255-Entry for: Introduction to Linux]]" and its 
 As the setup is quite uniform, it is contained all on 1 page:  
 
 [[DHCP Setup Notes]]
+
+# Items
+
