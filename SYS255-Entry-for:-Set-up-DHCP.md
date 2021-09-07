@@ -10,10 +10,12 @@ As the setup is quite uniform, it is contained all on 1 page:
 # Items
 * BOOTP -  
 
-SOURCEs: https://www.ibm.com/docs/en/i/7.2?topic=services-bootp, https://docs.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top
+**SOURCES:** https://www.ibm.com/docs/en/i/7.2?topic=services-bootp,  
+
+https://docs.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top
 * Lease -  
 
-SOURCE: https://www.networkworld.com/article/3299438/dhcp-defined-and-how-it-works.html
+**SOURCE:** https://www.networkworld.com/article/3299438/dhcp-defined-and-how-it-works.html
 * Relay -  
 
-SOURCE: https://www.networkworld.com/article/3299438/dhcp-defined-and-how-it-works.html
+**SOURCE:** https://www.networkworld.com/article/3299438/dhcp-defined-and-how-it-works.html
