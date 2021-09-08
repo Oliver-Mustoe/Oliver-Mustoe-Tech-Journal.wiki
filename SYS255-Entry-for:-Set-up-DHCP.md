@@ -13,7 +13,7 @@ As the setup is quite uniform, it is contained all on 1 page:
 **SOURCES:** https://www.ibm.com/docs/en/i/7.2?topic=services-bootp,  
 
 https://docs.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top
-* Lease -  The lease in DHCP is the amount of time in which a client holds IP address information, when expired the client must obtain renew it.
+* Lease -  The lease in DHCP is the amount of time in which a client holds IP address information, when expired the client must renew it.
 
 **SOURCE:** https://www.networkworld.com/article/3299438/dhcp-defined-and-how-it-works.html
 * Relay -  The relay is a router/host that listens for broadcasted client messages on the network an proceeds to forward them to a server. This server will then send responses back through the relay, who will then pass them along to the client. This can be used to centralize servers used for DHCP.
