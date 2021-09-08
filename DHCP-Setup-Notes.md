@@ -2,7 +2,7 @@ In this page I detail how I configured a DHCP service on a CentOS VM
 
 # Notes
 
-First I downloaded PUTTY from https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe, or can use https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html  
+First I downloaded PUTTY from https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe, or can use https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html, and then started PUTTY.  
 
 Then I ssh'd into dhcp01-firstname by entering "dhcp01-firstname" into the field below "Host Name (or IP address)" and clicking open.  
 
@@ -13,7 +13,7 @@ Then after I ran the command to install the dhcp service with the command:
 
 Command breakdown:  
 * sudo - makes so the command is run as an admin, will require password to execute
-* yum - this is the package manager, we are invoking it to do somehting
+* yum - this is the package manager, we are invoking it to do something
 * install - telling yum we want to install something
 * dhcp - telling yum what we want to install  
 
@@ -52,7 +52,7 @@ I then ran the command "systemctl status dhcpd", only change from above is we ar
 
 I then ran the command "systemctl enable dhcpd" so that the dhcpd service would start on boot.  
 
-Next on dhc01 I enabled the firewall, but first I used the firewall-cmd utility to check on what could currently go through the firewall with the command:  
+Next on dhcp01 I enabled the firewall, but first I used the firewall-cmd utility to check on what could currently go through the firewall with the command:  
 
 "firewall-cmd --list-all"  
 
@@ -74,7 +74,7 @@ Where now the service section looks as follows:
 
 "services: dhcp dhcpv6-client ssh"
 
-I then entered exit numerous times until putty closed.  
+I then entered "exit" numerous times until putty closed.  
 
 From here I went into my IP properties, explained [here](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/How-to-edit-IPv4-on-Windows), and changed the settings to "Obtain an IP address automatically" and "Obtain DNS server address automatically".  
 
