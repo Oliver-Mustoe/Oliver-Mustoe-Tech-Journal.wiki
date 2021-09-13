@@ -35,7 +35,7 @@ In the manager I would click the dropdowns for "Forest: firstname.local" > "Doma
 
 Here I right clicked "SYS255" > clicked Create a GPO > call it "sys255-desktop"
 
-Then I double clicked the newly created GPO and did the following:  
+Then I double clicked the newly created GPO, "sys255-desktop", and did the following:  
 
 **The following steps can be confusing, take caution and go slow**
 
