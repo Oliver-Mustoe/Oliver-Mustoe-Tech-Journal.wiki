@@ -29,3 +29,18 @@ I then doubled clicked on "custom-desktop" > clicked "Members" > clicked Add > i
 
 I would repeat the process in members but change "bob" with "alice", **I WOULD THEN CLICK APPLY**  
 
+From here I went back to server manager > Tools > Group Policy Management  
+
+In the manager I would click the dropdowns for "Forest: firstname.local" > "Domains" > "firstname.local"   
+
+Here I right clicked "SYS255" > clicked Create a GPO > call it "sys255-desktop"
+
+Then I double clicked the newly created GPO and did the following:  
+
+**The following steps can be confusing, take caution and go slow**
+
+1. click Add > write "custom-desktop" into the writable field > ok
+2. click on "Authenticated Users" > Remove > read the message and click ok
+3. click Add > write "Domain Computers" into the writable field > ok
+4. 
+# Example GPO
