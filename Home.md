@@ -4,3 +4,4 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 * [[SYS255-Entry for: Lab 02   Server 2019, ADDS and DNS]]
 * [[SYS255-Entry for: Introduction to Linux]]
 * [[SYS255-Entry for: Set up DHCP]]
+* [[SYS255-Entry for: ADDS / Group Policy]]
