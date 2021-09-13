@@ -46,7 +46,7 @@ Then I double clicked the newly created GPO and did the following:
 5. Click on "Domain Computers" > set "Apply group policy" to deny > click apply then ok
 
 After this I, as an example, got rid of the Recycle bin for "custom-desktop" users
-# Example GPO
+# Example: Death of a recycle bin
 In this section I detail how I removed the recycling bin for "custom-desktop" users  
 
 First I went into the Group Policy manager and found the SYS255 OU and right clicked on "sys255-desktop" and selected edit.  
