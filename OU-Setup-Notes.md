@@ -42,5 +42,17 @@ Then I double clicked the newly created GPO and did the following:
 1. click Add > write "custom-desktop" into the writable field > ok
 2. click on "Authenticated Users" > Remove > read the message and click ok
 3. click Add > write "Domain Computers" into the writable field > ok
-4. 
+4. click the tab "Delegation" > click "Advanced"
+5. Click on "Domain Computers" > set "Apply group policy" to deny > click apply then ok
+
+After this I, as an example, got rid of the Recycle bin for "custom-desktop" users
 # Example GPO
+In this section I detail how I removed the recycling bin for "custom-desktop" users  
+
+First I went into the Group Policy manager and found the SYS255 OU and right clicked on "sys255-desktop" and selected edit.  
+
+In the editor I would go down the dropdown as follows: User Configuration > Policies > Administrative Templates > click "Desktop"  
+
+Here I would find the option "Remove Recycle Bin from desktop" > right click and select edit > on the left side will be 3 options, to have the setting be on click "Enabled" > Apply  
+
+If all works if you login as a "custom-desktop" user, like alice or bob, you will not have access to the recycle bin.
