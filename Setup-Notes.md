@@ -84,7 +84,7 @@ Next I right clicked on "Reverse Lookup Zones" and selected the first option to 
 * Check update
 * Apply
 
-To check this worked I kept expanding the reverse lookup zones section till I found an entry for fw01 and ad01.
+To check this worked I kept expanding/refreshing the reverse lookup zone's section till I found an entry for fw01 and ad01.
 
 # Creating Named Domain Users
 In this section I detail how I created 2 named domain users on ad01, a named domain admin and a named non-priviledged user account.  
