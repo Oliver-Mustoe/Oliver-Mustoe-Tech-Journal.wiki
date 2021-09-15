@@ -2,7 +2,7 @@ In this page I detail how I configured a DHCP service on a CentOS VM
 
 # Notes
 
-First I downloaded PUTTY from https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe, or can use https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html, and then started PUTTY.  
+First on WKS01, I downloaded PUTTY from https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe, or can use https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html, and then started PUTTY.  
 
 Then I ssh'd into dhcp01-firstname by entering "dhcp01-firstname" into the field below "Host Name (or IP address)" and clicking open.  
 
