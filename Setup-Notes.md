@@ -31,6 +31,8 @@ I went to Local Server Manager, left selection bar, and set the following:
 
 ![git-1](https://user-images.githubusercontent.com/71083461/131899320-81558239-0372-4582-a59c-92ea60e841d1.PNG)  
 
+**NOTE: Some options outside of the ones set above may look different, this is fine, this screenshot was taken at the end of installation so it can also be used as a model for that as well**
+
 ### Check-1
 At this point I check that I was on the right track with the commands:  
 * whoami
