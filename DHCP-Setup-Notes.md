@@ -42,7 +42,7 @@ Then I pressed ctrl+x to save, it will ask for a name just press enter.
 Then I started the service with the command:  
 
 "systemctl start dhcpd"  
-
+**IF THIS DOESNT WORK USE "journalctl -xe" TO READ THE ERROR MESSAGE**  
 Command breakdown:  
 * systemctl - provides systemd control
 * start - telling systemd to start a service
