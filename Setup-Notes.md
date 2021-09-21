@@ -71,7 +71,7 @@ From the Server manager I went to the DNS section in the left sidebar > Right cl
 
 ### Forward DNS
 
-In the "Forward Lookup Zones" section > firstname.local section I checked for a entry for ad01.firstname, which there was one, then I right clicked on firstname.local and from the dropdown menu selected "New Host". I then filled out the following info:  
+In the "Forward Lookup Zones" section > firstname.local section I checked for a entry for ad01-firstname, which there was one, then I right clicked on firstname.local and from the dropdown menu selected "New Host". I then filled out the following info:  
 
 ![git-2](https://user-images.githubusercontent.com/71083461/131925993-7b2141fc-ac43-4462-af58-e64d6f2778c1.PNG)  
 
