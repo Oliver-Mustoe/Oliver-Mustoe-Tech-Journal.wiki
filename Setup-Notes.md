@@ -17,7 +17,7 @@ When I launch the VM Server Manager this comes up automatically, but incase it d
 
 I went to Local Server Manager, left selection bar, and set the following:  
 
-**To access the network related options, first four below, click near "Ethernet0" in properties or paste "Control Panel\Network and Internet\Network Connections" into the address bar in control panel > Right click ethernet > properties **
+**To access the network related options, first four below, click near "Ethernet0" in properties or paste "Control Panel\Network and Internet\Network Connections" into the address bar in control panel > Right click ethernet > properties**
 
 * IP Address:  10.0.5.5
 * Netmask: 255.255.255.0
