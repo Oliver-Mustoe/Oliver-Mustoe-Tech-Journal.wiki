@@ -33,7 +33,7 @@ After setting up the Windows Workstation I used Internet explorer and searched u
 I then signed in with the account [here](https://champlain.instructure.com/courses/1706798/pages/vcenter-vms-default-password?module_item_id=83128207) and skipped the initial setup wizard **(BUT not before leaving the setting to override the DNS server on PPP/WAN checked)** by pressing on the pfsense logo.  
 
 I then click on the "System" dropdown and selected "General Setup" and filled in the following information:
-* Hostname: fw1-yourfirstname
+* Hostname: fw01-yourfirstname
 * Domain: yourfirstname.local
 * Primary DNS: 8.8.8.8  
 
