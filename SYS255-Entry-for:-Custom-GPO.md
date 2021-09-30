@@ -11,12 +11,12 @@ As the setup is quite uniform, it is contained all on 1 page:
 # Code
 ### LastLogon.bat  
 
-https://github.com/Oliver-Mustoe/DNE-255-FA21/blob/main/week05/homework/LastLogon.bat
+File on github: https://github.com/Oliver-Mustoe/DNE-255-FA21/blob/main/week05/homework/LastLogon.bat
 > cmd /c start %windir%\System32\WindowsPowershell\v1.0\powershell.exe -windowstyle hidden -ExecutionPolicy Bypass -file "%~dp0LastLogon.ps1"
 
 ### LastLogon.ps1  
 
-https://github.com/Oliver-Mustoe/DNE-255-FA21/blob/main/week05/homework/LastLogon.ps1
+File on github: https://github.com/Oliver-Mustoe/DNE-255-FA21/blob/main/week05/homework/LastLogon.ps1
 > #Get the userprofile environment variable
 > $user = $ENV:USERPROFILE  
 >
