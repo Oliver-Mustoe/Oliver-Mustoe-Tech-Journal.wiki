@@ -18,10 +18,10 @@ https://github.com/Oliver-Mustoe/DNE-255-FA21/blob/main/week05/homework/LastLogo
 
 https://github.com/Oliver-Mustoe/DNE-255-FA21/blob/main/week05/homework/LastLogon.ps1
 > #Get the userprofile environment variable
-> $user = $ENV:USERPROFILE
+> $user = $ENV:USERPROFILE  
 >
-> #Get Current date and time
+> #Get Current date and time  
 > $theTime = Get-Date
 > 
-> #Write a message with the time to a file as a string.
+> #Write a message with the time to a file as a string.  
 > echo "You logged in at: $theTime" | Out-File -Encoding ASCII -Append -FilePath "$user\Desktop\Login-time.txt"
