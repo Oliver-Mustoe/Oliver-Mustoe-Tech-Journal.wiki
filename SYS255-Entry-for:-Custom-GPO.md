@@ -6,7 +6,7 @@ You should have completed the week 4 assessment, and [[SYS255 Entry for: ADDS   
 # Setup notes
 As the setup is quite uniform, it is contained all on 1 page:  
 
-[[Windows 2019 Server Core Setup Notes]]
+[[Custom GPO Setup Notes]]
 
 # Code
 ### LastLogon.bat  
