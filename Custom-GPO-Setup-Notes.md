@@ -39,4 +39,4 @@ Then I right clicked on getLastLogin and selected "Edit" and followed this path:
 
 I then clicked "Show Files…", then dragged the two logon files made above into this folder that popped up. Then I closed the Window > pressed "Add" > pressed "Browse" > then selected "LastLogon.bat" > clicked "OK" > clicked "Apply" > clicked "OK" > Close out of the editor.  
 
-To test all was working I signed in as either alice or bob, since in [[SYS255 Entry for: ADDS   Group Policy]] we set those two as apart of the OU, where after login and waiting a second or two a text file named "Login-time" which once opened shows your last login in notepad.
+To test all was working I signed in as either alice or bob on WKS01, since in [[SYS255 Entry for: ADDS   Group Policy]] we set those two as apart of the OU, where after login and waiting a second or two a text file named "Login-time" which once opened shows your last login in notepad.
