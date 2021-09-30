@@ -7,6 +7,7 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 * [[SYS255-Entry for: Set up DHCP]]
 * [[SYS255-Entry for: ADDS / Group Policy]]
 * [[SYS255-Entry for: Week5 - Server Core]]
+* [[SYS255-Entry for: Custom-GPO]]
 
 ### Notes
 [[SYS255 Notes]]
