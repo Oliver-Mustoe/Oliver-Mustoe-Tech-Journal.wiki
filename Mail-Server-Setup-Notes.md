@@ -77,4 +77,11 @@ j.smith:        john
 After this I reloaded the aliases (newaliases), and reloaded postfix (postfix reload).
 Then I started dovecot (sudo systemctl start dovecot), and reloaded postfix (postfix reload).  
 
-I check on status of postfix with the command _systemctl status postfix_, and I did the same for dovecot, replace postfix with dovecot. After this I setup a A record for mail01.firstname.local, see here [[]]
+I check on status of postfix with the command _systemctl status postfix_, and I did the same for dovecot, replace postfix with dovecot. After this I setup a A record for mail01.firstname.local, see here [[Setup Notes]], (specifically the forward lookup zone section, recommend naming it "mail01-firstname") and setup a MX record using [this guide](https://www.mustbegeek.com/add-mx-record-in-windows-dns-server/)
+
+SOURCE:[https://www.mustbegeek.com/add-mx-record-in-windows-dns-server/](https://www.mustbegeek.com/add-mx-record-in-windows-dns-server/)
+***
+**MAKE A "A" RECORD FIRST**
+I navigated to the zone the rest of my A records are stored via DNS manager and right clicked on the zone > clicked New Mail Exchanger.  
+
+On the menu that pops I click Browse... > Navigate to where the A records are shown > select the recently created mail01 > click OK
