@@ -8,6 +8,7 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 * [[SYS255-Entry for: ADDS / Group Policy]]
 * [[SYS255-Entry for: Week5 - Server Core]]
 * [[SYS255-Entry for: Custom-GPO]]
+* [[SYS255-Entry for: Mail Server Configuration]]
 
 ### Notes
 [[SYS255 Notes]]
