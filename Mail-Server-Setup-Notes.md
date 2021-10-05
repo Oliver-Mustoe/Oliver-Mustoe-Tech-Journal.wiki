@@ -69,10 +69,10 @@ After this I nano'd into aliases (nano /etc/aliases) and added the following lin
 
 With the user oliver:  
 #Person who should get root's mail  
-root:           john  
+root:           oliver  
 #User aliases  
-jsmith:         john  
-j.smith:        john  
+omustoe:         oliver  
+o.mustoe:        oliver  
 
 After this I reloaded the aliases (newaliases), and reloaded postfix (postfix reload).
 Then I started dovecot (sudo systemctl start dovecot), and reloaded postfix (postfix reload).  
@@ -84,4 +84,6 @@ SOURCE:[https://www.mustbegeek.com/add-mx-record-in-windows-dns-server/](https:/
 **MAKE A "A" RECORD FIRST**
 I navigated to the zone the rest of my A records are stored via DNS manager and right clicked on the zone > clicked New Mail Exchanger.  
 
-On the menu that pops I click Browse... > Navigate to where the A records are shown > select the recently created mail01 > click OK
+On the menu that pops I click Browse... > Navigate to where the A records are shown > select the recently created mail01 > click OK  
+
+**(If you want a email suffix that is different from the domain, add it into the "Host or child domain" section)**
