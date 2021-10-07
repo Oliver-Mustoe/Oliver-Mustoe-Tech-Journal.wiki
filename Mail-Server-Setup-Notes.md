@@ -19,7 +19,7 @@ I downloaded dovecot (yum install dovecot) and then nano'd (while either using t
 From there I added, edited or uncommented (erase the # at the beginning) the following lines like so:
 * myhostname = mail01.firstname.local
 * mydomain = firstname.local
-* myorigin = $mydomain
+* myorigin = $myhostname
 * inet_interfaces = all
 * mydestination = $myhostname, localhost.$mydomain, localhost, $mydomain
 * mynetworks = 10.0.5.0/24
@@ -77,7 +77,7 @@ o.mustoe:        oliver
 After this I reloaded the aliases (newaliases), and reloaded postfix (postfix reload).
 Then I started dovecot (sudo systemctl start dovecot), and reloaded postfix (postfix reload).  
 
-I check on status of postfix with the command _systemctl status postfix_, and I did the same for dovecot, replace postfix with dovecot. After this I setup a A record for mail01.firstname.local, see here [[Setup Notes]], (specifically the forward lookup zone section, recommend naming it "mail01-firstname") and setup a MX record using [this guide](https://www.mustbegeek.com/add-mx-record-in-windows-dns-server/)
+I check on status of postfix with the command _systemctl status postfix_, and I did the same for dovecot, replace postfix with dovecot. After this I setup a A record for mail01.firstname.local, see here [[Setup Notes]], (specifically the forward lookup zone section, name it "mail01") and setup a MX record using [this guide](https://www.mustbegeek.com/add-mx-record-in-windows-dns-server/)
 
 SOURCE:[https://www.mustbegeek.com/add-mx-record-in-windows-dns-server/](https://www.mustbegeek.com/add-mx-record-in-windows-dns-server/)
 ***
