@@ -12,29 +12,29 @@ DNS: 10.0.5.5
 
 I went into server manager, on a workstation that already had it setup, and clicked Manage > then Add Roles and features.  
 
-In the menu that pops up I followed along pressing next, until the server destination screen where I made sure to selected the AD2-firstname. I kept continuing with the default settings then on the "Select server roles" screen selecting the "DHCP Server" role and continuing. Finally A confirmation screen would appear where I would check the box to restart the server automatically if need be, I also reviewed my options and made sure they were correct. I then pressed install and waited till it was finished.  
+In the menu that pops up I followed along pressing next, until the server destination screen where I made sure to selected AD2-firstname. I kept continuing with the default settings then on the "Select server roles" screen selecting the "DHCP Server" role and continuing. Finally A confirmation screen would appear where I would check the box to restart the server automatically if need be, I also reviewed my options and made sure they were correct. I then pressed install and waited till it was finished.  
 
-Once it is finished you will I saw an option to "Complete DHCP configuration", I clicked it and followed along the steps. Such as authorizing my user and watching the status of configuration steps.  
+Once it is finished I saw an option to "Complete DHCP configuration", I clicked it and followed along the steps. Such as authorizing my user and watching the status of configuration steps.  
 
 After this in server I went into the newly created DHCP section, right clicked AD2, and selected "DHCP Manager" **(NOTE: from here Windows will instruct you in how to setup properly, use that as well as this as a reference.)** This pulled up a setup wizard where I set the following:
 
-Name & Description: This section does not matter too much, set that will remind you what it is used for.  
+* Name & Description: This section does not matter too much, set that will remind you what it is used for.  
 
-Start IP address: 10.0.5.100  
-End IP address: 10.0.5.150  
-Subnet mask: 255.255.255.0 (Or length: 24)  
+* Start IP address: 10.0.5.100  
+* End IP address: 10.0.5.150  
+* Subnet mask: 255.255.255.0 (Or length: 24)  
 
-I did not set any exclusions, if the start/end ip range was smaller this may be required.  
+* I did not set any exclusions, if the start/end ip range was smaller this may be required.  
 
-Lease duration: As long as wanted.  
+* Lease duration: As long as wanted.  
 
-When asked to configure DHCP options for this scope I pressed yes then next. Where I set the following:  
+* When asked to configure DHCP options for this scope I pressed yes then next. Where I set the following:  
 
-Router: Added "10.0.5.2" to the list.  
+* Router: Added "10.0.5.2" to the list.  
 
-The parent domain and IP were set, but if not I would have set them to "firstname.local" and "10.0.5.5" respectively.  
+* The parent domain and IP were set, but if not I would have set them to "firstname.local" and "10.0.5.5" respectively.  
 
-I left WINS section blank and continued to the end.  
+* I left WINS section blank and continued to the end.  
 
 After the configuration my scope was not activated, so I selected "IPv4" and clicked "Action" > then clicked "Activate".  
 
