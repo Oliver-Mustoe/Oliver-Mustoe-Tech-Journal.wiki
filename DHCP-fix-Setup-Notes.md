@@ -38,7 +38,7 @@ When asked to configure DHCP options for this scope I pressed yes then next. Whe
 
 After the configuration my scope was not activated, so I selected "IPv4" and clicked "Action" > then clicked "Activate".  
 
-To test that this was working I pinged around the network, google.com, and checked "ipconfig /all" after a /release and /renew.
+To test that this was working I changed back to dynamic IP address (if needed) and pinged around the network, google.com, and checked "ipconfig /all" after a /release and /renew.
 
 SOURCES:  
 https://www.c-sharpcorner.com/article/dhcp-role-on-windows-2019-core/  
