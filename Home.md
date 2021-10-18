@@ -9,6 +9,8 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 * [[SYS255-Entry for: Week5 - Server Core]]
 * [[SYS255-Entry for: Custom-GPO]]
 * [[SYS255-Entry for: Mail Server Configuration]]
+* [[SYS255-Entry for: Week 8 - Scheduled Task]]
+* [[SYS255-Entry for: DHCP is Down]]
 
 ### Notes
 [[SYS255 Notes]]
