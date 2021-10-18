@@ -14,4 +14,8 @@ In the actions tab I set the action, for example start a program, and in the "Pr
 
 For this task I did not have to change anything in the conditions or settings section, but they are there for more customization.  
 
-After all of this I pressed ok and right-clicked my command to run it and can later right-click it to end it as well. 
+After all of this I pressed ok and right-clicked my command to run it and can later right-click it to end it as well.  
+
+SOURCES:  
+https://o365reports.com/2019/08/02/schedule-powershell-script-task-scheduler/  
+https://get-cmd.com/?p=5018
