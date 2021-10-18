@@ -28,7 +28,7 @@ After this in server I went into the newly created DHCP section, right clicked A
 
 * Lease duration: As long as wanted.  
 
-* When asked to configure DHCP options for this scope I pressed yes then next. Where I set the following:  
+When asked to configure DHCP options for this scope I pressed yes then next. Where I set the following:  
 
 * Router: Added "10.0.5.2" to the list.  
 
