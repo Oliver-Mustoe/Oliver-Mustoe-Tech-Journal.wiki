@@ -29,6 +29,9 @@ To test this was working I went into a web browser and typed "http://web01.first
 First I installed PHP with the command:
 * sudo yum install php
 
+Then I restarted httpd, so PHP can work, with the command
+* sudo systemctl restart httpd 
+
 Next I went into my Webroot directory for Apache, /var/www/html, and added a file named "index.php" with the command:
 * sudo touch index.php
 **NOTE: As mentioned above I could have instead made a file "index.html" to just run html, but index.html would NOT be able to run PHP unless specified in a apache configuration file**  
@@ -36,8 +39,11 @@ Next I went into my Webroot directory for Apache, /var/www/html, and added a fil
 Then I edited the file, sudo nano index.php, with the following code:  
 **NOTE: PHP code must be inside the html header
 
+![git-1](https://user-images.githubusercontent.com/71083461/138339186-16cc17cf-493e-4eee-b0fc-f24dd6000cb4.JPG)
 
+Now I went back to "http://web01.firstname.local" and instead of the testing page I get this:
 
+![2-back](https://user-images.githubusercontent.com/71083461/138339175-56ec847a-7584-4b92-a238-068c892bb46d.JPG)
 
 ## SOURCES
 https://phoenixnap.com/kb/install-apache-on-centos-7  
