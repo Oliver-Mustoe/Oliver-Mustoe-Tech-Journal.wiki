@@ -17,7 +17,7 @@ To verify everything was working I ran the command:
 
 And saw that the service was active and running.  
 
-Next I added the appropriate ports to the firewall with the commands:
+Next I added the appropriate ports to the firewall with the following commands in order:
 * sudo firewall-cmd ––permanent ––add-port=80/tcp
 * sudo firewall-cmd ––permanent ––add-port=443/tcp
 And then I reloaded the firewall with the command:
