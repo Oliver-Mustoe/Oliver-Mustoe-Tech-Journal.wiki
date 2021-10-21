@@ -30,9 +30,8 @@ I also used "systemctl status sssd" to make sure the service was running how it 
 I then used the following 2 ways to verify the installation was a success.
 
 ## 1st Way: PuTTY
-I logged on to wks01, can be any workstation, and used PuTTY to log into the server (IP - 10.0.5.4). The user I logged in was user@firstname.local (in this example oliver.mustoe@oliver.local) and used that users domain password to successfully log into the server.  
-
-Screenshot for reference:
+I logged on to wks01, can be any workstation, and used PuTTY to log into the server (IP - 10.0.5.4). The user I logged in was user@firstname.local (in this example oliver.mustoe@oliver.local) and used that users domain password to successfully log into the server. To check everything was working, I used the commands id, whoami, and pwd to get the results below:
+![1-back](https://user-images.githubusercontent.com/71083461/138370328-388dc4d3-8e1d-49d5-b537-43bfa0e2b9d8.JPG)
 
 
 ## 2nd Way: Server
