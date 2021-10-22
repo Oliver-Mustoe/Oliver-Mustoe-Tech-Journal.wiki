@@ -19,7 +19,8 @@ And saw that the service was active and running.
 
 Next I added the appropriate ports to the firewall with the following commands in order:
 * sudo firewall-cmd ––permanent ––add-port=80/tcp
-* sudo firewall-cmd ––permanent ––add-port=443/tcp
+* sudo firewall-cmd ––permanent ––add-port=443/tcp  
+
 And then I reloaded the firewall with the command:
 * sudo firewall-cmd ––reload  
 
@@ -34,12 +35,12 @@ First I installed PHP with the command:
 Then I restarted httpd, so PHP can work, with the command
 * sudo systemctl restart httpd 
 
-Next I went into my Webroot directory for Apache, /var/www/html, and added a file named "index.php" with the command:
+Next I went into my Webroot directory for Apache, "cd /var/www/html", and added a file named "index.php" with the command:
 * sudo touch index.php  
 
-**NOTE: As mentioned above I could have instead made a file "index.html" to just run html, but index.html would NOT be able to run PHP unless specified in a apache configuration file**  
+**NOTE: As mentioned above I could have instead made a file "index.html" to just run html, but index.html would NOT be able to run PHP code unless specified in a apache configuration file**  
 
-Then I edited the file, sudo nano index.php, with the following code:  
+Then I edited the file, sudo nano index.php, and addded the following code:  
 **NOTE: PHP code must be inside the html header**
 
 ![git-1](https://user-images.githubusercontent.com/71083461/138339186-16cc17cf-493e-4eee-b0fc-f24dd6000cb4.JPG)
