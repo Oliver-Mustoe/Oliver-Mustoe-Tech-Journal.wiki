@@ -1,4 +1,4 @@
-In this lab we install Apache & PHP on a CentOS 7 VM for the purpose of creating webpages. 
+In this lab we installed Apache & PHP on a CentOS 7 VM for the purpose of creating webpages. 
 
 # Prerequisites:
 You should have completed all previous SYS-255 entries, especially ones used for the mail server.
