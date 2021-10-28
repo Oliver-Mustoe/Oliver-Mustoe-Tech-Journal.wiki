@@ -13,6 +13,7 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 * [[SYS255-Entry for: DHCP is Down]]
 * [[SYS255-Entry for: Apache Web server]]
 * [[SYS255-Entry for: Linux Domain Join]]
+* [[SYS255-Entry for: Apache Logging]]
 
 ### Notes
 [[SYS255 Notes]]
