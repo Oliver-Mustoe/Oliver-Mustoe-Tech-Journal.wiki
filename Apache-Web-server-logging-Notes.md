@@ -6,7 +6,7 @@ First I cleared my browser cache and ran my Apache url correctly once, then inco
 ![1-back](https://user-images.githubusercontent.com/71083461/139289706-5c6596fa-917f-4cc6-89f8-64f036bb3254.PNG)
 
 
-Using the above screenshot, below is a table below detailing what the description of the field is for each description and what that reflects in a successful url:
+Using the above screenshot, below is a table below detailing what the description of the field is and what that reflects in a successful url:
 | Field description | My log - Successful url |
 | --- | ----------- |
 | IP Address (%h) | 10.0.5.150 |
@@ -19,7 +19,7 @@ Using the above screenshot, below is a table below detailing what the descriptio
 | HTTP request header (\"%{Referer}i\") | “-” |
 | User-Agent HTTP request header (\"%{User-agent}i\") | “Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/94.0.4606.81 Safari/537.36” |
 
-Below is a table below detailing what the description of the field is for each description and what that reflects in a unsuccessful url:
+Using the above screenshot, below is a table below detailing what the description of the field is and what that reflects in a unsuccessful url:
 | Field description | My log - Unsuccessful url |
 | --- | ----------- |
 | IP Address (%h) | 10.0.5.150 |
