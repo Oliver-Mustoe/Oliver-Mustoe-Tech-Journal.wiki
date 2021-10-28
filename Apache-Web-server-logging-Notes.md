@@ -10,7 +10,7 @@ Using the above screenshot, below is a table below detailing what the descriptio
 | Field description | My log - Successful url |
 | --- | ----------- |
 | IP Address (%h) | 10.0.5.150 |
-| RFC 1414 (%l) | - |
+| RFC 1413 (%l) | - |
 | Userid of the person requesting (%u) | - |
 | Time that request was received (%t) | [28/Oct/2021 :10:52:54 -0400] |
 | Request line from the client (\“%r”\) | “Get / HTTP/1.1” |
@@ -23,7 +23,7 @@ Below is a table below detailing what the description of the field is for each d
 | Field description | My log - Successful url |
 | --- | ----------- |
 | IP Address (%h) | 10.0.5.150 |
-| RFC 1414 (%l) | - |
+| RFC 1413 (%l) | - |
 | Userid of the person requesting (%u) | - |
 | Time that request was received (%t) | [28/Oct/2021 :10:53:04 -0400] |
 | Request line from the client (\“%r”\) | “Get /doesnotexist.html  HTTP/1.1” |
