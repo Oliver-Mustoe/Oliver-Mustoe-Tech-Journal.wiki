@@ -20,7 +20,7 @@ Using the above screenshot, below is a table below detailing what the descriptio
 | User-Agent HTTP request header (\"%{User-agent}i\") | “Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/94.0.4606.81 Safari/537.36” |
 
 Below is a table below detailing what the description of the field is for each description and what that reflects in a unsuccessful url:
-| Field description | My log - Successful url |
+| Field description | My log - Unsuccessful url |
 | --- | ----------- |
 | IP Address (%h) | 10.0.5.150 |
 | RFC 1413 (%l) | - |
