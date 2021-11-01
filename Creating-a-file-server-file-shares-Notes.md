@@ -30,7 +30,24 @@ Then I continued on with the installation without changing anything else, then I
 After the installation was finished I went into Server Manager > clicked "File and Storage Services" > clicked "Volumes". Here I saw all my available servers, where I right clicked the "C:" drive and clicked "New Share..."
 
 ### Example: Public drive
-For this example I used the "SMB Share - Quick" profile
+For this example I used the "SMB Share - Quick" profile > Share location being FS01 > Name the share whatever you want, recommended that it says something like "Public-share$", followed by a "$" **(NOTE: In my [research](https://docs.netapp.com/ontap-9/index.jsp?topic=%2Fcom.netapp.doc.cdot-famg-cifs%2FGUID-F7FBE1FC-A9F9-4902-B948-503B8ADE5D09.html) I have found no other benefit to the "$" besides making the share a hidden share)** > continue with defaults until the Permissions section, where you want to click "Customize permissions" and at the top of the prompt change the owner to "Domain Admins" > Continue and confirm the creation of the share.  
 
+Then I right clicked on the share, in the "SHARES" tab, and created a new quota, where I selected a quota template and ticked the box to use that for all users. I then clicked Ok.
+
+Next I went into my Group Policy Management > right clicked "firstname.local", in the forest, and created a new GPO, recommended that it says something like "public-share" > right click the newly created GPO and click edit.  
+
+From the new window I went into User Configuration > Preferences > and right clicked on "Drive Maps" > New > Mapped Drive > and I filled out the fields with the following information:  
+* Location: the remote folder of the share (EX. \\fs01\public-share$)
+* Label : Whatever you want, will be what the user sees
+* Drive Letter : Either let it be first available or set it in the dropdown to a specific one
+
+Then I switched to the common tab > ticked "Run in logged-on user's security context" > Then tick "Item-level targeting" and clicked the targeting button.  
+
+In this new menu I clicked "New Item" > selected domain > clicked the "..." towards the left > I then selected my domain in the dropdown > Ok > and in the menu with the common tab press apply and ok.
+
+#### Bonus:
+If I wanted for only the drive to be read only for non-admin users, I could go into the "SHARES" tab > Properties > Permissions > click the customize permissions button > set the Permissions for 
 ### Example: Individual drive
-For this example I used the "SMB Share - Quick" profile
+For this example I used the "SMB Share - Quick" profile > Share location being FS01 > Name the share whatever you want, recommended that it says something like "Individual-share$", followed by a "$" **(NOTE: In my [research](https://docs.netapp.com/ontap-9/index.jsp?topic=%2Fcom.netapp.doc.cdot-famg-cifs%2FGUID-F7FBE1FC-A9F9-4902-B948-503B8ADE5D09.html) I have found no other benefit to the "$" besides making the share a hidden share)** > continue with defaults until the Permissions section, where you want to click "Customize permissions" and at the top of the prompt change the owner to "Domain Admins" > Continue and confirm the creation of the share.  
+
+
