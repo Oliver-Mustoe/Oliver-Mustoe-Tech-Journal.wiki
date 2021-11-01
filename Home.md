@@ -14,6 +14,7 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 * [[SYS255-Entry for: Apache Web server]]
 * [[SYS255-Entry for: Linux Domain Join]]
 * [[SYS255-Entry for: Apache Logging]]
+* [[SYS255-Entry for: Create File Shares]]
 
 ### Notes
 [[SYS255 Notes]]
