@@ -27,7 +27,7 @@ I then clicked "Manage" again > "Add Roles and Features" > I would then continue
 Then I continued on with the installation without changing anything else, then I got to the confirmation screen and made sure to tick the check mark to restart the destination if need be then started the installation.  
 
 ## File Share & Network Drive setup
-After the installation was finished I went into Server Manager > clicked "File and Storage Services" > clicked "Volumes". Here I saw all my available servers, where I right clicked the "C:" drive and clicked "New Share..."
+After the installation was finished I went into Server Manager > clicked "File and Storage Services" > clicked "Volumes". Here I saw all my available servers, where I right clicked the "C:" drive of FS01 and clicked "New Share..."
 
 **(NOTE: Sign in and out of any hosts for GPO updates to occur, or run gpupdate /force on the host)**
 ### Example: Public drive
@@ -67,3 +67,8 @@ Then I switched to the common tab > ticked "Run in logged-on user's security con
 In this new menu I clicked "New Item" > selected domain > clicked the "..." towards the left > I then selected my domain in the dropdown > Ok > and in the menu with the common tab press apply and ok.
 
 Now go back into the "SHARES" tab and right click the created share and select open share > in the folder create a folder with the name of a user on it > if you now login to that user you will see a drive with your name on it that is limited to the quota set above. This folder will be separate from other users folders.
+# Sources
+https://www.manageengine.com/products/active-directory-audit/how-to/how-to-set-up-fsrm.html  
+https://www.terminalworks.com/blog/post/2017/12/28/windows-file-server-2016-map-network-drive-for-users-and-group-drive-using-gpo1  
+https://activedirectorypro.com/map-network-drives-with-group-policy/  
+http://woshub.com/map-network-drives-shared-folders-gpo/  
