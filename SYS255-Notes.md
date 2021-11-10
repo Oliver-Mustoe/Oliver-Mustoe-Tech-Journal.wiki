@@ -1,4 +1,4 @@
-Notes from the various SYS255 instructions: Last updated 9/14/21
+Notes from the various SYS255 instructions: Last updated 11/9/21
 
 [[Fire Wall setup]]  
 [[Windows 10 workstation setup]]  
