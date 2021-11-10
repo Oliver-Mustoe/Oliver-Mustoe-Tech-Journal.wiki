@@ -49,7 +49,7 @@ After this I configure wks02 with RSAT to manage active directory.
 
 ### RSAT setup
 
-First I updated the wks02, made sure to be logged in as a Domain Administrator, and then I used this (guide)[https://www.easy365manager.com/how-to-install-rsat-remote-server-administration-tools/] to install RSAT, or I could have followed the below instructions.  
+First I updated the wks02, made sure to be logged in as a Domain Administrator, and then I used this [guide](https://www.easy365manager.com/how-to-install-rsat-remote-server-administration-tools/) to install RSAT, or I could have followed the below instructions.  
 
 First I searched for "Apps and Features" and clicked it > then I selected "Optional features" > clicked "Add a feature" > Then I scrolled down and clicked on/installed all of the RSAT tools.  
 
