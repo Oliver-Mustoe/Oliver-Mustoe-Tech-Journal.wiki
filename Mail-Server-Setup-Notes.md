@@ -38,8 +38,7 @@ I configured the following files, in bold, either adding, editing or uncommentin
 
 
 #### 10-mail.conf (nano /etc/dovecot/conf.d/10-mail.conf)
-* protocols = imap pop3 lmtp
-* listen = *, :: 
+* mail_location = maildir:~/Maildir
 
 #### 10-master.conf (nano /etc/dovecot/conf.d/10-master.conf)
 * unix_listener /var/spool/postfix/private/auth {  
