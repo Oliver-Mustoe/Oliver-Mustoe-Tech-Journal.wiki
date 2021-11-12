@@ -33,7 +33,7 @@ After the installation was finished I went into Server Manager > clicked "File a
 ### Example: Public drive
 For this example I used the "SMB Share - Quick" profile > Share location being FS01 > Name the share whatever you want, recommended that it says something like "Public-share$", followed by a "$" **(NOTE: In my [research](https://docs.netapp.com/ontap-9/index.jsp?topic=%2Fcom.netapp.doc.cdot-famg-cifs%2FGUID-F7FBE1FC-A9F9-4902-B948-503B8ADE5D09.html) I have found no other benefit to the "$" besides making the share a hidden share)** > continue with defaults until the Permissions section, where you want to click "Customize permissions" and at the top of the prompt change the owner to "Domain Admins" > Continue and confirm the creation of the share.  
 
-Then I right clicked on the share, in the "SHARES" tab, and created a new quota, where I selected a quota template and ticked the box to use that for all users. I then clicked Ok.
+Then **(ONLY DO IF YOU WANT A PUBLIC SHARE OF A SPECIFIC SIZE, IF NO LIMIT SKIP THIS)** I right clicked on the share, in the "SHARES" tab, and created a new quota, where I selected a quota template and ticked the box to use that for all users. I then clicked Ok.  
 
 Next I went into my Group Policy Management > right clicked "firstname.local", in the forest, and created a new GPO, recommended that it says something like "public-share" > right click the newly created GPO and click edit.  
 
