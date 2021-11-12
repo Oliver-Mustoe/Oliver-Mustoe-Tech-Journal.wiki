@@ -17,6 +17,9 @@ Then I did some checks to verify important information with the following comman
 After those tests I installed the rest of the packages needed with the following command:  
 * sudo yum install oddjob oddjob-mkhomedir sssd adcli openldap-clients policycoreutils-python samba-common samba-common-tools krb5-workstation  
 
+Then I joined the domain with the command:  
+* realm join --user=[admin username] firstname.local
+
 Then I then gave sssd.conf the appropriate permissions with the following commands in sequence:
 * chown root:root /etc/sssd/sssd.conf
 * chmod 0600 /etc/sssd/sssd.conf
