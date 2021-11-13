@@ -10,7 +10,7 @@ In the general tab I filled out the Name tab with a name, for example "ping", fo
 
 In the triggers tab I set a trigger for the task, for example "On a schedule", along with when it would start, for example "One time." I also went into the Advanced settings and configured the triggers settings, for example repeat every 5 minutes indefinitely.  
 
-In the actions tab I set the action, for example start a program, and in the "Program/script" section, since we are using PowerShell, I entered the path to powershell.exe. **This is located somewhere like "C:\Windows\System32\WindowsPowerShell\v1. 0\powershell.exe".** In the "Start in" section I used the argument command and entered the path to the PowerShell file I wished to start. **The written out command is " -Command "& '_**SCRIPT PATH HERE**_'" "**.  
+In the actions tab I set the action, for example start a program, and in the "Program/script" section, since we are using PowerShell, I entered the path to powershell.exe. **This is located somewhere like "C:\Windows\System32\WindowsPowerShell\v1. 0\powershell.exe".** In the "Add arguments" section I used the argument command and entered the path to the PowerShell file I wished to start. **The written out command is " -Command "& '_**SCRIPT PATH HERE**_'" "**.  
 
 For this task I did not have to change anything in the conditions or settings section, but they are there for more customization.  
 
