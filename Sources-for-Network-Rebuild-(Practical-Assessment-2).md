@@ -41,6 +41,8 @@ https://is5com.com/documentation/DHCP-Configuration/CM-DHCP-iBiome-1.8.07-EN/iMX
 
 http://www.postfix.org/DEBUG_README.html
 
+https://www.netmanias.com/en/post/techdocs/5998/dhcp-network-protocol/understanding-the-basic-operations-of-dhcp  
+
 ## Notes for sources
 Get aduser is helpful.  
 "firewall-cmd -–add-port=25/tcp –permanent"  
