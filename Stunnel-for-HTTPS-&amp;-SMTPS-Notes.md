@@ -40,7 +40,7 @@ Then I created a certificate for https with the command:
 * **sudo openssl req -new -x509 -key key.pem -out cert.pem -days 1095**  
 It will then ask a series of questions which you should give appropriate answers for (NOTE: For "Common Name" field enter the FQDN of the server and for the "Email Address" field leave it blank.)  
 
-I would then enter the https command again, changing "cert.pem" to "cert2.pem" and entering the appropriate information for that system.  
+I would then enter the above command again, changing "cert.pem" to "cert2.pem" and entering the appropriate information for that system like the "Common Name".  
 
 I then added this information to the file "stunnel.pem" with the command:
 * **cat key.pem cert.pem cert2.pem >> /etc/stunnel/stunnel.pem**
