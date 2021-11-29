@@ -6,4 +6,4 @@ You should have completed all other SYS-255 entries.
 # Setup notes
 As the setup is quite uniform, it is contained all on 1 page:  
 
-[[Stunnel for HTTPS & SMTPS Notes]]
+[[Stunnel for HTTPS and SMTPS Notes]]
