@@ -1,4 +1,4 @@
-This page is a copy of the week 13 notes for syslog and auditd:
+This page is a copy of the week 13 notes for syslog and auditd:  
 Week 13 - Class Notes  
 Syslog  
 Default port 514/UDP.   Newer versions of syslog applications provide support for TCP and can use any arbitrary port.  
