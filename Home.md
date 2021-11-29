@@ -15,4 +15,7 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 * [[SYS255-Entry for: Linux Domain Join]]
 * [[SYS255-Entry for: Apache Logging]]
 * [[SYS255-Entry for: Create File Shares]]
-* [[SYS255-Entry for: Week 13 - Class Notes]]
+
+### Notes
+* [[SYS255 Notes]]
+* [[Sources for Network Rebuild (Practical Assessment 2)]]
