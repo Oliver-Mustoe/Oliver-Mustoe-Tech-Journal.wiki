@@ -4,6 +4,10 @@ In this page I detail how I setup ansible along with a Playbook example.
 First I installed Ansible on the Linux workstation I was working on with the command:
 * sudo apt install ansible
 
+Then I added my ssh key to the hosts I wanted to use (if I didn't have a key I would create one with the command "ssh-keygen -t rsa -b 4096") with the command:
+* ssh-copy-id < USER >@< HOST >  
+**NOTE:** Replace the sections that are <> with relevant information.  
+
 Then I edited the file /etc/ansible/hosts with the command:
 * sudo nano /etc/ansible/hosts
 
