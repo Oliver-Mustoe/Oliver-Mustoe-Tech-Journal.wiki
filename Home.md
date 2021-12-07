@@ -17,6 +17,7 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 * [[SYS255-Entry for: Create File Shares]]
 * [[SYS255-Entry for: Week 13 - Class Notes]]
 * [[SYS255-Entry for: Stunnel Lab]]
+* [[SYS255-Entry for: Ansible Lab]]
 
 ### Notes
 * [[SYS255 Notes]]
