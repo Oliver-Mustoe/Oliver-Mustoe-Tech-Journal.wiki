@@ -8,15 +8,16 @@ Then I edited the file /etc/ansible/hosts with the command:
 * sudo nano /etc/ansible/hosts
 
 After that I added the following information to the file:
-> [< GROUP NAME >:vars]  
-> ansible_user=< ENTER A USERNAME HERE!!!!! >  
-> ansible_become=yes  
-> ansible_become_method=sudo  
->   
-> [< GROUP NAME >]  
-> < EXAMPLE_IP >  
-> < EXAMPLE_IP >  
-
+```
+ [< GROUP NAME >:vars]  
+ ansible_user=< ENTER A USERNAME HERE!!!!! >  
+ ansible_become=yes  
+ ansible_become_method=sudo  
+   
+ [< GROUP NAME >]  
+ < EXAMPLE_IP >  
+ < EXAMPLE_IP >  
+```
 **NOTE:** Replace the sections that are <> with relevant information. If you are using systems without duplicate accounts (same username and pass), you can not use this configuration.
 
 To test my configuration is working I ran the command, and entered my password at the prompt:
@@ -28,16 +29,18 @@ First I created a YAML file, file format for Ansible playbooks, with the command
 * nano upgrade.yml
 
 Where I entered the following text:
-> ---  
-> - name: Check for upgrades  
->   hosts: all  
->   become: true  
+```
+ ---  
+ - name: Check for upgrades  
+   hosts: all  
+   become: true  
 
->   tasks:  
->    - name: Upgrading  
->      yum:  
->        name: "*"  
->        state: latest  
+   tasks:  
+    - name: Upgrading  
+      yum:  
+        name: "*"  
+        state: latest 
+```  
 
 Which will upgrade all of my hosts in my /etc/ansible/hosts, to run the playbook enter the command:
 * ansible-playbook --ask-become-pass upgrade.yml
