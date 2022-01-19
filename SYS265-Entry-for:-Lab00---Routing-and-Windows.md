@@ -11,5 +11,3 @@ First lab in course.
 
 # 3 Expanded Ideas
 These are 3 terms or topics from the lecture or lab that I wanted to learn more about, and my research results.
-
-# Reflection
