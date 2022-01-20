@@ -39,7 +39,7 @@ First I edited the VM hardware settings for WKS01 and set the following setting:
 
 I then saved these settings and booted up the machine, if it asks for “Connect Now to Save Time Later” > Select No and if you can adjust privacy settings turn everything off, and logged in with the default Windows 10 credentials, found [here](https://docs.google.com/document/d/1h97gchVRnHQyo4mL3GtkHYTuKJqeFtwbqCwcLnZ1Reo/edit).  
 
-First I created a local administer account by: searching for and selecting "lusrmgr.msc" > right clicked "Users" and clicked to add a new user > gave the account the username oliver.mustoe-loc > created a password and filled it in > set password to never expire > click create. Then I added the account to the local administrator's group by right clicking the account and selecting properties > entering "Administrators" into the textbox > click ok > click apply and ok. I then relogged back into the computer with my new local administrator.  
+First I created a local administer account by: Searching for and selecting "lusrmgr.msc" > Right clicked "Users" and clicked to add a new user > Gave the account the username oliver.mustoe-loc > Created a password and filled it in > Set password to never expire > Click create. Then I added the account to the local administrator's group by right clicking the account and selecting properties > Entering "Administrators" into the textbox > Click ok > Click apply and ok. I then relogged back into the computer with my new local administrator.  
 
 Then I set a static IP address for WKS01 by doing the following: Click the network icon in the lower left > Click "Network & Internet settings" > Scroll and click "Change adapter options" > Right click "Ethernet0" and select "Properties" > Click on "Internet Protocol Version 4 (TCP/IPv4)" and selected "Properties" > and then set the following information:
 * IP address: 10.0.5.100
@@ -85,9 +85,33 @@ Then I installed a forest with the name "oliver.local" with the command "Install
 To check that it worked, I ran the command "whoami" which should show "oliver\administrator" which shows that the administrator account is now a domain admin.
 
 ## WKS01: Part 2
-I then went back to my WKS01 and in the same place that I changed the IP address and set the DNS to 10.0.5.5.  
+I then went back to my WKS01 and in the same place that I set the IP address I set the DNS to 10.0.5.5.  
 
 Then I went back to the same place that I changed the name of the name of the machine and changed the "Member of" select to Domain and entered "oliver.local". I then when prompted signed in with the administrator account created on AD01. Then I relogged into WKS01 with the administrator account from AD01 (must add "@oliver.local" to the end of the username when logging in), and tested and successfully pinged around the network and google.com
 
 ## MGMT01
-First I booted up the machine and logged in with the default server credentials  found [here](https://docs.google.com/document/d/1h97gchVRnHQyo4mL3GtkHYTuKJqeFtwbqCwcLnZ1Reo/edit)
+First I edited the VM hardware settings for WKS01 and set the following setting:
+* Network adapter 1 set to SYS-265-01-LAN-oliver.mustoe  
+
+Then I booted up the machine and logged in with the default server credentials found [here](https://docs.google.com/document/d/1h97gchVRnHQyo4mL3GtkHYTuKJqeFtwbqCwcLnZ1Reo/edit). From here I used the same methods that I used on WKS01 to change the following settings:
+* IP address: 10.0.5.10
+* Subnet mask: 255.255.255.0
+* Default gateway: 10.0.5.2
+* DNS: 10.0.5.5
+* Joined the domain "oliver.local"  
+* Hostname: mgmt01-oliver (REQUIRES RESTART!!!)  
+(**NOTE:** I could have also used sconfig to set these settings)  
+
+Then I relogged into the computer with the credentials created on AD01.  
+
+After relogging I opened up server manager > Clicked "Manage" > Clicked "Add Roles and Features" > Clicked next > Made sure role-based was selected and clicked next > Selected "mgmt01-oliver.local.local" from the pool and clicked next > Clicked next > In the features tab scrolled down to "Remote Server Administration Tools" and clicked to expand > Clicked to expand "Role Administration Tools" > Then checked the following:
+* AD DS and AD LDS Tools
+* DHCP Server Tools
+* DNS Server Tools
+* File Services Tools (don't expand)
+
+After those installed I clicked "Manage" > Clicked "Add Servers" > Clicked "Find Now" and select "ad01-oliver" from the list.  
+
+I then went to the "AD DS" section > Right clicked AD01 > Clicked "Active Directory Users and Computers" > Clicked "oliver.local" > Right clicked "Users" on the left > hovered over "New" and selected user > Created a user with the User logon name "oliver.mustoe", along with a password that does not expire.  
+
+I then created a second user with the User logon name "oliver.mustoe-adm" with a password that doesn't expire. I also added this user to the domain admin group by double clicking the user folder > right clicking the user > Clicked "Add to a group..." > Then entering "Domain Admins" into the text box and clicking ok.
