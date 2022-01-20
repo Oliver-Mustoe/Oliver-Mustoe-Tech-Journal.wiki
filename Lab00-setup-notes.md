@@ -2,7 +2,7 @@ This section details how I created a simple network with a Firewall, an Active D
 
 # Notes
 ## FW01
-First edited the VM hardware settings for fw01 and set the following settings:
+First I edited the VM hardware settings for fw01 and set the following settings:
 * Network Adapter 1 set to SYS-265-01-WAN
 * Network Adapter 2 set to SYS-265-01-LAN-oliver.mustoe  
 (**NOTE:** If there is not a Network adapter 2, click on the upper right ADD NEW DEVICES > click Network Adapter > then press OK > then edit the settings again like above for the second adapter)  
@@ -29,4 +29,19 @@ Then I selected option 2 and set the following settings:
 * Press 'ENTER' on the upstream gateway prompt
 * Press 'ENTER' Leave IPv6 config blank
 * Press 'N' to not enable LAN DHCP server
-* Press 'N' for no HTTP as the webConfigurator protocol 
+* Press 'N' for no HTTP as the webConfigurator protocol  
+
+To test that this configuration was working, I selected option 8 for Powershell and saw if I could ping google.com with the command "ping google.com".  
+
+## WKs01: Part 1
+First I edited the VM hardware settings for fw01 and set the following setting:
+* Network adapter 1 set to SYS-265-01-LAN-oliver.mustoe
+
+I then saved these settings and booted up the machine, if it asks for “Connect Now to Save Time Later” > Select No and if you can adjust privacy settings turn everything off, and logged in with the default Windows 10 credentials, found [here](https://docs.google.com/document/d/1h97gchVRnHQyo4mL3GtkHYTuKJqeFtwbqCwcLnZ1Reo/edit).  
+
+The first things I did was set a static IP address for WKS01 with the following route: Click the network icon in the lower left > Click "Network & Internet settings" > Scroll and click "Change adapter options" > Right click "Ethernet0" and select "Properties" > Click on "Internet Protocol Version 4 (TCP/IPv4)" and selected "Properties" > and then set the following information:
+* IP address: 10.0.5.100
+* Subnet mask: 255.255.255.0
+* Default gateway: 10.0.5.2
+* Preferred DNS server: 10.0.5.2  
+
