@@ -102,7 +102,7 @@ Then I booted up the machine and logged in with the default server credentials f
 * Hostname: mgmt01-oliver (REQUIRES RESTART!!!)  
 (**NOTE:** I could have also used sconfig to set these settings)  
 
-Then I relogged into the computer with the credentials created on AD01.  
+Then I relogged into the computer with the credentials created on AD01 (add "@oliver.local" to the end of the username when logging in).  
 
 After relogging I opened up server manager > Clicked "Manage" > Clicked "Add Roles and Features" > Clicked next > Made sure role-based was selected and clicked next > Selected "mgmt01-oliver.local.local" from the pool and clicked next > Clicked next > In the features tab scrolled down to "Remote Server Administration Tools" and clicked to expand > Clicked to expand "Role Administration Tools" > Then checked the following:
 * AD DS and AD LDS Tools
@@ -114,4 +114,6 @@ After those installed I clicked "Manage" > Clicked "Add Servers" > Clicked "Find
 
 I then went to the "AD DS" section > Right clicked AD01 > Clicked "Active Directory Users and Computers" > Clicked "oliver.local" > Right clicked "Users" on the left > hovered over "New" and selected user > Created a user with the User logon name "oliver.mustoe", along with a password that does not expire.  
 
-I then created a second user with the User logon name "oliver.mustoe-adm" with a password that doesn't expire. I also added this user to the domain admin group by double clicking the user folder > right clicking the user > Clicked "Add to a group..." > Then entering "Domain Admins" into the text box and clicking ok.
+I then created a second user with the User logon name "oliver.mustoe-adm" with a password that doesn't expire. I also added this user to the domain admin group by double clicking the user folder > right clicking the user > Clicked "Add to a group..." > Then entering "Domain Admins" into the text box and clicking ok.  
+
+I then relogged into the system with the newly created Domain Admin account "oliver.mustoe-adm" (add "@oliver.local" to the end of the username when logging in). (**NOTE:** If AD01 doesnt)
