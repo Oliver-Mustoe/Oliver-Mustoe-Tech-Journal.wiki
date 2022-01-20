@@ -88,3 +88,5 @@ To check that it worked, I ran the command "whoami" which should show "oliver\ad
 I then went back to my WKS01 and in the same place that I changed the IP address and set the DNS to 10.0.5.5.  
 
 Then I went back to the same place that I changed the name of the name of the machine and changed the "Member of" select to Domain and entered "oliver.local". I then when prompted signed in with the administrator account created on AD01. Then I relogged into WKS01 with the administrator account from AD01 (must add "@oliver.local" to the end of the username when logging in), and tested and successfully pinged around the network and google.com
+
+## MGMT01
