@@ -9,7 +9,7 @@ First I edited the VM hardware settings for fw01 and set the following settings:
 
 After this I booted up fw01 and edited the interfaces, option 1, to match the following:
 * WAN interface assigned to em0
-* LAN interface assigned to em1
+* LAN interface assigned to em1  
 (**NOTE:** Do not configure VLANs, and if prompted for optional interface select "ENTER")  
 
 Then I selected option 2 and set the following settings:  
@@ -24,7 +24,7 @@ Then I selected option 2 and set the following settings:
 
 **LAN interface - em1**
 * Press 'N' for no DHCP
-* Set the interface's IPV4 address to 10.0.7.2
+* Set the interface's IPV4 address to 10.0.5.2
 * Set the interface's IPV4 subnet bit count to a 24 bit count
 * Press 'ENTER' on the upstream gateway prompt
 * Press 'ENTER' Leave IPv6 config blank
@@ -55,6 +55,7 @@ This will prompt a restart which I did, after signing back into WKS01 I used a w
 * Domain: oliver.local
 * DNS Servers: 8.8.8.8  
 * Press "Save"  
+
 Then I clicked the "Interfaces" tab, selected "WAN" and did the following:
 * Unchecked Block private networks from entering via WAN
 * Press "Save"
@@ -65,17 +66,20 @@ To check that my configuration was working I successfully pinged the default gat
 First I edited the VM hardware settings for AD01 and set the following setting:
 * Network adapter 1 set to SYS-265-01-LAN-oliver.mustoe
 
-First I set a new administrator password, **SAVE THIS**, then logged in, then used the command "sconfig" where I set the following:
+Then I set a new administrator password, **SAVE THIS**, then logged in, then used the command "sconfig" where I set the following:  
 **In option 8 > selecting the network adapter, option 1**
 * S for static
 * IP address: 10.0.5.5
 * Subnet mask: 255.255.255.0
-* Default gateway:10.0.5.2
-**In option 8 > selecting the network adapter, option 2**
-* Prefered DNS Server: 10.0.5.2
-**In option 5**
-* Make sure that updates are set to "Manual"
-**In option 2**
+* Default gateway:10.0.5.2  
+
+**In option 8 > selecting the network adapter, option 2**  
+* Prefered DNS Server: 10.0.5.2  
+
+**In option 5**  
+* Make sure that updates are set to "Manual"  
+
+**In option 2**  
 * Set the computer name to AD01-oliver (Will cause a reboot!!!)
 
 Then I exited sconfig, option 15, and invoked powershell with the command "powershell", and entered the following command to install Active Directory: "Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools".  
@@ -87,7 +91,7 @@ To check that it worked, I ran the command "whoami" which should show "oliver\ad
 ## WKS01: Part 2
 I then went back to my WKS01 and in the same place that I set the IP address I set the DNS to 10.0.5.5.  
 
-Then I went back to the same place that I changed the name of the name of the machine and changed the "Member of" select to Domain and entered "oliver.local". I then when prompted signed in with the administrator account created on AD01. Then I relogged into WKS01 with the administrator account from AD01 (must add "@oliver.local" to the end of the username when logging in), and tested and successfully pinged around the network and google.com
+Then I went back to the same place that I changed the name of the name of the machine and changed the "Member of" select to Domain and entered "oliver.local". I then when prompted signed in with the administrator account created on AD01. Then I relogged into WKS01 with the administrator account from AD01 (must add "@oliver.local" to the end of the username when logging in),and successfully pinged around the network and google.com
 
 ## MGMT01
 First I edited the VM hardware settings for WKS01 and set the following setting:
@@ -108,14 +112,16 @@ After relogging I opened up server manager > Clicked "Manage" > Clicked "Add Rol
 * AD DS and AD LDS Tools
 * DHCP Server Tools
 * DNS Server Tools
-* File Services Tools (don't expand)
+* File Services Tools (don't expand)  
 
-After those installed I clicked "Manage" > Clicked "Add Servers" > Clicked "Find Now" and select "ad01-oliver" from the list.  
+Then continued on with the setup and installed the selected features.
+
+After those installed I clicked "Manage" > Clicked "Add Servers" > Clicked "Find Now" and selected "ad01-oliver" from the list.  
 
 I then went to the "AD DS" section > Right clicked AD01 > Clicked "Active Directory Users and Computers" > Clicked "oliver.local" > Right clicked "Users" on the left > hovered over "New" and selected user > Created a user with the User logon name "oliver.mustoe", along with a password that does not expire.  
 
 I then created a second user with the User logon name "oliver.mustoe-adm" with a password that doesn't expire. I also added this user to the domain admin group by double clicking the user folder > right clicking the user > Clicked "Add to a group..." > Then entering "Domain Admins" into the text box and clicking ok.  
 
-I then relogged into the system with the newly created Domain Admin account "oliver.mustoe-adm" (add "@oliver.local" to the end of the username when logging in). (**NOTE:** If AD01 doesn't show up in the servers list, add it the same way as above.)  
+I then relogged into the system with the newly created Domain Admin account "oliver.mustoe-adm" (add "@oliver.local" to the end of the username when logging in). (**NOTE:** If AD01 doesn't show up in the servers list in server manager, add it the same way as above.)  
 
-I then went into the "DNS" section > Right clicked AD01 and selected "DNS Manager" > Right clicked "Reverse Lookup zone" and selected the first option to create a new zone > Went along the setup wizard and filled in "10.0.5" in the network ID section. I then went into the forward lookup zone > Went into oliver.local > and added A records for the all of the machines in this notes making sure that the option for a pointer record is checked/edited each already made record to have a pointer record. 
+I then went into the "DNS" section in server manager > Right clicked AD01 and selected "DNS Manager" > Right clicked "Reverse Lookup zone" and selected the first option to create a new zone > Went along the setup wizard and filled in "10.0.5" in the network ID section. I then went into the forward lookup zone > Went into oliver.local > and added A records for the all of the machines in this notes making sure that the option for a pointer record is checked/edited each already made record to have a pointer record. 
