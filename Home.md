@@ -21,6 +21,7 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 
 ### SYS-265 Journals
 * [[SYS265-Entry for: Lab00 - Routing and Windows]]
+* [[SYS265-Entry for: Assignment - DHCP]]
 ### Notes
 * [[SYS255 Notes]]
 * [[Sources for Network Rebuild (Practical Assessment 2)]]
