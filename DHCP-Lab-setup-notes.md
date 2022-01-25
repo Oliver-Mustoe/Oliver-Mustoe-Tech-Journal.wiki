@@ -58,4 +58,4 @@ Activate Scope:
 
 Then I pressed "finish" and exited the installer. I then went to wks01-oliver (as I would with any other workstation that was using DHCP) and went into the same place that I set the IP address for the workstation and changed from a static IP to a dynamic IP. Explained here in a modified version from [[Lab00 setup notes]]:
 
-I set a dynamic IP address for wks01-oliver by doing the following: Click the network icon in the lower left > Click "Network & Internet settings" > Scroll and click "Change adapter options" > Right click "Ethernet0" and select "Properties" > Click on "Internet Protocol Version 4 (TCP/IPv4)" and selected "Properties" > made sure that for both sections "Obtain an IP address automatically" is selected.
+I set a dynamic IP address for wks01-oliver by doing the following: Click the network icon in the lower left > Click "Network & Internet settings" > Scroll and click "Change adapter options" > Right click "Ethernet0" and select "Properties" > Click on "Internet Protocol Version 4 (TCP/IPv4)" and selected "Properties" > made sure that for both sections "Obtain an IP address automatically" is selected > clicked ok.
