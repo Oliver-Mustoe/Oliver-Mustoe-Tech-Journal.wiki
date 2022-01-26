@@ -1,4 +1,4 @@
-In this Lab we established DHCP services.
+In this Lab we established DHCP services on our network.
 
 # Prerequisites
 * [[SYS265-Entry for: Lab00 - Routing and Windows]]
