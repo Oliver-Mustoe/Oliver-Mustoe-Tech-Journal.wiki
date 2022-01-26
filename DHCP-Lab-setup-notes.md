@@ -27,12 +27,12 @@ Main Screen:
 
 Scope Name:
 * Name: SYS265
-* Description: <whatever you want>  
+* Description: (whatever you want)  
 
 IP Address Range
 * Start IP address: 10.0.5.150
 * End IP address: 10.0.5.175
-* Subnet mask/length: 24/255.255.255.0  
+* Subnet mask/length: 255.255.255.0/24  
 
 Add Exclusions and Delay
 * I did not set anything for this section since my reserved IP's are not in the IP range.  
