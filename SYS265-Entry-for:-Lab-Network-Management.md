@@ -9,12 +9,14 @@ In this Lab we added SNMP functionality to our network.
 # 3 Expanded Ideas
 These are 3 terms or topics from the lecture or lab that I wanted to learn more about, and my research results.
 
-**SNMP:** Upstream is sending data from a local system to a remote system. This can include data such as files or emails, but it also can refer to signals transmitted from a users computer to a cable provider. It is extremely important in peer-to-peer software. It is often slower than is counterpart downstream since less banswith is reserved for upstream traffic.  
+**SNMP:** SNMP, Simple Network Management Protocol, is a protocol in networking that is used for managing and monitoring network-connected devices. The protocol is embedded in numerous types of local devices. It is used as a common mechanism for relaying network information for network devices in LAN and WAN. In the OSI model it is an application layer protocol.  
 
-> SOURCE: https://www.techopedia.com/definition/9866/upstream-networking  
+> SOURCE:https://www.thousandeyes.com/learning/techtorials/snmp-simple-network-management-protocol#:~:text=Simple%20Network%20Management%20Protocol%20(SNMP)%20is%20a%20networking%20protocol%20used,devices%20in%20Internet%20Protocol%20networks.&text=SNMP%20provides%20a%20common%20mechanism,vendor%20LAN%20or%20WAN%20environments.  
 
-**CLI:** CLI stands for Command Line Interface, which is a user-friendly interface mostly used for the management of network devices. It allows for easy communication between a user and any computer component/applications. It is a essential component of modern networking.  
-> SOURCE: https://www.webnms.com/cagent/help/technology_used/c_cli_overview_tech.html#:~:text=Command%20Line%20Interface%20is%20a,operating%20system%2C%20and%20other%20applications.  
+**ASCII:** ASCII, American Standard Code for Information Interchange, is the numerical representation of characters in computing. This is needed for humans to be able to use computers, since computers only do numbers and humans prefer characters.  
+   
+> SOURCE:https://www.asciitable.com/  
 
-**Active Directory Forest:** An Active directories top logical container for its configuration files is called a Forest. It is a logical structure that is created by combining at least 2 domain trees, domain/s inside of another root domain.  
-> SOURCE:https://www.varonis.com/blog/active-directory-forest#:~:text=An%20Active%20Directory%20forest%20(AD,%2C%20computers%2C%20and%20group%20policies.
+**tcpdump:** "tcpdump" is a command that prints to a user a packets contents on a network interface. It can be run with numerous flags that can save the packet data file or keep it running continually.  
+
+> SOURCE:https://www.tcpdump.org/manpages/tcpdump.1.html
