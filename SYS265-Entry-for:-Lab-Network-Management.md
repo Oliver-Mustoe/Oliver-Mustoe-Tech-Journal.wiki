@@ -1,15 +1,15 @@
 In this Lab we added SNMP functionality to our network.
 
 # Prerequisites
-First lab in course.
+* [[SYS265-Entry for: Lab00 - Routing and Windows]]
 
 # Setup notes
-[[Lab00 setup notes]]
+[[Lab Network Management setup notes]]
 
 # 3 Expanded Ideas
 These are 3 terms or topics from the lecture or lab that I wanted to learn more about, and my research results.
 
-**Upstream:** Upstream is sending data from a local system to a remote system. This can include data such as files or emails, but it also can refer to signals transmitted from a users computer to a cable provider. It is extremely important in peer-to-peer software. It is often slower than is counterpart downstream since less banswith is reserved for upstream traffic.  
+**SNMP:** Upstream is sending data from a local system to a remote system. This can include data such as files or emails, but it also can refer to signals transmitted from a users computer to a cable provider. It is extremely important in peer-to-peer software. It is often slower than is counterpart downstream since less banswith is reserved for upstream traffic.  
 
 > SOURCE: https://www.techopedia.com/definition/9866/upstream-networking  
 
