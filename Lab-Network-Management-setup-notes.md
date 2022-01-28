@@ -46,4 +46,16 @@ I then installed the SNMP client on nmon01 with the command: "sudo yum install n
 
 I checked that everything was working correctly by using the command "snmpwalk -Os -c SYS265 -v2c fw01-oliver system" on nmon01. This showed the SNMP values set earlier for the firewall.  
 
-Then I installed SNMPD, an SNMP Server, on web01 with the command: sudo yum install net-snmp-utils net-snmp.
+Then I installed SNMPD, an SNMP Server, on web01 with the command: "sudo yum install net-snmp-utils net-snmp".  
+
+I then made a copy of the file "/etc/snmp/snmpd.conf", and then edited to change it from the default configuration with the command "vi /etc/snmp/snmpd.conf". The only thing that should be in the file is the following:  
+"com2sec myNetwork 10.0.5.0/24 SYS265  
+group myROGroup v2c myNetwork  
+view all included .1 80  
+access myROGroup "" any noauth exact all none none"  
+
+I checked that everything was working correctly by using the command "snmpwalk -Os -c SYS265 -v2c web01-oliver system" on nmon01. This showed the SNMP values for web01.  
+
+I installed the SNMP Service Feature on ad01 using server manager on mgmt01 by clicking "Manage" > Clicked "Add Roles and Features" > Clicked next > Made sure role-based was selected and clicked next > Selected "ad01-oliver.local.local" from the pool and clicked next > Clicked next > In the features tab scrolled down to "SNMP Service" and made sure it was selected > continued on until the confirmation screen and clicked to enable restarting the server if need be. 
+
+After that was done I installed the SNMP Service Feature on mgmt01 using server manager on mgmt01 by clicking "Manage" > Clicked "Add Roles and Features" > Clicked next > Made sure role-based was selected and clicked next > Selected "mgmt01-oliver.local.local" from the pool and clicked next > Clicked next > In the features tab scrolled down to "Remote Server Administration Tools" and expanded it > expanded "Feature Administration Tools" > selected "SNMP Tools" > continued on until the confirmation screen and installed.
