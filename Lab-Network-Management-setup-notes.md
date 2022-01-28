@@ -1,7 +1,9 @@
 In this page I detail the configuration of SNMP services on ad01, web01, and ad01. Along with some setup notes for the new network monitoring system nmon01, a CentOS 7 system, and web01, same OS as nmon01. **NOTE:** All the new systems should have A and PTR records, how to do that is contained in previous lab entries. I.E [[SYS265-Entry for: Lab00 - Routing and Windows]] sections "MGMT01".
 
 # Notes
-First I booted up web01, entered the login information found [here](https://docs.google.com/document/d/1h97gchVRnHQyo4mL3GtkHYTuKJqeFtwbqCwcLnZ1Reo/edit), and used the command "nmtui" where I did the following :  
+First I made sure that both of the new boxs, nmon01 and web01, network interface 1 was set to LAN.  
+
+Then I booted up web01, entered the login information found [here](https://docs.google.com/document/d/1h97gchVRnHQyo4mL3GtkHYTuKJqeFtwbqCwcLnZ1Reo/edit), and used the command "nmtui" where I did the following :  
 
 (**NOTE:** All information in **BOLD** in the setup of web01 is what has to be changed for nmon01. This is possible since the process is the same for both systems just with different IPs, hostnames, etc.)
 
@@ -24,8 +26,24 @@ I then rebooted the machine I was working on, whether that be web01 or nmon01, a
 I also disabled root SSH login doing the following on both systems:
 * Edit sshd_config with the command "vi /etc/ssh/sshd_config"
 * Change the line "#PermitRootLogin yes" to "PermitRootLogin no" (note the lack on #)
-* Restart 
+* Restart sshd with the command "/etc/init.d/sshd restart"  
+SOURCE: https://mediatemple.net/community/products/dv/204643810/how-do-i-disable-ssh-login-for-the-root-user
 
 **NOTE:** Whenever web01 and nmon01 are mention from now on, it will be in the context of them being SSH'd into using PuTTY from mgmt01 using the newly created user.  
 
-Then from wks01 I went to the pfsense firewall configuration, "https://10.0.5.2" is the address in the browser, and set the following information
+Then from wks01 I went to the pfsense firewall configuration, "https://10.0.5.2" is the address in the browser, navigated to SNMP section through "Services" > "SNMP" and set the following information:
+* Made sure SNMP was enabled with the check box
+* Made sure the polling number was 161
+* System Location: Lakeside
+* System Contact: Oliver Mustoe
+* Read Community String: SYS265
+* Made sure that SNMP Traps was NOT enabled
+* All of the SNMP modules were checked
+* Made sure that the binded interface was "LAN"
+* Pressed "Save"  
+
+I then installed the SNMP client on nmon01 with the command: "sudo yum install net-snmp-utils".  
+
+I checked that everything was working correctly by using the command "snmpwalk -Os -c SYS265 -v2c fw01-oliver system" on nmon01. This showed the SNMP values set earlier for the firewall.  
+
+Then I installed SNMPD, an SNMP Server, on web01 with the command: sudo yum install net-snmp-utils net-snmp.
