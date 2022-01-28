@@ -21,13 +21,23 @@ I then used the following command: "useradd -mk /etc/skel -s /bin/bash -d /home/
 
 After this I used the command "passwd <username>" and set a password for that user. REMEBER THIS!!!!!!  
 
-I then rebooted the machine I was working on, whether that be web01 or nmon01, and when it restarted logged in with the username set above. To double check everything was working I pinged ad01, google.com, and used the command "ip a" to check my IP was what it was supposed to be.  
-
 I also disabled root SSH login doing the following on both systems:
 * Edit sshd_config with the command "vi /etc/ssh/sshd_config"
 * Change the line "#PermitRootLogin yes" to "PermitRootLogin no" (note the lack on #)
 * Restart sshd with the command "/etc/init.d/sshd restart"  
-SOURCE: https://mediatemple.net/community/products/dv/204643810/how-do-i-disable-ssh-login-for-the-root-user
+SOURCE: https://mediatemple.net/community/products/dv/204643810/how-do-i-disable-ssh-login-for-the-root-user  
+
+I then rebooted the machine I was working on, whether that be web01 or nmon01, and when it restarted logged in with the username set above. To double check everything was working I pinged ad01, google.com, and used the command "ip a" to check my IP was what it was supposed to be.  
+
+I then installed Apache on the web01 system with the command: "sudo yum install httpd".  
+
+Then I started Apache with the command: "sudo systemctl start httpd".  
+
+To verify everything was working I ran the command: "sudo systemctl status httpd", And saw that the service was active and running.  
+
+Next I added the appropriate port to the firewall with the following command: "sudo firewall-cmd ––permanent ––add-port=80/tcp".  
+
+And then I reloaded the firewall with the command: "sudo firewall-cmd ––reload".  
 
 **NOTE:** Whenever web01 and nmon01 are mention from now on, it will be in the context of them being SSH'd into using PuTTY from mgmt01 using the newly created user.  
 
@@ -54,8 +64,24 @@ group myROGroup v2c myNetwork
 view all included .1 80  
 access myROGroup "" any noauth exact all none none"  
 
+I then allowed the appropriate port through the firewall with the command: "sudo firewall-cmd ––permanent ––add-port=161/udp", and then reloaded the firewall the same way I did above.
+
 I checked that everything was working correctly by using the command "snmpwalk -Os -c SYS265 -v2c web01-oliver system" on nmon01. This showed the SNMP values for web01.  
 
 I installed the SNMP Service Feature on ad01 using server manager on mgmt01 by clicking "Manage" > Clicked "Add Roles and Features" > Clicked next > Made sure role-based was selected and clicked next > Selected "ad01-oliver.local.local" from the pool and clicked next > Clicked next > In the features tab scrolled down to "SNMP Service" and made sure it was selected > continued on until the confirmation screen and clicked to enable restarting the server if need be. 
 
 After that was done I installed the SNMP Service Feature on mgmt01 using server manager on mgmt01 by clicking "Manage" > Clicked "Add Roles and Features" > Clicked next > Made sure role-based was selected and clicked next > Selected "mgmt01-oliver.local.local" from the pool and clicked next > Clicked next > In the features tab scrolled down to "Remote Server Administration Tools" and expanded it > expanded "Feature Administration Tools" > selected "SNMP Tools" > continued on until the confirmation screen and installed.
+
+After all of this I opened a PowerShell session on ad01 from mgmt01, right click ad01 in server manager and select "Windows PowerShell", and entered the following command for Remote Computer Management to work: "Set-NetFirewall Rule -DisplayGroup "Remote Even Log Management" -Enabled True"  
+
+I then opened a Remote Computer Management session on ad01, right click ad01 in server manager and select "Computer Management", expanded "Services and Applications" > selected Services> scrolled down to "SNMP Service" where I set the following in the "Security" tab:
+* Made sure "Send authentication trap" was selected
+* Added "SYS265" to the accepted community names section as read only
+* Changed to accept SNMP packets from certain hosts instead of any host
+* Added "nmon01-oliver" to the accepted list  
+
+I then applied the settings, pressed apply, and exited by pressing OK. I then restarted the SNMP service with the button right under the name labeled "restart".  
+
+I checked that everything was working correctly by using the command "snmpwalk -Os -c SYS265 -v2c ad01-oliver system" on nmon01. This showed the SNMP values for ad01.  
+
+As a final check I ran a tcpdump on web01 on it's primary interface, port 161, capturing 10 packets and then dumping them in ASCII format with the command: "sudo tcpdump -i ens192 port 161 -c10 -AAA". I then ran used the snmpwalk command from above against web01, which should show results on web01 that in clear text shows the community string.
