@@ -20,7 +20,7 @@ I then scrolled down and clicked "OK", and navigated back to the initial nmtui s
 I then used the following command: 
 * "useradd -mk /etc/skel -s /bin/bash -d /home/(username) -G wheel (username)",  
 
-on both web01 and nmon01, to add a new local admin user to the system. (**NOTE:** The instances of <username> indicate to enter the username of the user and should not be left <username>).  
+on both web01 and nmon01, to add a new local admin user to the system. (**NOTE:** The instances of <username> indicate to enter the username of the user and should not be left (username).  
 
 After this I used the command:
 * "passwd (username)"  
@@ -29,7 +29,7 @@ and set a password for that user. REMEBER THIS!!!!!!
 
 I also disabled root SSH login doing the following on both systems:
 * Edit sshd_config with the command "vi /etc/ssh/sshd_config"
-* Change the line "#PermitRootLogin yes" to "PermitRootLogin no" (note the lack on #)
+* Change the line "#PermitRootLogin yes" to "PermitRootLogin no" (note the lack of #)
 * Restart sshd with the command "/etc/init.d/sshd restart"  
 SOURCE: https://mediatemple.net/community/products/dv/204643810/how-do-i-disable-ssh-login-for-the-root-user  
 
@@ -100,4 +100,4 @@ I then applied the settings, pressed apply, and exited by pressing OK. I then re
 
 I checked that everything was working correctly by using the command "snmpwalk -Os -c SYS265 -v2c ad01-oliver system" on nmon01. This showed the SNMP values for ad01.  
 
-As a final check I ran a tcpdump on web01 on it's primary interface, port 161, capturing 10 packets and then dumping them in ASCII format with the command: "sudo tcpdump -i ens192 port 161 -c10 -AAA". I then ran used the snmpwalk command from above against web01, which should show results on web01 that in clear text shows the community string.
+As a final check I ran a tcpdump on web01 on it's primary interface, port 161, capturing 10 packets and then dumping them in ASCII format with the command: "sudo tcpdump -i ens192 port 161 -c10 -AAA". I then ran the snmpwalk command from above against web01, which should show results on web01 that in clear text shows the community string.
