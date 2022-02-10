@@ -1,7 +1,8 @@
-In this Lab I constructed a PostgreSQL container database that is accessible via Apache Web server container use a PHP container.
+In this Lab I constructed a PostgreSQL container database that is accessible via a PHP & Apache Web server container .
 
 # Prerequisites
-First lab in course.
+* [[SYS265-Entry for: Lab00 - Routing and Windows]]
+* [[SYS265-Entry for: Containerization with Docker]]
 
 # Setup notes
 [[Docker Project setup notes]]
