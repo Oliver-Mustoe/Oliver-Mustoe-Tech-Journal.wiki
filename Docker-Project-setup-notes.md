@@ -11,3 +11,4 @@ https://github.com/zhao-lin-li/postgresql-with-docker-compose/blob/master/docker
 
 https://levelup.gitconnected.com/creating-and-filling-a-postgres-db-with-docker-compose-e1607f6f882f  
 
+https://docs.docker.com/samples/wordpress/
