@@ -1,6 +1,6 @@
 In this page I detail the basic configuration of my Ubuntu 20.04 cloud server VM, then the setup of Docker & Docker-compose (with tests)
 # Notes
-
+These notes are designed to be done IN ORDER!!!
 ## Ubuntu
 First I changed the VM's adapter to LAN, then booted up the system and logged in with the credentials found [here](https://docs.google.com/document/d/1h97gchVRnHQyo4mL3GtkHYTuKJqeFtwbqCwcLnZ1Reo/edit).  
 
@@ -44,8 +44,46 @@ After that I added the docker repository to APT sources with the command:
 * sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"
 
 As I double check to make sure I was installing from the Docker repo instead of the Ubuntu repo, I ran the command "apt-cache policy docker-ce" and got the following results:
+![2](https://user-images.githubusercontent.com/71083461/153445925-9f46a601-0c24-4cca-974e-09e771613b2e.png)  
 
+After that was checked, I installed docker with the command:
+* sudo apt install docker-ce
 
+And check it's status with the command:
+* sudo systemctl status docker
+
+I decided to add my user to the group "docker" (to avoid having to type sudo when using the docker command) with the following command:
+* sudo usermod -aG docker olivermustoe
+
+Then I entered the command "su - olivermustoe" to relog into my user and checked my current groups with the command "groups" where I saw the docker group added.  
+
+(***NOTE:** It is recommended to run test 1 here!!!)
+# Docker Compose
+I download Docker Compose with the following command:
+* sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+
+(**NOTE:** The version I installed of Docker Compose was "1.27.4". If I wanted to install a later or earlier version I would substitute "1.27.4" in the command with the version of my choice.)  
+
+Then I set the correct permissions so "docker-compose" was executable with the command:
+* sudo chmod +x /usr/local/bin/docker-compose
+
+To double check that Docker Compose was installed and working I ran the command "docker-compose --version" and got the following output:
+![3](https://user-images.githubusercontent.com/71083461/153452083-4f55980d-6293-4c90-a9a7-c396abbced77.png)
+
+# Tests
+These are some good tests to ensure that Docker is working how it should. (**NOTE:** The commands are visible in the screenshots and those are what should be run)
+
+1. Running the hello world application
+![D4](https://user-images.githubusercontent.com/71083461/153453369-581eee65-c2cb-4945-876c-7aea32ccfcc3.png)
+
+2. Pulling a Arch Linux based docker image, invoking a container, running /bin/echo "HELLO SYS265, IT'S A ME, OLIVER" before deleting the container:
+![D6](https://user-images.githubusercontent.com/71083461/153454019-a6d0eeba-963a-4c3a-8b69-0f8654f9b905.png)
+
+# Docker Compose example: WordPress
+First I created a directory for my project, for example if I wanted the directory to be named "my_wordpress" I would run the command "mkdir my_wordpress".  
+
+Then I created, on mgmt01, I opened up notepad and populated it with the following:
+>
 ## Sources
 https://www.linuxtechi.com/assign-static-ip-address-ubuntu-20-04-lts/  
 
