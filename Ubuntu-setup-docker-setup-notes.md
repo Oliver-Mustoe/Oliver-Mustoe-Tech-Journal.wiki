@@ -127,7 +127,12 @@ I then made use of the scp command and ran the following to send the .yml file t
 Then on docker01, inside the directory "mywordpress", I ran the following command to pull the needed Docker images and start wordpress and the mysql database containers:
 * docker-compose up -d
 
-Before I was able to access the wordpress web configuration, I first needed to allow the port through the firewall. I checked the port that
+Before I was able to access the wordpress web configuration, I first needed to allow the port through the firewall. I checked the port that was assigned to the container with the command:
+* docker ps
+
+Which gave the following result:
+![4](https://user-images.githubusercontent.com/71083461/153465057-51ebbb1f-6794-42f0-b670-418160694b24.png)
+(**NOTE:** The "8000"
 ## Sources
 https://www.linuxtechi.com/assign-static-ip-address-ubuntu-20-04-lts/  
 
