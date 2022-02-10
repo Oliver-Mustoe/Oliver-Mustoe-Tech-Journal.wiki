@@ -80,10 +80,54 @@ These are some good tests to ensure that Docker is working how it should. (**NOT
 ![D6](https://user-images.githubusercontent.com/71083461/153454019-a6d0eeba-963a-4c3a-8b69-0f8654f9b905.png)
 
 # Docker Compose example: WordPress
-First I created a directory for my project, for example if I wanted the directory to be named "my_wordpress" I would run the command "mkdir my_wordpress".  
+First I created a directory for my project, for example if I wanted the directory to be named "mywordpress" I would run the command "mkdir mywordpress".  
 
 Then I created, on mgmt01, I opened up notepad and populated it with the following:
->
+```
+version: "3.9"
+    
+services:
+  db:
+    image: mysql:5.7
+    volumes:
+      - db_data:/var/lib/mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: somewordpress
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: wordpress
+      MYSQL_PASSWORD: wordpress
+    
+  wordpress:
+    depends_on:
+      - db
+    image: wordpress:latest
+    volumes:
+      - wordpress_data:/var/www/html
+    ports:
+      - "8000:80"
+    restart: always
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+      WORDPRESS_DB_NAME: wordpress
+volumes:
+  db_data: {}
+  wordpress_data: {}
+```
+
+Then I clicked "File" > clicked "Save As..." > save it as "docker-compose.yml" AND MAKE SURE THAT "Save as type:" WAS SET TO "All Files (*.*)".
+
+I then made use of the scp command and ran the following to send the .yml file to docker01-oliver with the command (**NOTE:** In this command the file is located on the desktop, this command is ran from powershell NOT navigated to the desktop, use TAB when navigating):
+* scp .\Desktop\Test-file.txt olivermustoe@docker01-oliver:/home/olivermustoe/mywordpress  
+
+(This will ask for the password for the account set above)  
+
+Then on docker01, inside the directory "mywordpress", I ran the following command to pull the needed Docker images and start wordpress and the mysql database containers:
+* docker-compose up -d
+
+Before I was able to access the wordpress web configuration, I first needed to allow the port through the firewall. I checked the port that
 ## Sources
 https://www.linuxtechi.com/assign-static-ip-address-ubuntu-20-04-lts/  
 
@@ -100,3 +144,5 @@ https://linuxize.com/post/how-to-use-scp-command-to-securely-transfer-files/
 https://www.layerstack.com/resources/tutorials/How-to-save-a-file-in-Vim-Vi-without-Root-Permission-with-sudo-on-Linux-Cloud-Servers  
 
 https://www.digitalocean.com/community/tutorials/how-to-create-a-new-sudo-enabled-user-on-ubuntu-20-04-quickstart  
+
+https://stackoverflow.com/questions/16525877/how-do-you-display-a-section-of-plain-text-in-github-markdown  
