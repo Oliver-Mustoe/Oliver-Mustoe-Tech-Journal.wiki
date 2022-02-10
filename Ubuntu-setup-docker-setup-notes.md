@@ -73,10 +73,10 @@ To double check that Docker Compose was installed and working I ran the command 
 # Tests
 These are some good tests to ensure that Docker is working how it should. (**NOTE:** The commands are visible in the screenshots and those are what should be run)
 
-1. Running the hello world application
+1. Running the hello world application  
 ![D4](https://user-images.githubusercontent.com/71083461/153453369-581eee65-c2cb-4945-876c-7aea32ccfcc3.png)
 
-2. Pulling a Arch Linux based docker image, invoking a container, running /bin/echo "HELLO SYS265, IT'S A ME, OLIVER" before deleting the container:
+2. Pulling a Arch Linux based docker image, invoking a container, running /bin/echo "HELLO SYS265, IT'S A ME, OLIVER" before deleting the container  
 ![D6](https://user-images.githubusercontent.com/71083461/153454019-a6d0eeba-963a-4c3a-8b69-0f8654f9b905.png)
 
 # Docker Compose example: WordPress
@@ -130,9 +130,20 @@ Then on docker01, inside the directory "mywordpress", I ran the following comman
 Before I was able to access the wordpress web configuration, I first needed to allow the port through the firewall. I checked the port that was assigned to the container with the command:
 * docker ps
 
-Which gave the following result:
-![4](https://user-images.githubusercontent.com/71083461/153465057-51ebbb1f-6794-42f0-b670-418160694b24.png)
-(**NOTE:** The "8000"
+Which gave the following result:  
+![4](https://user-images.githubusercontent.com/71083461/153465057-51ebbb1f-6794-42f0-b670-418160694b24.png)  
+(**NOTE:** The "8000" is the port number we are looking for in this example, could be different based on different applications)  
+
+I then added the port to the firewall (and the port 22 since I was using ssh) with the commands:
+* sudo ufw allow 8000
+* sudo ufw allow 22
+
+Then I started the firewall with the command:
+* sudo ufw enable
+
+On mgmt01 I used a web browser and navigated to "http://docker01-oliver:8000" where I was greeted with the setup for wordpress.  
+
+
 ## Sources
 https://www.linuxtechi.com/assign-static-ip-address-ubuntu-20-04-lts/  
 
