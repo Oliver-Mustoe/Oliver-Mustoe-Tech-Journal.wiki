@@ -11,13 +11,13 @@ Then I setup the proper networking configuration (static IP, Gateway, DNS server
 
 Here is what I edited the file to look like (MAKE IT LOOK EXACTLY LIKE THIS):  
 ![1](https://user-images.githubusercontent.com/71083461/152896171-20c1489d-01ba-4c06-93fe-59fe3ed18d77.png)  
-(**NOTE:** In editing the file I only ever pressed enter after each line which automatically indented the line properly. **NEVER PRESS TAB**, ONLY SPACES IF NEED BE.)
+(**NOTE:** In editing the file I only ever pressed enter after each line which automatically indented the line properly. **NEVER PRESS TAB**, ONLY SPACES IF NEED BE.)  
 
 I then made a sudo enabled user "olivermustoe" with the following commands in order:
 * sudo adduser olivermustoe
 * sudo usermod -aG sudo olivermustoe
 
-Then I restarted the VM, with the command "reboot now", and signed in with my new user and used the command "ip a" to ensure that I had a static IP address.
+Then I restarted the VM, with the command "reboot now", and signed in with my new user and used the command "ip a" to ensure that I had a static IP address.  
 
 I then edited the file "/etc/hosts" with the command "vi /etc/hosts" and added the following line to the file:
 * 127.0.0.1 docker01-oliver persistent-hostname
@@ -35,15 +35,13 @@ First I would update my existing package list with the command:
 Then I installed prerequistite packages with the command:
 * sudo apt install apt-transport-https ca-certificates curl software-properties-common
 
-
 I then added the GPG key for the Docker repository with the command:
 * curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-
 
 After that I added the docker repository to APT sources with the command:
 * sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"
 
-As I double check to make sure I was installing from the Docker repo instead of the Ubuntu repo, I ran the command "apt-cache policy docker-ce" and got the following results:
+As I double check to make sure I was installing from the Docker repo instead of the Ubuntu repo, I ran the command "apt-cache policy docker-ce" and got the following results:  
 ![2](https://user-images.githubusercontent.com/71083461/153445925-9f46a601-0c24-4cca-974e-09e771613b2e.png)  
 
 After that was checked, I installed docker with the command:
@@ -60,24 +58,24 @@ Then I entered the command "su - olivermustoe" to relog into my user and checked
 (***NOTE:** It is recommended to run test 1 here!!!)
 # Docker Compose
 I download Docker Compose with the following command:
-* sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+* sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose  
 
 (**NOTE:** The version I installed of Docker Compose was "1.27.4". If I wanted to install a later or earlier version I would substitute "1.27.4" in the command with the version of my choice.)  
 
 Then I set the correct permissions so "docker-compose" was executable with the command:
 * sudo chmod +x /usr/local/bin/docker-compose
 
-To double check that Docker Compose was installed and working I ran the command "docker-compose --version" and got the following output:
-![3](https://user-images.githubusercontent.com/71083461/153452083-4f55980d-6293-4c90-a9a7-c396abbced77.png)
+To double check that Docker Compose was installed and working I ran the command "docker-compose --version" and got the following output:  
+![3](https://user-images.githubusercontent.com/71083461/153452083-4f55980d-6293-4c90-a9a7-c396abbced77.png)  
 
 # Tests
 These are some good tests to ensure that Docker is working how it should. (**NOTE:** The commands are visible in the screenshots and those are what should be run)
 
 1. Running the hello world application  
-![D4](https://user-images.githubusercontent.com/71083461/153453369-581eee65-c2cb-4945-876c-7aea32ccfcc3.png)
+![D4](https://user-images.githubusercontent.com/71083461/153453369-581eee65-c2cb-4945-876c-7aea32ccfcc3.png)  
 
 2. Pulling a Arch Linux based docker image, invoking a container, running /bin/echo "HELLO SYS265, IT'S A ME, OLIVER" before deleting the container  
-![D6](https://user-images.githubusercontent.com/71083461/153454019-a6d0eeba-963a-4c3a-8b69-0f8654f9b905.png)
+![D6](https://user-images.githubusercontent.com/71083461/153454019-a6d0eeba-963a-4c3a-8b69-0f8654f9b905.png)  
 
 # Docker Compose example: WordPress
 First I created a directory for my project, for example if I wanted the directory to be named "mywordpress" I would run the command "mkdir mywordpress".  
@@ -142,7 +140,6 @@ Then I started the firewall with the command:
 * sudo ufw enable
 
 On mgmt01 I used a web browser and navigated to "http://docker01-oliver:8000" where I was greeted with the setup for wordpress.  
-
 
 ## Sources
 https://www.linuxtechi.com/assign-static-ip-address-ubuntu-20-04-lts/  
