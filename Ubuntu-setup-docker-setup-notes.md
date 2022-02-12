@@ -55,7 +55,7 @@ I decided to add my user to the group "docker" (to avoid having to type sudo whe
 
 Then I entered the command "su - olivermustoe" to relog into my user and checked my current groups with the command "groups" where I saw the docker group added.  
 
-(***NOTE:** It is recommended to run test 1 here!!!)
+(**NOTE:** It is recommended to run test 1 here!!!)
 # Docker Compose
 I download Docker Compose with the following command:
 * sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose  
@@ -80,7 +80,7 @@ These are some good tests to ensure that Docker is working how it should. (**NOT
 # Docker Compose example: WordPress
 First I created a directory for my project, for example if I wanted the directory to be named "mywordpress" I would run the command "mkdir mywordpress".  
 
-Then I created, on mgmt01, I opened up notepad and populated it with the following:
+Then I opened up notepad, on mgmt01, populated it with the following:
 ```
 version: "3.9"
     
