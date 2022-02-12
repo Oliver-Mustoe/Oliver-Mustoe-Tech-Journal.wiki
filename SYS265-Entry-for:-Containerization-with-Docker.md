@@ -9,7 +9,7 @@ In this Lab we configured a Ubuntu 20.04 cloud server and worked with the applic
 # 3 Expanded Ideas
 These are 3 terms or topics from the lecture or lab that I wanted to learn more about, and my research results.
 
-Containerization - To package software code with the OS libraries and dependencies required to run it together creating a container that will run consistently on any infrastructure. A container is a executable unit of software where the packaged libraries, dependencies, and code are all together and can be run on any type of machine. Containers are also lightweight since they share the machine OS's kernel. Containers are very prominent in modern cloud-native applications and are more portable/resource efficient compared to VMs.
+Containerization - To package software code with the OS libraries and dependencies required to run it together creating a container that will run consistently on any infrastructure is containerization. A container is a executable unit of software where the packaged libraries, dependencies, and code are all together and can be run on any type of machine. Containers are also lightweight since they share the machine OS's kernel. Containers are very prominent in modern cloud-native applications and are more portable/resource efficient compared to VMs.
 > SOURCES:  
 https://www.ibm.com/cloud/learn/containerization  
 > https://www.ibm.com/cloud/learn/containers
