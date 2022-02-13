@@ -1,6 +1,6 @@
 In this page I detail the basic configuration of my Ubuntu 20.04 cloud server VM, then the setup of Docker & Docker-compose (with tests)
 # Notes
-These notes are designed to be done IN ORDER!!!
+
 ## Ubuntu
 First I changed the VM's adapter to LAN, then booted up the system and logged in with the credentials found [here](https://docs.google.com/document/d/1h97gchVRnHQyo4mL3GtkHYTuKJqeFtwbqCwcLnZ1Reo/edit).  
 
