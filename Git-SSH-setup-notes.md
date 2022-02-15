@@ -2,8 +2,8 @@ In this page I detail how I configured git on a few different machines, configur
 
 # Notes
 
-## git: Linux Setup
-(**NOTE:** any instance of **BOLD** near code indicates that a different command to run on web-01, it is included with the other setup since they are about the same except for a certain instance. Also, all should be run from inside the repo directory.)  
+## Git: Linux Setup
+(**NOTE:** any instance of **BOLD** in this section near code indicates that a different command to run on web-01, it is included with the other setup since they are about the same except for a certain instance. Also, all should be run from inside the repo directory.)  
 
 First I installed git on docker01 with the command:  
 * sudo apt install git **(sudo yum install git)**  
@@ -11,10 +11,22 @@ First I installed git on docker01 with the command:
 Then I cloned my GitHub repository with the command (**My repository is public, if it was private a different process would be required**):
 * sudo git clone https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal  
 
-If I wanted to change aspects of my repository (referred to repo for short) I would use the following process:
+From here I can use the commands outlined in the section "Pushing/Pulling with git" if I wished to modify the repository or sync my local and remote repositories.
+
+## Git: Windows Setup
+First I downloaded the 64-bit version of the git installer from here, [link](https://git-scm.com/download/win), and opened the installer.  
+
+In the installer I left everything default except for changing the default editor to notepad (for ease of use).  
+
+I then opened then open "Git Bash" and then ran the command to clone my repository:
+* sudo git clone https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal  
+
+(**NOTE:** This will popup a page that asks for GitHub credentials, this is normal and you should enter the credentials for the account)
+
+From here I can use the commands outlined in the section "Pushing/Pulling with git" if I wished to modify the repository or sync my local and remote repositories.  
 
 ## Pushing/Pulling with git
-**NOTE:** Everything in "()" is NOT code but asking you to insert your own information that it requires, such as a name of a file.  
+**NOTE:** Everything in an instance of "()" in this section is NOT code but asking you to insert your own information that it requires, such as a name of a file.  
 
 First I would generate a personal access token, [link to website](https://github.com/settings/tokens), by clicking "Generate new token" > adding a note > setting an expiration date > selecting the scopes of what this token should be able to do, hint: look at the descriptions > click "Generate token" > copy the token.
 
@@ -35,6 +47,4 @@ On any other machines that I have the same local repository on, I will run the f
 I can also use the following command if my local and remote repos get desynced but there have not been any changes made to the local that I wish to push to the remote, essentially setting local and remote to be the same:
 * git checkout
 
-## git: Windows Setup
-First I downloaded 
 ## ssh
