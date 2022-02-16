@@ -47,4 +47,17 @@ On any other machines that I have the same local repository on, I will run the f
 I can also use the following command if my local and remote repos get desynced but there have not been any changes made to the local that I wish to push to the remote, essentially setting local and remote to be the same:
 * git checkout
 
-## ssh
+## SSH
+First, on the machine I wished to SSH from, I created a RSA Keypair with the following command (the "-c" indicates a comment):
+* ssh-keygen -t rsa -C "sys265"    
+
+I then saved the file to the default location and did **NOT** enter a password (just press enter).  
+
+Then I created the following directories in my local repo: linux/public-keys  
+
+I then copied my public key to the newly created directory, sent it to the remote repo, look in "Pushing/Pulling with git", then I changed to the computer I wish to SSH INTO and pulled the newly key.  
+
+Then I ran the following code:
+```
+```
+Can also be found here: [secure-ssh.sh](SYS265/linux/centos7/secure-ssh.sh "secure-ssh.sh")  
