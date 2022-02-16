@@ -109,3 +109,15 @@ echo "Done :)"
 Can also be found here: [secure-ssh.sh](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/bd131588117617cbf4dd105eb48d56739a0a5f38/SYS265/linux/centos7/secure-ssh.sh)  
 
 Finally I tested and was able to SSH into the computer from the the desired host computer.
+
+# Sources
+Sources:
+The sources used for the script are included with it.  
+
+https://git-scm.com/download/linux  
+
+https://www.cloudsavvyit.com/14870/how-to-set-up-https-personal-access-tokens-for-github-authentication/  
+
+https://git-scm.com/docs/git-checkout   
+
+https://www.howtouselinux.com/post/setup-ssh-keys-to-login-linux-without-password   
