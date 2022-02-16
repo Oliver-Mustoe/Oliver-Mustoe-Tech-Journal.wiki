@@ -111,8 +111,8 @@ Can also be found here: [secure-ssh.sh](https://github.com/Oliver-Mustoe/Oliver-
 Finally I tested and was able to SSH into the computer from the the desired host computer.
 
 # Sources
-Sources:
-The sources used for the script are included with it.  
+Sources:  
+The sources used for the script are included with it.   
 
 https://git-scm.com/download/linux  
 
