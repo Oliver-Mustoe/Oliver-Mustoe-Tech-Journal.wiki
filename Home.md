@@ -24,8 +24,8 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 * [[SYS265-Entry for: Assignment - DHCP]]
 * [[SYS265-Entry for: Lab Network Management]]
 * [[SYS265-Entry for: Containerization with Docker]]
-* [[SYS265-Entry for: Docker - Project]]
 * [[SYS265-Entry for: Git + Linux SSH Script]]
+* [[SYS265-Entry for: Docker - Project]]
 ### Notes
 * [[SYS255 Notes]]
 * [[Sources for Network Rebuild (Practical Assessment 2)]]
