@@ -1,6 +1,6 @@
 In this page I describe the steps I took to setup a PostgreSQL container database that is accessible via a PHP & Apache Web server container.
 
-## Basic Setup & Repository creation
+## Code/Github setup
 First, on a Windows machine, I used Visual Studios to create the following files in a folder named "Code_for_docker_project"  
 * docker-compose.yml  
 * dockerproj_dirmaker.bash  
@@ -37,7 +37,7 @@ I populated each file with the following:
 
 I stored the code folder in a folder called "SYS265", then added the code to my repository by going to the code section > Clicking "Upload Files" > drag the folder into the section and click the green "Commit changes" button.
 
-# Installing and setup
+# Installing and setup on docker01
 (**NOTE:** What each file does is described above.)  
 
 I first installed "git" on docker01 with the command:
