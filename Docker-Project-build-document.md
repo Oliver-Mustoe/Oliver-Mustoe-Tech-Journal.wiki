@@ -27,13 +27,13 @@ I populated each file with the following:
 **[Dockerfile](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/Dockerfile)** - A Dockerfile that takes the php-apache image that I need and performs installation of needed extension for "index.php" to work when built in the docker-compose file.  
 ![4](https://user-images.githubusercontent.com/71083461/154535117-51c31cfb-ffce-4484-8e76-ad6bf67a8807.png)  
 
-**[class_to_table.sql](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/class_to_table.sql)** - A sql file that connects to the created database, creates a table with the needed sections, inserts some data in to the table.  
+**[class_to_table.sql](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/class_to_table.sql)** - A sql file that connects to the created database, creates a table with the needed sections, and inserts some data in to the table.  
 ![5](https://user-images.githubusercontent.com/71083461/154535118-6d280a46-a916-46f1-acbf-af59af169ab3.png)  
 
 **[postgresql_apache_setup.bash](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/postgresql_apache_setup.bash)** - A bash file that creates a network for the two containers to function in, connects them to it, runs a .sql file against the database which creates a table with data, copy needed file to mapped web server directory, open the needed port.  
 ![6](https://user-images.githubusercontent.com/71083461/154536440-77b5a961-d780-41f3-8542-10f392ec4ea7.png)  
 
-I stored the code folder in a folder called "SYS265", then added the code to my repository by going to the code section > Clicking "Upload Files" > drag the folder into the section and click the green "Commit changes" button.
+I stored the code folder in a folder called "SYS265", then added the code to my repository by going to the code section > clicking "Upload Files" > drag the folder into the section and click the green "Commit changes" button.
 
 # Installing and setup on docker01
 (**NOTE:** What each file does is described above.)  
