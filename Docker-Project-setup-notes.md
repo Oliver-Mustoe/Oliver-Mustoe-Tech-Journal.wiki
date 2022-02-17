@@ -3,54 +3,105 @@ In this page I describe the steps I took to setup a PostgreSQL container databas
 # Notes
 
 ## Basic Setup & Repository creation
-First, on a Windows machine, I used Visual Studios to create the following files in a folder named "Code_for_docker"  
+First, on a Windows machine, I used Visual Studios to create the following files in a folder named "Code_for_docker_project"  
 * docker-compose.yml  
 * dockerproj_dirmaker.bash  
 * index.php  
 * SOURCES.txt  
+* Dockerfile
+* class_to_table.sql
+* postgresql_apache_setup.bash
 
 I populated each file with the following:  
+(Some comments might be cut out of the screenshot, follow the GitHub link below to the actually files)
 
-**docker-compose.yml** - The docker compose file for this project that performs some setup and downloads the needed images  
-![1](https://user-images.githubusercontent.com/71083461/153768347-3b015580-47bd-4720-ac43-474e0c839025.png)  
+[Code found here!!!](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/Code_for_docker_project)
 
-**dockerproj_dirmaker.bahs** - A bash script that generates the directory structure that the project needs  
-![2](https://user-images.githubusercontent.com/71083461/153768348-163eaa48-131e-4315-894a-ef4e22650e61.png)  
+**docker-compose.yml** - The docker compose file for this project that performs some setup and downloads/builds the needed images.  
+![1](https://user-images.githubusercontent.com/71083461/154535114-71f4c9d4-6f0e-4e0a-8d18-e6f567f2c723.png)  
 
-**index.php** - A PHP file that will display results of the created PostgreSQL table in a webpage  
-![3](https://user-images.githubusercontent.com/71083461/153768349-ef0c4c23-78d4-499e-a740-e7ec5a7cf5ff.png)  
+**dockerproj_dirmaker.bash** - A bash script that generates the directory structure that the project needs and copies all needed files to it.  
+![2](https://user-images.githubusercontent.com/71083461/154535115-998f3889-15d8-435a-b55c-98ceb1b60487.png)  
+
+**index.php** - A PHP file that will display results of the created PostgreSQL table in a webpage.  
+![3](https://user-images.githubusercontent.com/71083461/154535116-abb9e1de-7ecd-4e02-9f5e-b2f146e684ac.png)  
 
 **SOURCES.txt** - The sources used on the above code (no image since this step is a formality not essential to the project working as intended)  
 
-I then created a repository in github (Sign in > Click the cat > Click the "New" button > Name it "Docker-Compose-Project" > Check the box asking to add a README) and added the code folder to it by clicking "Upload Files" > drag the folder into the section and click the green "Commit changes" button.
+**Dockerfile** - A Dockerfile that takes the php-apache image that I need and performs installation of needed extension for "index.php" to work when built in the docker-compose file.  
+![4](https://user-images.githubusercontent.com/71083461/154535117-51c31cfb-ffce-4484-8e76-ad6bf67a8807.png)  
 
+**class_to_table.sql** - A sql file that connects to the created database, creates a table with the needed sections, inserts some data in to the table.  
+![5](https://user-images.githubusercontent.com/71083461/154535118-6d280a46-a916-46f1-acbf-af59af169ab3.png)  
 
-# Using GIT
-I installed "git" on docker01 with the command:
+**postgresql_apache_setup.bash** - A bash file that creates a network for the two containers to function in, connects them to it, runs a .sql file against the database which creates a table with data, copy needed file to mapped web server directory, open the needed port.  
+![6](https://user-images.githubusercontent.com/71083461/154536440-77b5a961-d780-41f3-8542-10f392ec4ea7.png)  
+
+I stored the code folder in a folder called "SYS265", then added the code to my repository by going to the code section > Clicking "Upload Files" > drag the folder into the section and click the green "Commit changes" button.
+
+# Installing and setup
+(**NOTE:** What each file does is described above.)  
+
+I first installed "git" on docker01 with the command:
 * sudo apt install git-all  
 
 Then I used git to clone the created repository with the command:
 * git clone https://github.com/Oliver-Mustoe/Docker-Project-Code.git  
 
-I then moved the file "dockerproj_dirmaker.bash" to the home directory of my user (/home/olivermustoe), and ran it with the command:
+I then ran the file "dockerproj_dirmaker.bash" with the command:  
 * bash dockerproj_dirmaker.bash  
 
-I then moved the file "docker-compose.yml" into the directory "dockerproject" (full path: /home/olivermustoe/dockerproject) and ran it with the command:
-* 
+I then navigated to the newly created directory structure (~/dockerproject) and ran the "docker-compose" file with the command:  
+* docker-compose up -d  
 
-## PostreSQL setup and testing
+I checked here that the containers were working with the command "docker ps" (which I saw two containers running.)  
 
-# Sources (Whole project)
-https://github.com/zhao-lin-li/postgresql-with-docker-compose/blob/master/docker-compose.yml  
+Then I ran the file "postgresql_apache_setup.bash" with the command:
+* bash postgresql_apache_setup.bash
 
-https://levelup.gitconnected.com/creating-and-filling-a-postgres-db-with-docker-compose-e1607f6f882f  
+After this I was able to open up a browser, navigate to "docker01-oliver:1492" and was greeted with the following web page:  
+![7](https://user-images.githubusercontent.com/71083461/154541886-c15b974b-2600-4e51-8f66-f993f3eafcd6.png)  
 
-https://docs.docker.com/samples/wordpress/  
 
-https://codeburst.io/http-server-on-docker-with-https-7b5468f72874  
+# Sources
+https://github.com/zhao-lin-li/postgresql-with-docker-compose/blob/master/docker-compose.yml   
+
+https://levelup.gitconnected.com/creating-and-filling-a-postgres-db-with-docker-compose-e1607f6f882f   
+
+https://docs.docker.com/samples/wordpress/   
+
+https://codeburst.io/http-server-on-docker-with-https-7b5468f72874   
 
 https://zhao-li.medium.com/getting-started-with-postgresql-using-docker-compose-34d6b808c47c   
 
 https://zetcode.com/db/postgresqlphp/read/   
 
-https://www.php.net/manual/en/pgsql.examples-basic.php  
+https://www.php.net/manual/en/pgsql.examples-basic.php   
+
+https://www.guru99.com/create-drop-table-postgresql.html  
+f
+https://docs.opennms.com/horizon/29/deployment/core/getting-started.html   
+
+https://www.tutorialworks.com/container-networking/#:~:text=To%20allow%20two%20Docker%20containers,tables%20on%20your%20operating%20system.   
+
+https://forums.docker.com/t/send-commands-to-container/44385   
+
+https://stackoverflow.com/questions/48692741/how-can-i-make-all-line-endings-eols-in-all-files-in-visual-studio-code-unix  
+
+https://docs.docker.com/engine/reference/commandline/network_rm/  
+
+https://stackoverflow.com/questions/34688465/how-do-i-run-a-sql-file-of-inserts-through-docker-run   
+
+https://gist.github.com/ben-albon/3c33628662dcd4120bf4   
+
+https://benpetering.com/posts/2020/10/25/php-and-postgres-with-docker.html   
+
+https://docs.docker.com/compose/gettingstarted/  
+
+https://www.w3schools.com/sql/sql_insert.asp  
+
+http://joshualande.com/create-tables-sql  
+
+https://stackoverflow.com/questions/12410695/new-line-n-in-php-is-not-working  
+
+https://www.geeksforgeeks.org/php-nl2br-function/#:~:text=The%20nl2br()%20is%20an,using%20any%20of%20the%20following.  
