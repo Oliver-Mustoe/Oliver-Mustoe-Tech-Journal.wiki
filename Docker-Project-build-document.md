@@ -46,10 +46,10 @@ I first installed "git" on docker01 with the command:
 * sudo apt install git-all  
 
 Then I used git to clone the created repository with the command:
-* git clone https://github.com/Oliver-Mustoe/Docker-Project-Code.git  
+* git clone https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal.git  
 
-I then ran the file "DockerProjectRunner.bash" with the command:  
-* bash dockerproj_dirmaker.bash  
+I then moved into the directory Oliver-Mustoe-Tech-Journal > then SYS265 > then Code_for_docker_project then ran the file "DockerProjectRunner.bash" with the command:  
+* bash DockerProjectRunner.bash  
 
 After this I was able to open up a browser, navigate to "docker01-oliver:8008" and was greeted with the following web page:
   
