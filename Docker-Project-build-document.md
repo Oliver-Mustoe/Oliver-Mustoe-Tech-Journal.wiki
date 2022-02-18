@@ -8,7 +8,10 @@ First, on a Windows machine, I used Visual Studios to create the following files
 * SOURCES.txt  
 * Dockerfile
 * class_to_table.sql
-* postgresql_apache_setup.bash
+* postgresql_apache_setup.bash  
+
+If I was doing automatic setup, I also create this file:
+* DockerProjectRunner.bash
 
 I populated each file with the following:  
 (Some comments might be cut out of the screenshot, GitHub links included with the files.)
@@ -32,6 +35,9 @@ I populated each file with the following:
 
 **[postgresql_apache_setup.bash](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/postgresql_apache_setup.bash)** - A bash file that creates a network for the two containers to function in, connects them to it, runs a .sql file against the database which creates a table with data, copy needed file to mapped web server directory, open the needed port.  
 ![6](https://user-images.githubusercontent.com/71083461/154583476-1ec60000-d48e-407c-a7ff-98a1634c2d7d.png)  
+
+**[DockerProjectRunner](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/DockerProjectRunner.bash)** - A bash file that runs other bash files in the project, completing the project in a single script.  
+![7](https://user-images.githubusercontent.com/71083461/154769439-32feb646-4470-414a-84ed-45a2657a7d05.png)  
 
 I stored the code folder in a folder called "SYS265", then added the code to my repository by going to the code section > clicking "Upload Files" > drag the folder into the section and click the green "Commit changes" button.
 
