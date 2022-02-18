@@ -1,4 +1,4 @@
-In this page I describe the steps I took to setup a PostgreSQL container database that is displayed on a webpage via a PHP & Apache Web server container.
+In this page I describe the steps I took to setup a PostgreSQL container database that's contents are displayed on a webpage via a PHP & Apache Web server container.
 
 # Code/Github setup
 First, on a Windows machine, I used Visual Studios to create the following files in a folder named "Code_for_docker_project"  
@@ -9,8 +9,6 @@ First, on a Windows machine, I used Visual Studios to create the following files
 * Dockerfile
 * class_to_table.sql
 * postgresql_apache_setup.bash  
-
-If I was doing automatic setup, I also create this file:
 * DockerProjectRunner.bash
 
 I populated each file with the following:  
@@ -39,9 +37,9 @@ I populated each file with the following:
 **[DockerProjectRunner](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/DockerProjectRunner.bash)** - A bash file that runs other bash files in the project, completing the project in a single script.  
 ![7](https://user-images.githubusercontent.com/71083461/154769439-32feb646-4470-414a-84ed-45a2657a7d05.png)  
 
-I stored the code folder in a folder called "SYS265", then added the code to my repository by going to the code section > clicking "Upload Files" > drag the folder into the section and click the green "Commit changes" button.
+I stored the code folder in a folder called "SYS265", then added the code to my repository by going to the code section > clicking "Upload Files" > drag the folder into the section and click the green "Commit changes" button.  
 
-# Manual install and setup on docker01
+# Automatic install and setup on docker01
 (**NOTE:** What each file does is described above.)  
 
 I first installed "git" on docker01 with the command:
@@ -50,20 +48,11 @@ I first installed "git" on docker01 with the command:
 Then I used git to clone the created repository with the command:
 * git clone https://github.com/Oliver-Mustoe/Docker-Project-Code.git  
 
-I then ran the file "dockerproj_dirmaker.bash" with the command:  
+I then ran the file "DockerProjectRunner.bash" with the command:  
 * bash dockerproj_dirmaker.bash  
 
-I then navigated to the newly created directory structure (~/dockerproject) and ran the "docker-compose" file with the command:  
-* docker-compose up -d  
-
-I checked here that the containers were working with the command "docker ps" (which I saw two containers running.)  
-
-Then I ran the file "postgresql_apache_setup.bash" with the command:
-* bash postgresql_apache_setup.bash
-
-After this I was able to open up a browser, navigate to "docker01-oliver:1492" and was greeted with the following web page:  
-![7](https://user-images.githubusercontent.com/71083461/154541886-c15b974b-2600-4e51-8f66-f993f3eafcd6.png)  
-
+After this I was able to open up a browser, navigate to "docker01-oliver:8008" and was greeted with the following web page:
+  
 
 # Sources
 https://github.com/zhao-lin-li/postgresql-with-docker-compose/blob/master/docker-compose.yml   
