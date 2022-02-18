@@ -1,4 +1,4 @@
-In this page I describe the steps I took to setup a PostgreSQL container database that is accessible via a PHP & Apache Web server container.
+In this page I describe the steps I took to setup a PostgreSQL container database that is displayed on a webpage via a PHP & Apache Web server container.
 
 # Code/Github setup
 First, on a Windows machine, I used Visual Studios to create the following files in a folder named "Code_for_docker_project"  
