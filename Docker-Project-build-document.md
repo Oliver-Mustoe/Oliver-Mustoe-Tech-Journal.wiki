@@ -9,7 +9,6 @@ First, on a Windows machine, I used Visual Studios to create the following files
 * Dockerfile
 * class_to_table.sql
 * postgresql_apache_setup.bash  
-* DockerProjectRunner.bash
 
 I populated each file with the following:  
 (Some comments might be cut out of the screenshot, GitHub links included with the files.)
@@ -32,10 +31,7 @@ I populated each file with the following:
 ![5](https://user-images.githubusercontent.com/71083461/154583474-911cbe36-1c6d-4948-8545-24935dcebf3a.png)  
 
 **[postgresql_apache_setup.bash](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/postgresql_apache_setup.bash)** - A bash file that creates a network for the two containers to function in, connects them to it, runs a .sql file against the database which creates a table with data, copy needed file to mapped web server directory, open the needed port.  
-![6](https://user-images.githubusercontent.com/71083461/154583476-1ec60000-d48e-407c-a7ff-98a1634c2d7d.png)  
-
-**[DockerProjectRunner](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/DockerProjectRunner.bash)** - A bash file that runs other bash files in the project, completing the project in a single script.  
-![7](https://user-images.githubusercontent.com/71083461/154769439-32feb646-4470-414a-84ed-45a2657a7d05.png)  
+![6](https://user-images.githubusercontent.com/71083461/154583476-1ec60000-d48e-407c-a7ff-98a1634c2d7d.png)    
 
 I stored the code folder in a folder called "SYS265", then added the code to my repository by going to the code section > clicking "Upload Files" > drag the folder into the section and click the green "Commit changes" button.  
 
@@ -46,7 +42,7 @@ I first installed "git" on docker01 with the command:
 * sudo apt install git-all  
 
 Then I used git to clone the created repository with the command:
-* git clone https://github.com/Oliver-Mustoe/Docker-Project-Code.git  
+* git clone https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal.git  
 
 I then ran the file "dockerproj_dirmaker.bash" with the command:  
 * bash dockerproj_dirmaker.bash  
@@ -59,23 +55,8 @@ I checked here that the containers were working with the command "docker ps" (wh
 Then I ran the file "postgresql_apache_setup.bash" with the command:
 * bash postgresql_apache_setup.bash
 
-After this I was able to open up a browser, navigate to "docker01-oliver:1492" and was greeted with the following web page:  
-![7](https://user-images.githubusercontent.com/71083461/154541886-c15b974b-2600-4e51-8f66-f993f3eafcd6.png)  
-
-# Automatic install and setup on docker01
-(**NOTE:** What each file does is described above.)  
-
-I first installed "git" on docker01 with the command:
-* sudo apt install git-all  
-
-Then I used git to clone the created repository with the command:
-* git clone https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal.git  
-
-I then moved into the directory Oliver-Mustoe-Tech-Journal > then SYS265 > then Code_for_docker_project then ran the file "DockerProjectRunner.bash" with the command:  
-* bash DockerProjectRunner.bash  
-
-After this I was able to open up a browser, navigate to "docker01-oliver:8008" and was greeted with the following web page:
-  
+After this I was able to open up a browser, navigate to "docker01-oliver:8008" and was greeted with the following web page:  
+![web](https://user-images.githubusercontent.com/71083461/154775114-55d1b685-f21c-4fe9-85ae-b89278077a2c.png)  
 
 # Sources
 https://github.com/zhao-lin-li/postgresql-with-docker-compose/blob/master/docker-compose.yml   
