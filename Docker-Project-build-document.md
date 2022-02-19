@@ -47,8 +47,8 @@ Then I used git to clone the created repository with the command:
 I then ran the file "dockerproj_dirmaker.bash" with the command:  
 * bash dockerproj_dirmaker.bash  
 
-I then navigated to the newly created directory structure (~/dockerproject) and ran the "docker-compose" file with the command:  
-* docker-compose up -d  
+I then navigated to the newly created directory structure (~/dockerproject) and ran the "docker-compose" file (needs sudo privileges) with the command:  
+* sudo docker-compose up -d  
 
 I checked here that the containers were working with the command "docker ps" (which I saw two containers running.)  
 
