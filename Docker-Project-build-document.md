@@ -11,7 +11,7 @@ First, on a Windows machine, I used Visual Studios to create the following files
 * postgresql_apache_setup.bash  
 
 I populated each file with the following:  
-(Some comments might be cut out of the screenshot, GitHub links included with the files.)
+(Some comments might be cut out of the screenshot, GitHub links included with the file names.)
 
 **[docker-compose.yml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/docker-compose.yml)** - The docker compose file for this project that performs some setup and downloads/builds the needed images.  
 ![1](https://user-images.githubusercontent.com/71083461/154583469-28fa1698-2015-4262-ae89-5a27b5830133.png)  
