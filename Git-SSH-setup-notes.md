@@ -3,7 +3,7 @@ In this page I detail how I configured git on a few different machines, configur
 # Notes
 
 ## Git: Linux Setup
-(**NOTE:** any instance of **BOLD** in this section near code indicates that a different command to run on web-01, it is included with the other setup since they are about the same except for a certain instance. Also, all should be run from inside the repo directory.)  
+(**NOTE:** any instance of **(BOLD)** in this section near code indicates that a different command to run on web-01, it is included with this setup since they are about the same except for a certain instance.)  
 
 First I installed git on docker01 with the command:  
 * sudo apt install git **(sudo yum install git)**  
@@ -18,8 +18,8 @@ First I downloaded the 64-bit version of the git installer from here, [link](htt
 
 In the installer I left everything default except for changing the default editor to notepad (for ease of use).  
 
-I then opened then open "Git Bash" and then ran the command to clone my repository:
-* sudo git clone https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal  
+I then opened then opened "Git Bash" and ran the command to clone my repository:
+* git clone https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal  
 
 (**NOTE:** This will popup a page that asks for GitHub credentials, this is normal and you should enter the credentials for the account)
 
@@ -30,7 +30,7 @@ From here I can use the commands outlined in the section "Pushing/Pulling with g
 
 First I would generate a personal access token, [link to website](https://github.com/settings/tokens), by clicking "Generate new token" > adding a note > setting an expiration date > selecting the scopes of what this token should be able to do, hint: look at the descriptions > click "Generate token" > copy the token.
 
-I then would edit the repo directory in some way, then I would run the following command to add the edited files to a que to be pushed to the remote repository:
+I then would edit the repo directory in some way, afterwards I would run the following command to add the edited files to a que to be pushed to the remote repository:
 * git add (ADD EDITED FILE/S HERE, USING "." WILL ADD EVERYTHING IN YOUR CURRENT DIRECTORY)
 
 Then I would commit these changes with a comment telling what I was changing them for with the command:
@@ -48,14 +48,14 @@ I can also use the following command if my local and remote repos get desynced b
 * git checkout
 
 ## SSH
-First, on the machine I wished to SSH from, I created a RSA Keypair with the following command (the "-c" indicates a comment):
+First, on the machine I wished to SSH FROM, I created a RSA Keypair with the following command (the "-c" indicates a comment):
 * ssh-keygen -t rsa -C "sys265"    
 
 I then saved the file to the default location and did **NOT** enter a password (just press enter).  
 
-Then I created the following directories in my local repo: linux/public-keys  
+Then I created the following directory structure in my local repo: linux/public-keys  
 
-I then copied my public key to the newly created directory, sent it to the remote repo, look in "Pushing/Pulling with git", then I changed to the computer I wish to SSH INTO and pulled the newly key.  
+I then copied my public key to the newly created directory > sent it to the remote repo, look in "Pushing/Pulling with git", > changed to the computer I wish to SSH INTO and pulled the newly made key.  
 
 Then I ran the following code to create a user that can be SSH'd into without a password:
 ```
