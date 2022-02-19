@@ -22,15 +22,15 @@ I populated each file with the following:
 **[index.php](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/index.php)** - A PHP file that will display results of the created PostgreSQL table in a webpage.  
 ![3](https://user-images.githubusercontent.com/71083461/154583472-b1ec8e31-7106-49d5-91e2-19fe318c1a51.png)  
 
-**[SOURCES.txt](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/SOURCES.txt)** - The sources used on the above code (no image since this step is a formality not essential to the project working as intended)  
+**[SOURCES.txt](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/SOURCES.txt)** - The sources used on the code (no image since this step is a formality not essential to the project working as intended)  
 
-**[Dockerfile](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/Dockerfile)** - A Dockerfile that takes the php-apache image that I need and performs installation of needed extension for "index.php" to work when built in the docker-compose file.  
+**[Dockerfile](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/Dockerfile)** - A Dockerfile that takes the php-apache image that I need and performs installation of needed extensions for "index.php" to work when built in the docker-compose file.  
 ![4](https://user-images.githubusercontent.com/71083461/154583473-685593ec-17b2-4fa6-892f-520f77b6d7b3.png)  
 
-**[class_to_table.sql](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/class_to_table.sql)** - A sql file that connects to the created database, creates a table with the needed sections, and inserts some data in to the table.  
+**[class_to_table.sql](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/class_to_table.sql)** - A sql file that connects to the created database, creates a table with the needed columns, and inserts some data in to the table.  
 ![5](https://user-images.githubusercontent.com/71083461/154583474-911cbe36-1c6d-4948-8545-24935dcebf3a.png)  
 
-**[postgresql_apache_setup.bash](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/postgresql_apache_setup.bash)** - A bash file that creates a network for the two containers to function in, connects them to it, runs a .sql file against the database which creates a table with data, copy needed file to mapped web server directory, open the needed port.  
+**[postgresql_apache_setup.bash](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS265/Code_for_docker_project/postgresql_apache_setup.bash)** - A bash file that creates a network for the two containers to function in, connects them to it, runs a .sql file against the database which creates a table with data, copies needed files to mapped Web server root directory, and opens the needed port.  
 ![6](https://user-images.githubusercontent.com/71083461/154583476-1ec60000-d48e-407c-a7ff-98a1634c2d7d.png)    
 
 I stored the code folder in a folder called "SYS265", then added the code to my repository by going to the code section > clicking "Upload Files" > drag the folder into the section and click the green "Commit changes" button.  
@@ -44,7 +44,7 @@ I first installed "git" on docker01 with the command:
 Then I used git to clone the created repository with the command:
 * git clone https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal.git  
 
-I then ran the file "dockerproj_dirmaker.bash" with the command:  
+I then moved into the needed directory (Oliver-Mustoe-Tech-Journal/SYS265/Code_for_docker_project) and ran the file "dockerproj_dirmaker.bash" with the command:  
 * bash dockerproj_dirmaker.bash  
 
 I then navigated to the newly created directory structure (~/dockerproject) and ran the "docker-compose" file (needs sudo privileges) with the command:  
