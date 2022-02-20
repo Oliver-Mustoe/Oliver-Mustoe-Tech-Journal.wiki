@@ -41,7 +41,7 @@ I stored the code folder in a folder called "SYS265", then added the code to my 
 I first installed "git" on docker01 with the command:
 * sudo apt install git-all  
 
-Then I used git to clone the created repository with the command:
+Then I used git to clone the repository with the command:
 * git clone https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal.git  
 
 I then moved into the needed directory (Oliver-Mustoe-Tech-Journal/SYS265/Code_for_docker_project) and ran the file "dockerproj_dirmaker.bash" with the command:  
