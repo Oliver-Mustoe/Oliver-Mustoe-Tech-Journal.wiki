@@ -18,7 +18,7 @@ I followed the path Edit the path > selected the first option > set the followin
 I then scrolled down and clicked "OK", and navigated back to the initial nmtui screen. I then clicked on "Set system hostname" where I set it to web01-oliver **nmon01-oliver** > pressed ok > then exit.  
 
 I then used the following command: 
-* "useradd -mk /etc/skel -s /bin/bash -d /home/(username) -G wheel (username)",  
+* "useradd -mk /etc/skel -s /bin/bash -d /home/(username) -G wheel (username)"  
 
 on both web01 and nmon01, to add a new local admin user to the system. (**NOTE:** The instances of <username> indicate to enter the username of the user and should not be left (username).  
 
