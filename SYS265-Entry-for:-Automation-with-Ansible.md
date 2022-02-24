@@ -1,4 +1,4 @@
-In this Lab we configured a few VMs to see how Ansible can be used in the management of a network.
+In this Lab we configured a few VMs and used Ansible to manage of a them and other VMs in our enviroment.
 
 # Prerequisites
 * [[SYS265-Entry for: Lab00 - Routing and Windows]]
