@@ -161,5 +161,45 @@ I then used the following command to ping hosts in the windows header:
 ### Win_chocolatey example
 First I created a new file "windows_software.yml" and filled it with the following content (Will install win_chocolatey and certain programs: firefox, 7zip, notepad++):
 ```
-
+- name: Install Windows Applications
+  hosts: windows
+  tasks:
+          - name: Install Firefox, 7zip, Notepad++
+            win_chocolatey:
+                    name:
+                            - firefox
+                            - 7zip
+                            - notepadplusplus 
+                    state: present
 ```
+
+I then installed the programs with the command:
+* ansible-playbook -i inventory.txt roles/windows_software.yml -u oliver.mustoe-adm@oliver.local --ask-pass
+
+I could then SSH into either of the windows machines and see the newly installed packages with the command:
+* C:\ProgramData\chocolatey\bin\choco.exe list --local-only
+
+# Sources
+https://www.ssh.com/academy/ssh/copy-id  
+
+https://computercarriage.com/2020/06/09/ansible-2-9-ad-hoc-commands/  
+
+https://forums.rockylinux.org/t/ansible-os-family-question/3320/8  
+
+https://linuxhint.com/list_open_ports_firewalld/  
+
+https://github.com/nginxinc/ansible-role-nginx/blob/main/molecule/source/converge.yml   
+
+https://galaxy.ansible.com/nginxinc/nginx   
+
+https://stackoverflow.com/questions/60487848/how-to-reload-firewalld-service-using-ansible   
+
+https://gist.github.com/eby/740dd7ccc6bba8cd73004d33a25f10e0   
+
+https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse   
+
+https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_requires?view=powershell-7.2  
+
+https://community.chocolatey.org/packages/notepadplusplus   
+
+https://www.geeksforgeeks.org/ps-command-in-linux-with-examples/#:~:text=ps%20command%20is%20used%20to,as%20a%20virtual%20file%20system.   
