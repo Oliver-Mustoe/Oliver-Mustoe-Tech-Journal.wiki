@@ -18,10 +18,10 @@ I followed the path Edit the path > selected the first option > set the followin
 
 I then scrolled down and clicked "OK", and navigated back to the initial nmtui screen. I then clicked on "Set system hostname" where I set it to ansible1-oliver **ansible2-oliver** > pressed ok > then exit.  
 
-I then used the following command to add the deployer: 
+I then used the following command to add the deployer user: 
 * "useradd -mk /etc/skel -s /bin/bash -d /home/deployer -G wheel deployer"  
 
-on both ansibles(ansible1-oliver, ansible2-oliver) to add a new local admin user to the system. (**NOTE:** The instances of <username> indicate to enter the username of the user and should not be left (username).  
+on both ansibles(ansible1-oliver, ansible2-oliver) to add a new local admin user to the system.  
 
 After this I used the command:
 * "passwd deployer"  
@@ -75,7 +75,7 @@ ansible1-oliver
 From here I ran the following command to ping all of the hosts in inventory.txt:
 * ansible all -m ping -i inventory.txt
 
-(**NOTE:** If any of the hosts does not have a success, then something in the above configuration has gone wrong.)
+(**NOTE:** If any of the hosts do not have a success, then something in the above configuration has gone wrong.)
 
 ### Webmin install
 (**NOTE:** This walks through the manual installation, using git to clone my repository will have all of the files used inside "Automation with ansible" directory.)  
@@ -109,25 +109,25 @@ I then created a file "webmin.yml" and filled it with the following:
 
 ```
 
-After saving this file I then went into the "tasks" directory of the role (ansible/roles/semuadmin.webmin/tasks) and edited the "webmin.yml" file (NOT THE NEWLY CREATED ONE) and change the instances of "Redhat" to "Rocky" (since the playbook is only being used on ansible2-oliver I only set it for Rocky.) I have attached below a screenshot of what the section currently looks like in my file (I also changed the "- name" Redhat to reflect the change.)  
+After saving this file I then went into the "tasks" directory of the role (ansible/roles/semuadmin.webmin/tasks) and edited the "webmin.yml" file (NOT THE NEWLY CREATED ONE, ansible/roles/semuadmin.webmin/tasks/webmin.yml) and changed the instances of "Redhat" to "Rocky" (since the playbook is only being used on ansible2-oliver I only set it for Rocky.) I have attached below a screenshot of what the section currently looks like in my file (I also changed the "- name" Redhat to reflect the change.)  
 ![Rocky_fix](https://user-images.githubusercontent.com/71083461/155852573-26f655ef-302e-457f-93bf-c7936000ecee.png)  
 
-This is a needed step since ansible2-oliver is Rocky linux, and ansible does not recognize it as a part of the Redhat family of linux.  
+(This is a needed step since ansible2-oliver is Rocky linux, and ansible does not recognize it as a part of the Redhat family of linux.)  
 
 I then ran the following command (from ansible/) to install the role:
-* ansible-playbook 0i inventory.txt roles/webmin.yml
+* ansible-playbook -i inventory.txt roles/webmin.yml
 
 (**NOTE:** On the first time running the installation may be met with an error on task "Stop running instance before restarting under systemd." Running the playbook again will not have this issue and result in a successful installation.)  
 
-Use the online interface, https://ansible-oliver.oliver.local:10000, and login with the credentials below:
+Using the online interface, https://ansible-oliver.oliver.local:10000, and logging with the credentials below I was able to access and use webmin:
 * Username: root
 * Password: Ch@mpl@1n!22
 ## Ansible with Windows
 First I prepped mgmt01-oliver and wks01-oliver (Install OpenSSH and setting Powershell to be the Default Shell for SSH), this can be done in one of two ways.
 
 ### Way 1: Script
-For each machine:
-Install git using the section in [[[[Git/SSH setup notes]]]], then clone this repository.  
+For each machine:  
+Install git using the section in [[Git/SSH setup notes]], then clone my repository.  
 From a administrative PowerShell prompt, set the execution policy to unrestrictive with the command:
 * set-executionpolicy unrestricted
 
@@ -143,8 +143,8 @@ From an administrative Powershel prompt, run the following commands in order:
 * Set-ItemProperty "HKLM:\SOFTWARE\Microsoft\PowerShell\1\ShellIds" -Name ConsolePrompting -Value $true
 * New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name Defaultshell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
 
-After setup, I SSH'd into both mgmt01-oliver and wks01-oliver as a domain admin with the following command (CHANGE <HOST> TO EITHER mgmt01-oliver OR wks01-oliver):
-* ssh oliver.mustoe-adm@oliver.local@<HOST>
+After prep, I SSH'd into both mgmt01-oliver and wks01-oliver as a domain admin with the following command (CHANGE "&HOST&" TO EITHER "mgmt01-oliver" OR "wks01-oliver"):
+* ssh oliver.mustoe-adm@oliver.local@&HOST&
 
 I then added the following lines to inventory.txt:
 ```
@@ -159,7 +159,7 @@ I then used the following command to ping hosts in the windows header:
 * ansible windows -i inventory.txt -m win_ping -u oliver.mustoe-adm@oliver.local --ask-pass
 
 ### Win_chocolatey example
-First I created a new file "windows_software.yml" and filled it with the following content (Will install win_chocolatey and certain programs: firefox, 7zip, notepad++):
+First I created a new file "windows_software.yml" and filled it with the following content (will install win_chocolatey and certain programs: firefox, 7zip, notepad++):
 ```
 - name: Install Windows Applications
   hosts: windows
