@@ -123,7 +123,43 @@ Use the online interface, https://ansible-oliver.oliver.local:10000, and login w
 * Username: root
 * Password: Ch@mpl@1n!22
 ## Ansible with Windows
-First I prepped mgmt01-oliver and wks01-oliver with OpenSSH, this can be done in one of two ways.
+First I prepped mgmt01-oliver and wks01-oliver (Install OpenSSH and setting Powershell to be the Default Shell for SSH), this can be done in one of two ways.
 
-### Way 1: Automatic
-Install git using the section in 
+### Way 1: Script
+For each machine:
+Install git using the section in [[[[Git/SSH setup notes]]]], then clone this repository.  
+From a administrative PowerShell prompt, set the execution policy to unrestrictive with the command:
+* set-executionpolicy unrestricted
+
+The navigate to the repository and run the script labeled "OpenSSH_Configer".
+* .\OpenSSH_Configer
+
+### Way 2: Manual
+For each machine:
+From an administrative Powershel prompt, run the following commands in order:
+* Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+* Start-Service sshd
+* Set-Service -Name sshd -StartupType Automatic
+* Set-ItemProperty "HKLM:\SOFTWARE\Microsoft\PowerShell\1\ShellIds" -Name ConsolePrompting -Value $true
+* New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name Defaultshell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+
+After setup, I SSH'd into both mgmt01-oliver and wks01-oliver as a domain admin with the following command (CHANGE <HOST> TO EITHER mgmt01-oliver OR wks01-oliver):
+* ssh oliver.mustoe-adm@oliver.local@<HOST>
+
+I then added the following lines to inventory.txt:
+```
+[windows]
+mgmt01-oliver
+wks01-oliver
+[windows:vars]
+ansible_shell_type=powershell
+```
+
+I then used the following command to ping hosts in the windows header:
+* ansible windows -i inventory.txt -m win_ping -u oliver.mustoe-adm@oliver.local --ask-pass
+
+### Win_chocolatey example
+First I created a new file "windows_software.yml" and filled it with the following content (Will install win_chocolatey and certain programs: firefox, 7zip, notepad++):
+```
+
+```
