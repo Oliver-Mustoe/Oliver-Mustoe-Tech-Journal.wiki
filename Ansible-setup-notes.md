@@ -78,7 +78,7 @@ From here I ran the following command to ping all of the hosts in inventory.txt:
 (**NOTE:** If any of the hosts do not have a success, then something in the above configuration has gone wrong.)
 
 ### Webmin install
-(**NOTE:** This walks through the manual installation, using git to clone my repository will have all of the files used inside "Automation with ansible" directory.)  
+(**NOTE:** This walks through the manual installation, using git to clone my repository will have all of the files used inside [Automation_ansible](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/SYS265/Automation_ansible) directory.)  
 
 First I changed my "inventory.txt" file to include a Webmin header:
 ```
@@ -127,7 +127,7 @@ First I prepped mgmt01-oliver and wks01-oliver (Install OpenSSH and setting Powe
 
 ### Way 1: Script
 For each machine:  
-Install git using the section in [[Git/SSH setup notes]], then clone my repository.  
+Install git using the section in [[Git/SSH setup notes]], then clone my repository (git clone https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal.git).  
 From a administrative PowerShell prompt, set the execution policy to unrestrictive with the command:
 * set-executionpolicy unrestricted
 
