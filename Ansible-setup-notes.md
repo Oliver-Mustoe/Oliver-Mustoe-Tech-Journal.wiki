@@ -1,4 +1,4 @@
-In this page I describe how we configured a few VMs and used Ansible to manage of a them and other VMs in our environment.
+In this page I describe how we configured a few VMs and used Ansible to manage them and other VMs in our environment.
 
 # Notes
 ## Ansible with Linux
