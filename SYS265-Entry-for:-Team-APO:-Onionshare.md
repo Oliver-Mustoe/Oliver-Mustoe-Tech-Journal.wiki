@@ -122,6 +122,9 @@ Setting up with a service
 - By default does not save your data for use
 - Designed as a temporary storage solution
 
+## Personal Reflection
+This project was very challenging for my group and I, but I think that we learned a lot about how to do this type of project. Our setup of a Ceph cluster was very time consuming and challenging, but we did almost complete everything except for client application. We spent a lot of time troubleshooting the issue and came to the conclusion that to complete the project fully in the time given that we would need to refer to our backup OnionShare. I still appreciate using Ceph as I learned more about distributed file systems and Ansible. Onionshare was set up by my colleagues and I in a short period of time, and I continued testing for a live demo while they worked on the presentation and documentation. I devised a test scenario with them giving input on good ideas and possible solutions. The process overall went much smoother than Ceph and I am glad that we changed instead of sinking more time into Ceph. In the future, I would have our team research our options more and perhaps pivot our plan earlier on to prevent major changes. 
+
 ## Sources:
  https://docs.onionshare.org/2.5/en/advanced.html#cli  
 
