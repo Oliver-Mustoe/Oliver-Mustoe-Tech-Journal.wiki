@@ -8,7 +8,7 @@ After that on mgmt01 I opened "Active Directory Users and Computers" and right c
 
 Then I moved my user account, oliver.mustoe, and a workstation, WKS01-OLIVER, into it.  
 
-I then created a new OU, Software Deploy, and moved the contents of "Test OU" to it as well as deleting it with the following code:
+I then created a new OU, Software Deploy, and moved the contents of "Test OU" to it as well as deleting it with the following code (run "Set-ExecutionPolicy Unrestricted", make sure to start the powershell in administrator, yes to all):
 ```
 # Oliver Mustoe
 # Check Tech Journal entry for SYS265 assignment "AD-GPO" for sources
