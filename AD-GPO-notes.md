@@ -62,15 +62,15 @@ Next I made a file share on mgmt01 by doing the following:
 
 After the creation I then downloaded the MSI package for PuTTY and placed it in my newly made file share, located "\\mgmt01-oliver\Software".  
 
-Then I downloaded the group policy management application by, in server manager, clicking "Manage" > click "Add Roles and Features" > having it be role and feature based installation and selecting "mgmt01-oliver" > selecting "Group Policy Management" from the features tab > confirming and installing the feature.  
+Then I downloaded the group policy management application by, in server manager, clicking "Manage" > click "Add Roles and Features" > have it be role and feature based installation and selecting "mgmt01-oliver" for it to be installed on > selecting "Group Policy Management" from the features tab > confirming and installing the feature.  
 
-From inside "Group Policy Management" I right-clicked "Software Deploy" created a new GPO named "Deploy SW". I then right-clicked "Deploy-SW" and and selected "Edit...".  
+From inside "Group Policy Management" I right-clicked "Software Deploy" and created a new GPO named "Deploy SW". I then right-clicked "Deploy-SW" and and selected "Edit...".  
 
-In the editor I expanded "Computer Configuration" > expanded "Policies" > expanded Software Settings > right-click "Software installation" and select "New" then "Package..." > navigate to the file share (\\mgmt01-oliver\Software) and select the PuTTY installer > select "Assigned" and OK.  
+In the editor I expanded "Computer Configuration" > expanded "Policies" > expanded "Software Settings" > right-clicked "Software installation" and selected "New" then "Package..." > navigated to the file share (\\mgmt01-oliver\Software) and selected the PuTTY installer > selected "Assigned" and clicked OK.  
 
-Then on wks01, I was able to run the command "gpuppdate /force" to update my policy and was prompted to restart the computer and install the new software, which I accepted.  
+Then on wks01, I was able to run the command "gpupdate /force" to update my policy and was prompted to restart the computer and install the new software, which I accepted.  
 
-Once restarted, I was able to access PuTTY on the machine, see the event log for it in Powershell and in Event Viewer.  
+Once restarted, I was able to access PuTTY on the machine and see the event log for it in Powershell and in Event Viewer.  
 
 ## Powershell
 Below is a screenshot showing a Powershell window running the command "Get-Eventlog -LogName system -Message "The install of application PuTTY*"" to see the event log for the PuTTY install:  
@@ -80,7 +80,7 @@ Below is a screenshot showing a Powershell window running the command "Get-Event
 Below is a screenshot of Event Viewer showing the event log for the PuTTY install, under system:  
 ![D3 2](https://user-images.githubusercontent.com/71083461/159539524-1625a428-826f-4093-8b05-275c152348e6.PNG)  
 
-(**TIP:** The following screenshot shows Event Viewer setting to see event logs related to software install including the desired PuTTY log)
+(**TIP:** The following screenshot shows Event Viewer settings to see event logs related to software install including the desired PuTTY log)
 ![git1](https://user-images.githubusercontent.com/71083461/159539872-db089ef5-625f-4a61-ac7b-6aacdb7289e9.PNG)
 
 # Sources
