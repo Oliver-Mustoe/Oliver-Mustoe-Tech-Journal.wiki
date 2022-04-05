@@ -1,0 +1,30 @@
+The following, when entered into a browsers console, will result in all of the links on the page being presented in a table format:  
+```
+var x = document.querySelectorAll("a");
+var myarray = []
+for (var i=0; i<x.length; i++){
+var nametext = x[i].textContent;
+var cleantext = nametext.replace(/\s+/g, ' ').trim();
+var cleanlink = x[i].href;
+myarray.push([cleantext,cleanlink]);
+};
+function make_table() {
+    var table = '<table><thead><th>Name</th><th>Links</th></thead><tbody>';
+   for (var i=0; i<myarray.length; i++) {
+            table += '<tr><td>'+ myarray[i][0] + '</td><td>'+myarray[i][1]+'</td></tr>';
+    };
+ 
+    var w = window.open("");
+w.document.write(table); 
+}
+make_table()
+```
+Example (First image is setup last is results):  
+![image](https://user-images.githubusercontent.com/71083461/161663306-7133c011-d469-4c2d-b5db-55e224f200c6.png)  
+
+![image](https://user-images.githubusercontent.com/71083461/161663196-6a30533a-d701-434a-a060-0139203ca8b7.png)  
+
+
+SOURCE: https://towardsdatascience.com/quickly-extract-all-links-from-a-web-page-using-javascript-and-the-browser-console-49bb6f48127b
+
+---
