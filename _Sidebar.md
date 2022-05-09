@@ -1,6 +1,6 @@
 # Tech Journal:
-[[Home]]  
-### [[SYS-255]]
+### [[Home]]  
+### [[SYS-255]]:
 * [[SYS255-Entry for: Lab 01   Virtual Firewall and Windows 10 Configuration]]
 * [[SYS255-Entry for: Lab 02   Server 2019, ADDS and DNS]]
 * [[SYS255-Entry for: Introduction to Linux]]
@@ -19,7 +19,7 @@
 * [[SYS255-Entry for: Stunnel Lab]]
 * [[SYS255-Entry for: Ansible Lab]]
  
-### [[SYS-265]]
+### [[SYS-265]]:
 * [[SYS265-Entry for: Lab00 - Routing and Windows]]
 * [[SYS265-Entry for: Assignment - DHCP]]
 * [[SYS265-Entry for: Lab Network Management]]
