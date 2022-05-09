@@ -29,7 +29,7 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 * [[SYS265-Entry for: Automation with Ansible]]
 * [[SYS265-Entry for: Team APO: Onionshare]]
 * [[SYS265-Entry for: AD - GPO]]
-* [SYS265-Entry for: Final Group Project (link to groups dedicated Github)](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project)
+* [SYS265-Entry for: Final Group Project (link to groups dedicated Github)](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki)
 ### Notes
 * [[SYS255 Notes]]
 * [[Sources for Network Rebuild (Practical Assessment 2)]]
