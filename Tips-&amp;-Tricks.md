@@ -36,4 +36,5 @@ SOURCE: https://towardsdatascience.com/quickly-extract-all-links-from-a-web-page
 4. If using as a DNS, make sure these options are set in Services/DNS Resolver  
 ![image](https://user-images.githubusercontent.com/71083461/183487211-9f80279d-d991-405a-9379-5a5744369da7.png)  
 ![image](https://user-images.githubusercontent.com/71083461/183487312-2245ff2f-d103-4e74-8432-04aa6873b913.png)  
-
+5. Not 100% sure, but make sure that the following setting is ticked when setting up a static host in DHCP  
+![image](https://user-images.githubusercontent.com/71083461/183492740-eb3c7366-369c-4905-9f68-99a9f8771f63.png)
