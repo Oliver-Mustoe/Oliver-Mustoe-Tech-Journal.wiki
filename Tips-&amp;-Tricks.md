@@ -27,4 +27,8 @@ Example (First image is setup last is results):
 
 SOURCE: https://towardsdatascience.com/quickly-extract-all-links-from-a-web-page-using-javascript-and-the-browser-console-49bb6f48127b
 
----
+
+***
+### PFsense setup reminders
+1. When installing use BIOS (if it is not, reinstall with the other option and update this)
+2. Make sure that the Network adapter connected to WAN is "Bridged" -- and "Bridged" should be set to the right adapter if using VMware Workstation (it often uses the wrong one, so check)
