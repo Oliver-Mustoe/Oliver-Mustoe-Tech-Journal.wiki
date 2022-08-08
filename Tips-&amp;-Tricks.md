@@ -32,3 +32,7 @@ SOURCE: https://towardsdatascience.com/quickly-extract-all-links-from-a-web-page
 ### PFsense setup reminders
 1. When installing use BIOS (if it is not, reinstall with the other option and update this)
 2. Make sure that the Network adapter connected to WAN is "Bridged" -- and "Bridged" should be set to the right adapter if using VMware Workstation (it often uses the wrong one, so check)
+3. If using as a DNS, make sure these options are set in Services/DNS Resolver  
+![image](https://user-images.githubusercontent.com/71083461/183487211-9f80279d-d991-405a-9379-5a5744369da7.png)  
+![image](https://user-images.githubusercontent.com/71083461/183487312-2245ff2f-d103-4e74-8432-04aa6873b913.png)  
+
