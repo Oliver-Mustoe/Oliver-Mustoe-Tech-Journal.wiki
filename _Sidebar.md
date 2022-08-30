@@ -1,5 +1,5 @@
 # Tech Journal:
-* [[Home]]  
+[[Home]]  
 <details>
 <summary>[[SYS-255]]</summary>
 <br>   
