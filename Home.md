@@ -1,6 +1,8 @@
 This is a wiki containing tech journals with the purpose of reusing the information in later assignments.
+<details>
+<summary>SYS255 Journals</summary>
+<br>   
 
-### SYS255 Journals
 * [[SYS255-Entry for: Lab 01   Virtual Firewall and Windows 10 Configuration]]
 * [[SYS255-Entry for: Lab 02   Server 2019, ADDS and DNS]]
 * [[SYS255-Entry for: Introduction to Linux]]
@@ -18,8 +20,12 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 * [[SYS255-Entry for: Week 13 - Class Notes]]
 * [[SYS255-Entry for: Stunnel Lab]]
 * [[SYS255-Entry for: Ansible Lab]]
+</details>   
 
-### SYS-265 Journals
+<details>
+<summary>SYS-265 Journals</summary>   
+<br>   
+
 * [[SYS265-Entry for: Lab00 - Routing and Windows]]
 * [[SYS265-Entry for: Assignment - DHCP]]
 * [[SYS265-Entry for: Lab Network Management]]
@@ -30,6 +36,9 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 * [[SYS265-Entry for: Team APO: Onionshare]]
 * [[SYS265-Entry for: AD - GPO]]
 * [SYS265-Entry for: Final Group Project (link to groups dedicated Github)](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki)
+   
+</details>   
+
 ### Notes
 * [[SYS255 Notes]]
 * [[Sources for Network Rebuild (Practical Assessment 2)]]
