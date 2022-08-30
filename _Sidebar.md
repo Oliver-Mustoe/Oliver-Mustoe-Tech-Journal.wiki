@@ -1,7 +1,7 @@
 # Tech Journal:
 * [[Home]]  
 <details>
-<summary>[[SYS255 Journals]]</summary>
+<summary>[[SYS255]]</summary>
 <br>   
 
 * [[SYS255-Entry for: Lab 01   Virtual Firewall and Windows 10 Configuration]]
@@ -24,7 +24,7 @@
 </details>   
 
 <details>
-<summary>[[SYS-265 Journals]]</summary>   
+<summary>[[SYS-265]]</summary>   
 <br>   
 
 * [[SYS265-Entry for: Lab00 - Routing and Windows]]
