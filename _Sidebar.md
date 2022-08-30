@@ -1,7 +1,7 @@
 # Tech Journal:
 * [[Home]]  
 <details>
-<summary>[[SYS255]]</summary>
+<summary>[[SYS-255]]</summary>
 <br>   
 
 * [[SYS255-Entry for: Lab 01   Virtual Firewall and Windows 10 Configuration]]
