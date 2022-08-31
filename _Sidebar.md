@@ -1,8 +1,8 @@
 # Tech Journal:
 ### [[Home]]
-### [[SYS-255]] Home  
+ 
 <details>
-<summary></summary>
+<summary>[[SYS-255]] Home </summary>
 <br>   
 
 * [[SYS255-Entry for: Lab 01   Virtual Firewall and Windows 10 Configuration]]
@@ -24,9 +24,9 @@
 * [[SYS255-Entry for: Ansible Lab]]
 </details>   
 
-### [[SYS-265]] Home
+
 <details>
-<summary></summary>   
+<summary>[[SYS-265]] Home</summary>   
 <br>   
 
 * [[SYS265-Entry for: Lab00 - Routing and Windows]]
@@ -42,9 +42,9 @@
    
 </details>   
 
-### [[SEC-335 Home]]
+
 <details>
-<summary></summary>   
+<summary>[[SEC-335 Home]]</summary>   
 
 **Week 1**
 * [[Activity 1.1 - Ethical hacking]]   
