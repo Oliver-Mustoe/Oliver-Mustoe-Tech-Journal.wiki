@@ -39,3 +39,10 @@
 * [SYS265-Entry for: Final Group Project (link to groups dedicated Github)](https://github.com/Oliver-Mustoe/Solid-Tortoise-Final-Project/wiki)
    
 </details>   
+
+### Week 1
+* [[Activity 1.1 - Ethical hacking]]   
+* [[Assignment 1.1 - Rules of Engagement]]
+* [[Assignment 1.2 - Kali VM]]
+* [[Assignment 1.3 - Tech Journal - Week 1]]
+* [[Reflection Week 1]]
