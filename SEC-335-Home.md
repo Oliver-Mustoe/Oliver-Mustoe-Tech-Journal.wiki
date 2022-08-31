@@ -23,6 +23,7 @@ The journals are contained below in the dropdown
 * [[Assignment 1.1 - Rules of Engagement]]
 * [[Assignment 1.2 - Kali VM]]
 * [[Assignment 1.3 - Tech Journal - Week 1]]
+* [[Reflection Week 1]]
    
 </details>
 
