@@ -14,14 +14,23 @@ will give the necessary background to assess security. Scenarios will provide op
 ***
 
 ### [[Journals for SEC-335]]
+The journals are contained below in the dropdown
 <details>  
 <summary></summary>   
   
 * [[Activity 1.1 - Ethical hacking]]   
-* [[Assignment 1.1]]
-* [[Assignment 1.2]]
-* [[Assignment 1.3]]
+* [[Assignment 1.1 - Rules of Engagement]]
+* [[Assignment 1.2 - Kali VM]]
+* [[Assignment 1.3 - Tech Journal - Week 1]]
    
 </details>
 
 ***
+
+### [[Tool references for SEC-335]]
+Below are resources for tools that I found helpful while completing assignments (in the dropdown)
+<details>  
+<summary></summary>   
+* xxx
+   
+</details>
