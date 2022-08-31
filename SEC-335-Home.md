@@ -14,7 +14,7 @@ will give the necessary background to assess security. Scenarios will provide op
 ***
 
 ### [[Journals for SEC-335]]
-The journals are contained below in the dropdown
+Journals are contained below in the dropdown as well as in a dedicated page (linked)
 <details>  
 <summary></summary>   
 
