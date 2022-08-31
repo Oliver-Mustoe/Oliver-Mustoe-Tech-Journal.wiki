@@ -1,5 +1,5 @@
-# Welcome to SEC-335
-This is the landing page for SEC-335, where you will find the following:
+# Welcome to my SEC-335 Tech Journal!!!
+This is my landing page for SEC-335, where you will find the following:
 ### Class description
 Taken from course [Canvas](https://champlain.instructure.com/courses/1921268):   
 ```
