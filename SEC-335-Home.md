@@ -30,7 +30,10 @@ The journals are contained below in the dropdown
 ### [[Tool references for SEC-335]]
 Below are resources for tools that I found helpful while completing assignments (in the dropdown)
 <details>  
-<summary></summary>   
+
+<summary></summary>  
+ 
+## xxx
 * xxx
    
 </details>
