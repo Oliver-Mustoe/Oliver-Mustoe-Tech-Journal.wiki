@@ -29,7 +29,7 @@ The journals are contained below in the dropdown
 
 ***
 
-### [[Tool references for SEC-335]]
+### Tool references for SEC-335
 Below are resources for tools that I found helpful while completing assignments (in the dropdown)
 <details>  
 
