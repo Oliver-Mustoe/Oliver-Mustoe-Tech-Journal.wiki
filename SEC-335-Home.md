@@ -1,7 +1,7 @@
 # Welcome to SEC-335
 This is the landing page for SEC-335, where you will find the following:
 ### Class description
-Taken from course canvas:   
+Taken from course [Canvas](https://champlain.instructure.com/courses/1921268):   
 ```
 Operating Systems and Internet-based applications are common sources of security breaches. Students will learn about the information security flaws in
   
@@ -17,7 +17,8 @@ will give the necessary background to assess security. Scenarios will provide op
 The journals are contained below in the dropdown
 <details>  
 <summary></summary>   
-  
+
+### Week 1
 * [[Activity 1.1 - Ethical hacking]]   
 * [[Assignment 1.1 - Rules of Engagement]]
 * [[Assignment 1.2 - Kali VM]]
