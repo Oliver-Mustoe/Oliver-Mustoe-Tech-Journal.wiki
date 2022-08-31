@@ -3,7 +3,7 @@
  
 <details>
 <summary>[[SYS-255]] Home </summary>
-<br>   
+   
 
 * [[SYS255-Entry for: Lab 01   Virtual Firewall and Windows 10 Configuration]]
 * [[SYS255-Entry for: Lab 02   Server 2019, ADDS and DNS]]
@@ -27,7 +27,7 @@
 
 <details>
 <summary>[[SYS-265]] Home</summary>   
-<br>   
+   
 
 * [[SYS265-Entry for: Lab00 - Routing and Windows]]
 * [[SYS265-Entry for: Assignment - DHCP]]
@@ -45,6 +45,7 @@
 
 <details>
 <summary>[[SEC-335 Home]]</summary>   
+<br>   
 
 **Week 1**
 * [[Activity 1.1 - Ethical hacking]]   
