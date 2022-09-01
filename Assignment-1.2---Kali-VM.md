@@ -16,7 +16,7 @@ I then, on the Kali machine, logged into the burner account and did the followin
 5. I gave a name for the computer, and added a pin (requires sudo password)
 6. Finally, logout after session is running
 
-Now from a host computer, I am able to use the same access panel (from the linke about) **ON THE SAME GOOGLE ACCOUNT** to use the machine!!!   
+Now from a host computer, I was able to use the same access panel (from the link about) **ON THE SAME GOOGLE ACCOUNT** to use the machine!!!   
 Below is a image showing a session to my Kali box through Google Remote Desktop:   
 ![image](https://user-images.githubusercontent.com/71083461/187929802-7f8b3d80-b4de-4140-871c-126d873c72a2.png)   
 
@@ -33,4 +33,7 @@ On my Kali box, I opened a terminal and entered in the following commands:
 5. ```sudo wg-quick up wg0```
 * Adds a IP link for type wireguard
 
-After doing these commands, I could run the command ```ip a``` and would see a new 10.0.99.0/24 address under "wg0".
+After doing these commands, I ran the command ```ip a``` and saw a new 10.0.99.0/24 address under "wg0".   
+
+Then I opened chrome and entered the address: http://10.0.5.21 and saw the proper test page (below is a image of that test page):   
+![image](https://user-images.githubusercontent.com/71083461/187933725-a26d69de-da79-4ba5-9bc3-6e6f3c0f4964.png)
