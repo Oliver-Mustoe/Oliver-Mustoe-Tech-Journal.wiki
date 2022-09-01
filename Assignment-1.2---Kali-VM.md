@@ -33,4 +33,4 @@ On my Kali box, I opened a terminal and entered in the following commands:
 5. ```sudo wg-quick up wg0```
 * Adds a IP link for type wireguard
 
-After doing these commands, I could run the command ```ip a``` and would see a new address under "wg0"
+After doing these commands, I could run the command ```ip a``` and would see a new 10.0.99.0/24 address under "wg0".
