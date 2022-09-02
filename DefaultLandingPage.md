@@ -1,4 +1,4 @@
-**ESSENTIAL NOTE:** CUSTOMIZE LANDING PAGE FOR CLASS, BELOW IS STARTING POINT!!!
+Below the default formatting for class landing pages, should be followed but no limitation should be felt to **CUSTOMIZE AS NEED BE!!!**   
 **Replace "XXX" with class that this page is for!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!**   
 Also reference [[DefaultJournalPageStyleGuide]]
 ***
