@@ -43,4 +43,4 @@ Below are journal pages for technical processes ordered first to last in order o
 ***
 | Version | Comments                                              | Date   |
 |---------|-------------------------------------------------------|--------|
-| v1.0    | Initial start of default formatting for landing pages | 9/2/22 |
+| v1.0    | Initial default formatting for landing pages | 9/2/22 |
