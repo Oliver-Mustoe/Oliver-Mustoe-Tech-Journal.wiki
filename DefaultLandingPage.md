@@ -4,7 +4,7 @@ Also reference [[DefaultJournalPageStyleGuide]]
 # Welcome to my XXX Tech Journal!!!
 This is my landing page for XXX, where you will find the following:
 ### Class description
-Taken from course [Canvas](https://champlain.instructure.com/courses/1921268):   
+Taken from course [Canvas]():   
 ```
 Operating Systems and Internet-based applications are common sources of security breaches. Students will learn about the information security flaws in
   
