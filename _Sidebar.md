@@ -47,11 +47,7 @@
 <summary>[[SEC-335 Home]]</summary>   
 <br>   
 
-**Week 1**
-* [[Activity 1.1 - Ethical hacking]]   
-* [[Assignment 1.1 - Rules of Engagement]]
+**Week 1 Technical Journals**
 * [[Assignment 1.2 - Kali VM]]
-* [[Assignment 1.3 - Tech Journal - Week 1]]
-* [[Reflection Week 1]]
 
 </details>
