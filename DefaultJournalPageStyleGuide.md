@@ -33,4 +33,4 @@ Commands should also have flags and other processes done documented.
 ***
 | Version | Comments                     | Date   |
 |---------|------------------------------|--------|
-| v1.0    | Initial start of style guide | 9/2/22 |
+| v1.0    | Initial style guide | 9/2/22 |
