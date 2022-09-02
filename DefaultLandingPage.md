@@ -1,3 +1,4 @@
+**ESSENTIAL NOTE:** CUSTOMIZE LANDING PAGE FOR CLASS, BELOW IS STARTING POINT!!!
 **Replace "XXX" with class that this page is for!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!**   
 Also reference [[DefaultJournalPageStyleGuide]]
 ***
