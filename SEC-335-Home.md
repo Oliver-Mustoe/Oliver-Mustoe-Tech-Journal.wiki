@@ -13,17 +13,15 @@ will give the necessary background to assess security. Scenarios will provide op
 ```
 ***
 
-### [[Journals for SEC-335]]
-Journals are contained below in the dropdown as well as in a dedicated page (linked)
+### Chronological Journal for SEC-335
+Below is a dropdown with chronological details about each week in SEC-335
 <details>  
 <summary></summary>   
 
 ### Week 1
-* [[Activity 1.1 - Ethical hacking]]   
-* [[Assignment 1.1 - Rules of Engagement]]
-* [[Assignment 1.2 - Kali VM]]
-* [[Assignment 1.3 - Tech Journal - Week 1]]
-* [[Reflection Week 1]]
+* Participated in class activity about ethical hacking rules
+* Worked on default formatting for this and other high level classes github page/s
+* Completed [[Assignment 1.2 - Kali VM]] (links to technical documentation of assignment)
    
 </details>
 
@@ -39,3 +37,7 @@ Below are resources for tools that I found helpful while completing assignments 
 * xxx
    
 </details>
+
+### Ordered Technical journals
+Below are journal pages for technical processes ordered first to last in order of completion:   
+* [[Assignment 1.2 - Kali VM]]
