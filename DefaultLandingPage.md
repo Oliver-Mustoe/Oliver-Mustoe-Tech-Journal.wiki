@@ -6,13 +6,7 @@ This is my landing page for XXX, where you will find the following:
 ### Class description
 Taken from course [Canvas]():   
 ```
-Operating Systems and Internet-based applications are common sources of security breaches. Students will learn about the information security flaws in
-  
-software systems, vulnerabilities inherent in common network services, ways to secure Internet servers and services, and increasing security awareness in 
-
-organizations. Students will also learn the methodologies and tools used to probe networks for vulnerabilities and propose solutions. Hands-on activities 
-
-will give the necessary background to assess security. Scenarios will provide opportunities to discuss security, ethics, and incident response.
+PUT DESCRIPTION OF CLASS FROM SYLLABUS/LINK THE CANVAS LINK ABOVE TO CANVAS PAGE
 ```
 ***
 
