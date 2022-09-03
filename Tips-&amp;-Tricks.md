@@ -41,3 +41,4 @@ SOURCE: https://towardsdatascience.com/quickly-extract-all-links-from-a-web-page
 
 ***
 https://euangoddard.github.io/clipboard2markdown/ -- Good website for copying notes over
+https://www.tablesgenerator.com/markdown_tables -- Good website for making markdown tables
