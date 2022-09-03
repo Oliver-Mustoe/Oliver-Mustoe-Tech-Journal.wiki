@@ -71,7 +71,7 @@ Sending a Letter:
 
 NOTE: POs  can look at first number of ZIP code to know where to send (not to the absolute right place, more next jump to right place) via routing lists
 
-* * * * *
+
 
 Sending a Packet:
 
@@ -111,7 +111,7 @@ Sending a Packet:
 
 2.  Aol.com → Translates to mail server → IP address
 
-* * * * *
+
 
 Nslookup = dns lookup (has different types of records, A = name to IP address, PTR = reverse lookup, MX = mail exchanger)
 
@@ -141,7 +141,7 @@ WHEN MY COMPUTER BUILDS PACKET AND GETS TO DESTINATION HEADERS ARE CHANGING!!! E
 
 CONSTANT CHANGE IN THE PROCESS
 
-After Class
+**After Class**
 
 "Binary ANDing is the process of performing multiplication to two binary numbers. In the decimal numbering system, ANDing is addition: 2 and 3 equals 5. In decimal, there are an infinite number of answers when ANDing two numbers together. However, in the binary numbering system, the AND function yields only two possible outcomes, based on four different combinations. These outcomes, or answers, can be displayed in what is known as a truth table:
 
@@ -184,7 +184,7 @@ Referencing picture below
 
 ![](https://lh5.googleusercontent.com/2f33kW3qPpxtwlcxhUWPMQk2vzffclE-qsRXsYj3J01A-v9O-9gb2PMo1t_bO_NwjqCCxgrSnz3E4nKNxatQ2g3khViEoLO_xJSevibLtQQd2_bsa7vqD2z2oMcDZeXt4t9H_ZZ93LeojaCXR1y92ab6YLaSBqc4fKpY2vuUybiGuR9HlUcUhl_pQA)
 
-
+***
 ### Filename: Week 1 - Required Reading
 ### OTHER
 
