@@ -1,0 +1,41 @@
+# Welcome to my NET-330 Tech Journal!!!
+This is my landing page for NET-330, where you will find the following:
+### Class description
+Taken from course [Canvas](https://champlain.instructure.com/courses/1921226):   
+```
+This course examines the basic principles and methodologies used in the design of both local and wide area networks.   
+Topics include network options analysis, component and protocol selection, performance considerations and RFP development.
+```
+***
+
+### Chronological Journal for NET-330
+Below is a dropdown with chronological details about each week in NET-330
+<details>  
+<summary></summary>   
+
+### Week 1
+* Brushed up on Packet Tracer skills
+* Analyzed a IP packet in Wireshark to explore it more in-depth
+* Learned more how a router thinks with doing some work on IP Addressing
+* Learned more about how to calculate the netid and hostid with binary AND [here](https://www.ccexpert.us/portable-command/binary-anding.html#:~:text=You%20use%20ANDing%20most%20often,network%20number%20of%20that%20address.&text=What%20is%20the%20network%20number,100.) and [here which focuses on the full operation](https://www.geeksforgeeks.org/what-is-network-id-and-host-id-in-ip-addresses/)  
+   
+</details>
+
+***
+
+### Tool references for NET-330
+Below are resources for tools that I found helpful while completing assignments (in the dropdown)
+<details>  
+
+<summary></summary>  
+ 
+## .
+* .
+   
+</details>
+
+***
+
+### Ordered Technical journals
+Below are journal pages for technical processes ordered first to last in order of completion:   
+* .
