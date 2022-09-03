@@ -38,3 +38,6 @@ SOURCE: https://towardsdatascience.com/quickly-extract-all-links-from-a-web-page
 ![image](https://user-images.githubusercontent.com/71083461/183487312-2245ff2f-d103-4e74-8432-04aa6873b913.png)  
 5. Not 100% sure, but make sure that the following setting is ticked when setting up a static host in DHCP  
 ![image](https://user-images.githubusercontent.com/71083461/183492740-eb3c7366-369c-4905-9f68-99a9f8771f63.png)
+
+***
+https://euangoddard.github.io/clipboard2markdown/ -- Good website for copying notes over
