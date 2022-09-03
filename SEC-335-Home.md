@@ -19,6 +19,7 @@ Below is a dropdown with chronological details about each week in SEC-335
 <summary></summary>   
 
 ### Week 1
+* Took notes in [[SEC-335-W1-Notes]]
 * Participated in class activity about ethical hacking rules
 * Worked on default formatting for this and other high level classes github page/s
 * Completed [[Assignment 1.2 - Kali VM]] (links to technical documentation of assignment)
