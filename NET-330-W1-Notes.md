@@ -1,3 +1,4 @@
+**NOTE: The information here may have been copy pasted from any number of research sources, these are meant as notes and I do not take credit for all content!**   
 **Below are notes taken during/after class 8/29/22:**   
 
 ### Filename: D1 -- 8/29/22
