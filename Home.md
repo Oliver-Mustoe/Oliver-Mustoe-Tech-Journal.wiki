@@ -49,3 +49,4 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 ### Default formatting
 * [[DefaultLandingPage]]
 * [[DefaultJournalPageStyleGuide]]
+* [[DefaultNotesPage]]
