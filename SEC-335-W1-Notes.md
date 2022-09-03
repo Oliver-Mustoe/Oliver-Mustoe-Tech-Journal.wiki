@@ -1,6 +1,6 @@
-**Below are notes taken during class 8/30/22:**   
+**Below are notes taken during/after class 8/30/22:**   
 
-
+### Filename: D1 -- 8/30/22
 OS's and internet based applications commonly are sources of security breaches. Students will learn about the information security flaws in software systems, vulnerabilities inherent in common network services, ways to secure Internet servers and services, and increasing security awareness in organizations. Students will also learn the methodologies and tools used to probe networks for vulnerabilities and propose solutions. Hands-on activities will give the necessary background to assess security. Scenarios will provide opportunities to discuss security, ethics, and incident response.
 
 Attack boxes to make them better, identify vulnerabilities
