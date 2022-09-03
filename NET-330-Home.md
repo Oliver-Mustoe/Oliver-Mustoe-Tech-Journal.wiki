@@ -14,6 +14,7 @@ Below is a dropdown with chronological details about each week in NET-330
 <summary></summary>   
 
 ### Week 1
+* Took notes in [[NET-330-W1-Notes]]
 * Brushed up on Packet Tracer skills
 * Analyzed a IP packet in Wireshark to explore it more in-depth
 * Learned more how a router thinks with doing some work on IP Addressing
