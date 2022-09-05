@@ -43,7 +43,7 @@ Then I set set the appropriate VLANS for the appropriate ports according to belo
 * East-Edge-02 = VLAN 130 (ports 21-24)
 * West-Edge-02 = VLAN 140 (ports 21-24)
 
-I did this through using the following commands:
+I did this through using the following commands in the switch CLI:
 ```
 (config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)
 (config-if-range)switchport access vlan x (defines the vlan for all ports in the range)
@@ -56,7 +56,8 @@ conf t
 interface range FastEthernet 0/4-12
 switchport access vlan 100
 ```
-Steps in English:
+
+In English (from top to bottom):
 1. Go into privilege mode on router (advanced user, should change router name from "router>" to "router#")
 2. Go to global config for the router (Configure router as a whole, should change router name from "router#" to "router(config)#")
 3. Define a range of ports to configure at once (Should change router name)
@@ -69,7 +70,41 @@ I then did the following to each End User Device:
 
 (**NOTE:** Make sure netmask and gateway are correct, use table above for IPs from right VLANs, router address is default gateway)
 
-I then used copper cable to attach end devices to their apprioprate switches (MAKE SURE TO USE THE RIGHT PORT!!!)   
+I then used copper cable to attach end devices to their appropriate switches (MAKE SURE TO USE THE RIGHT PORT!!!)   
 
 Then I pinged devices on the same VLAN and the same switch, works, and pinged different VLANs and/or different switch, did not work.   
 
+I then added all of the VLANs to the "VLAN Database" on both the core switches, set "FastEthernet 0/1" "FastEthernet 0/2" on both Core switches from "Access" to "Trunk", selected only the VLANs I made.
+
+On each of the Edge switches, I then set "FastEthernet 0/1" from "Access" to "Trunk", selected only the VLANs I made and then and connected the Edge switches with **Cross-over cable** using the their "FastEthernet 0/1" port to a available trunk port (0/1 or 0/2) on the appropriate Core switch (East or West).   
+
+To Verify this process it working, I successfully pinged between two systems on the same VLAN on different Edge switches.   
+
+I then configured the EAST-Core Switch, which is a multi-layer switch, to act as a router. To do this, I used the following commands:   
+```
+enable
+conf t
+ip routing
+interface vlan 100
+ip address 10.25.100.1 255.255.255.0
+```
+
+In English (from top to bottom):
+1. Go into privilege mode on router (advanced user, should change router name from "router>" to "router#")
+2. Go to global config for the router (Configure router as a whole, should change router name from "router#" to "router(config)#")
+3. I turn on routing
+4. I go into the VLAN interface (should add "(config-if)")
+5. Set the IP and netmask for the VLAN (100) on the switch
+
+I 
+
+(**NOTE:** This only needs to be set on the router-switch acting as the gateway for the VLAN)
+
+To Verify this process it working, I successfully pinged between two systems on the different VLAN on different VLANS in the east.
+
+I then configured "Gigabit Ethernet 0/1" on both core switches as trunk ports, only set to the VLANs I defined, and used **Cross-over cable** to connect those trunk ports together.   
+
+With that, I was able to ping from one end device in the network to any other end device.   
+
+Below is a picture of the completed packet tracer file.   
+![image](https://user-images.githubusercontent.com/71083461/188519578-ce637b61-ed9a-4376-a25d-b9394fdb2f0b.png)
