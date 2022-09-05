@@ -96,8 +96,6 @@ In English (from top to bottom):
 4. I go into the VLAN interface (should add "(config-if)")
 5. Set the IP and netmask for the VLAN (100) on the switch
 
-I 
-
 (**NOTE:** This only needs to be set on the router-switch acting as the gateway for the VLAN)
 
 To Verify this process it working, I successfully pinged between two systems on the different VLAN on different VLANS in the east.
