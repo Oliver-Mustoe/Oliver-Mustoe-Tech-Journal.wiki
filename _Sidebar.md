@@ -52,4 +52,8 @@
 
 </details>
 
-[[NET-330 Home]]
+<details>
+<summary>[[NET-330 Home]]</summary> 
+<br>
+**Week 2 Technical Journals**
+* [[Lab 2-1: Subnet Design]]
