@@ -19,7 +19,11 @@ Below is a dropdown with chronological details about each week in NET-330
 * Analyzed a IP packet in Wireshark to explore it more in-depth
 * Learned more how a router thinks with doing some work on IP Addressing
 * Learned more about how to calculate the netid and hostid with binary AND [here](https://www.ccexpert.us/portable-command/binary-anding.html#:~:text=You%20use%20ANDing%20most%20often,network%20number%20of%20that%20address.&text=What%20is%20the%20network%20number,100.) and [here which focuses on the full operation](https://www.geeksforgeeks.org/what-is-network-id-and-host-id-in-ip-addresses/)  
-   
+
+## Week 2
+* Took notes in [[NET-330-W1-Notes]]
+* Learned more about subnetting
+* Learned about how subnetting a network may go in [[Lab 2-1: Subnet Design]]
 </details>
 
 ***
