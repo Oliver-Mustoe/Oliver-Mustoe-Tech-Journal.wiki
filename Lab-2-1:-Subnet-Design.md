@@ -67,9 +67,9 @@ I then did the following to each End User Device:
 * Assign Student PC's IP's from VLAN 110
 * Assign Lab PC's appropriate IP's
 
-(**NOTE: Make sure netmask and gateway are correct, use table above for IPs from right VLANs, router address is default gateway)
+(**NOTE:** Make sure netmask and gateway are correct, use table above for IPs from right VLANs, router address is default gateway)
 
 I then used copper cable to attach end devices to their apprioprate switches (MAKE SURE TO USE THE RIGHT PORT!!!)   
 
-Then I pinged devices on the same VLAN and the same switch, works, and pinged different vlans and/or different switch, did not work.   
+Then I pinged devices on the same VLAN and the same switch, works, and pinged different VLANs and/or different switch, did not work.   
 
