@@ -43,4 +43,4 @@ Below are resources for tools that I found helpful while completing assignments 
 
 ### Ordered Technical journals
 Below are journal pages for technical processes ordered first to last in order of completion:   
-* .
+* [[Lab 2-1: Subnet Design]]
