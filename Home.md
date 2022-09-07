@@ -45,7 +45,7 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 * [[SYS255 Notes]]
 * [[Sources for Network Rebuild (Practical Assessment 2)]]
 * [[Tips & Tricks]]
-* [How to make ssh-keys for github](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+* [How to make ssh-keys for github](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
 
 ### Default formatting
 * [[DefaultLandingPage]]
