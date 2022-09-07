@@ -63,7 +63,7 @@ This one liner should produce the following results:
 
 [**LINK TO PAGE SOURCE LIST**](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-335/Activity%202.1/Sources.md)
 
-### Trials and Tribulations
+### Trials, Tribulations and Commentary
 * Use nmap as sudo
 * Use workspaces in Kali to work effectively without having to constantly be switching between tabs (recommended to have 1 workspace always a terminal and 1 always a web browser.)
 * When running these sort of network commands, having Wireshark open (or dedicating a workspace to it :)) to monitor traffic is very useful
