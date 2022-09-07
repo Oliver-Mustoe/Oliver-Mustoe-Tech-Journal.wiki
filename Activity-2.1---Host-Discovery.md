@@ -55,7 +55,10 @@ sudo nmap -n -sn 10.0.5.2-50 | awk '/Nmap scan report for/ {print $5}' >> sweep.
 Breakdown of flags and awk:
 1. "-n" tells nmap to never do reverse DNS resolution on found active IP's, improves speed of command.
 2. "-sn" indicates a ping scan, but to not do a port scan after discovery. It makes use of ICMP and TCP, on multiple ports, to discover hosts.
-3. "awk '/Nmap scan report for/ {print $5}'" uses the awk command to find the line with the string "Nmap scan report", /Nmap scan report for/, (which nmap displays when a host is up,) and prints the 5 delimited field, {print $5}. By default awk delimitates, using whitespace as it's delimiter, and starts at 1, 0 is whole. 
+3. "awk '/Nmap scan report for/ {print $5}'" uses the awk command to find the line with the string "Nmap scan report", /Nmap scan report for/, (which nmap displays when a host is up,) and prints the 5th delimited field, {print $5}. By default awk delimitates, using whitespace as it's delimiter, and starts at 1, 0 is whole. 
+
+This one liner should produce the following results:   
+![D5](https://user-images.githubusercontent.com/71083461/188957545-cc40be5c-a73e-4e92-bac3-40d6254c8527.PNG)   
 
 
 [**LINK TO PAGE SOURCE LIST**](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-335/Activity%202.1/Sources.md)
@@ -66,4 +69,4 @@ Breakdown of flags and awk:
 * When running these sort of network commands, having Wireshark open (or dedicating a workspace to it :)) to monitor traffic is very useful
 
 ### ping and fping vs nmap
-As seen in screenshots throughout this technical journal, ping and fping do not read the host 10.0.5.31 as up while nmap does. I believe that this is because the host 10.0.5.31 blocks ICMP in some sort of way (possibly firewall, Windows?) I do not believe that either ping or fping scripts/one liners need to be changed to accommodate this as, as they would have no way to indicate this particular situation (at least not any way I know about.) A modification could be made to the ping script to indicate that the host was not marked as unreachable, but that the ping failed in general. I believe this to be a simple matter of proving that nmap is the better choice for verbose host discover compared to ping and fping, since the blocking of ICMP hampers ping and fping abilities.
+As seen in screenshots throughout this technical journal, ping and fping do not read the host 10.0.5.31 as up while nmap does. I believe that this is because the host 10.0.5.31 blocks ICMP in some sort of way (possibly firewall, Windows?) I do not believe that either ping or fping scripts/one liners need to be changed to accommodate this, as they would have no way to indicate this particular situation (at least not any way I know about.) A modification could be made to the ping script to indicate that the host was not marked as unreachable, but that the ping failed in general. I believe this to be a simple matter of proving that nmap is the better choice for verbose host discover compared to ping and fping, since the blocking of ICMP hampers ping and fping abilities.
