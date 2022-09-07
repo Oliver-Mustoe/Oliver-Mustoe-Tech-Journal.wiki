@@ -24,7 +24,10 @@ Below is a dropdown with chronological details about each week in SEC-335
 * Worked on default formatting for this and other high level classes github pages
 * Completed [[Assignment 1.2 - Kali VM]] (links to technical documentation of assignment)
 * Learned about rules of engagement from NASA and what ["War Dialing"](https://www.techopedia.com/definition/15505/wardialing) is
-   
+### Week 2
+* Took notes in [[SEC-335-W2-Notes]]
+* Took specific notes on [[Passive_Recon]]
+* Learned about Host Discovery in [[Activity 2.1 - Host Discovery]]
 </details>
 
 ***
