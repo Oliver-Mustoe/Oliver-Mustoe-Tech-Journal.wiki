@@ -28,6 +28,7 @@ Below is a dropdown with chronological details about each week in SEC-335
 * Took notes in [[SEC-335-W2-Notes]]
 * Took specific notes on [[Passive_Recon]]
 * Learned about Host Discovery in [[Activity 2.1 - Host Discovery]]
+* Learned how to make my own portscanner in [[Lab 2.2 - Port Scanning 1]]
 </details>
 
 ***
@@ -38,8 +39,8 @@ Below are resources for tools that I found helpful while completing assignments 
 
 <summary></summary>  
  
-## xxx
-* xxx
+## NMAP
+* Dedicated commands page
    
 </details>
 
