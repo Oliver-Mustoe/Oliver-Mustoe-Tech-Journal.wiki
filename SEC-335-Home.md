@@ -40,7 +40,7 @@ Below are resources for tools that I found helpful while completing assignments 
 <summary></summary>  
  
 ## NMAP
-* Dedicated commands page
+* [[Dedicated NMAP commands page]]
    
 </details>
 
