@@ -1,7 +1,7 @@
 Below is a collected page of nmap commands, flags, and techniques:
 
 ### Flags
-* -p {port} - Specifcific port for nmap to scan
+* -p {port} - Specific port for nmap to scan, can run on a range, for example 1-6000, with "-p 1-6000"
 * -Pn - Tells nmap to skip ping test and scan every target host provided
 * -sn - Tells nmap to not scan ports after host discovery
 * -n - Tells nmap not to do reverse DNS resolution
