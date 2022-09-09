@@ -51,7 +51,6 @@
 * [[Assignment 1.2 - Kali VM]]
 
 **Week 2 Technical Journals**
-* [[Assignment 1.2 - Kali VM]]
 * [[Activity 2.1 - Host Discovery]]
 * [[Lab 2.2 - Port Scanning 1]]
 
