@@ -5,12 +5,14 @@ Below is a collected page of nmap commands, flags, and techniques:
 * -Pn - Tells nmap to skip ping test and scan every target host provided
 * -sn - Tells nmap to not scan ports after host discovery
 * -n - Tells nmap not to do reverse DNS resolution
+* -sV - Tells nmap to do service/version detection
+* -A - Tells nmap to do OS detection, version detection, script tracing, and traceroute 
 
 ### One-liners
 * ```sudo nmap -n -sn 10.0.5.2-50 | awk '/Nmap scan report for/ {print $5}' >> sweep.txt```
 * * Runs nmap for host discovery on a range (10.0.5.2-50 is an example), uses awk to find specific lines that appear when nmap finds results, deliminates on whitespace and prints IP, appends to file (sweep.txt is an exammple.)
 * ```sudo nmap 10.0.17.135 -p 3389```
-* * Runs nmap to scan a specific port
+* * Runs nmap to scan a specific port (IP and port can be changed)
 
 ### SOURCES:
 * https://nmap.org/book/port-scanning-options.html
