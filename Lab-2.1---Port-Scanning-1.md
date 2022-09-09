@@ -74,6 +74,7 @@ I also worked with nmap to see how using sudo and non-sudo affects output in Wir
 * -p {port} - Specify Port
 * -Pn - Tells nmap to skip ping test and scan every target host provided
 
+More flags and one-liner can be found in the [[Dedicated NMAP commands and techniques page]].
 ### SOURCES:
 * https://tldp.org/LDP/abs/html/devref1.html
 * https://lyngvaer.no/log/writing-pseudo-device-driver
