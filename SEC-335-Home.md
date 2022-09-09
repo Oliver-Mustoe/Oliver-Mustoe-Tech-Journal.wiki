@@ -54,4 +54,4 @@ Below are journal pages for technical processes ordered first to last in order o
 * [[Assignment 1.2 - Kali VM]]
 * [[Activity 2.1 - Host Discovery]]
 * [[Lab 2.1 - Port Scanning 1]]
-[[Lab 2.2 - Port Scanning 2]]
+* [[Lab 2.2 - Port Scanning 2]]
