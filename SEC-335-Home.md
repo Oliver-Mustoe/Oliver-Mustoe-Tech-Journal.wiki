@@ -29,7 +29,7 @@ Below is a dropdown with chronological details about each week in SEC-335
 * Took specific notes on [[Passive_Recon]]
 * Learned how to perform OSINT on a local, medium size company
 * Learned about Host Discovery in [[Activity 2.1 - Host Discovery]]
-* Learned how to make my own port scanner in [[Lab 2.2 - Port Scanning 1]]
+* Learned how to make my own port scanner in [[Lab 2.1 - Port Scanning 1]]
 * * Also learned about pseudo-device files
 * Created a page for [[Dedicated NMAP commands and techniques page]]
 * Learned more about port scanning, specifically with nmap, in [[Lab 2.2 - Port Scanning 2]]
