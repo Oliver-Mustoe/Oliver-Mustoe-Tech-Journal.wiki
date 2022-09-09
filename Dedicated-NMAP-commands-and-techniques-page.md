@@ -14,7 +14,7 @@ Below is a collected page of nmap commands, flags, and techniques:
 * ```sudo nmap 10.0.17.135 -p 3389```
 * * Runs nmap to scan a specific port (IP and port can be changed)
 * ```sudo nmap -sV 10.0.17.135 -p 1-6000```
-* * Runs nmap to scan a range of ports (IP and port can be changed), then performs version control on those ports (could be swapped for "-A" for more verbose output, happens AFTER ports have been found. According to nmap.org's page on "Service and Version Detection "After TCP and/or UDP ports are discovered using one of the other scan methods, version detection interrogates those ports to determine more about what is actually running.")
+* * Runs nmap to scan a range of ports (IP and port can be changed), then performs version control on those ports (could be swapped for "-A" for more verbose output, happens AFTER ports have been found. According to nmap.org's page on "Service and Version Detection": "After TCP and/or UDP ports are discovered using one of the other scan methods, version detection interrogates those ports to determine more about what is actually running.")
 ### SOURCES:
 * https://nmap.org/book/port-scanning-options.html
 * https://nmap.org/book/man-host-discovery.html
