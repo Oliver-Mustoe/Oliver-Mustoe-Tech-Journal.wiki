@@ -12,7 +12,7 @@ Below is a collected page of nmap commands, flags, and techniques:
 * -sU - Tells nmap to do a UDP port scan, slow, sends UDP packet and waits for response
 * -T{1,2,3,4,5} - set timing, higher is faster, 5 is too fast for normal use
 * --top-ports {number} - Tells nmap to scan highest ratio ports according to number
-
+* -O - Tells nmap to detect OS on target host
 
 
 
