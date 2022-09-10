@@ -34,6 +34,7 @@ Below is a dropdown with chronological details about each week in SEC-335
 * Created a page for [[Dedicated NMAP commands and techniques page]]
 * Learned more about port scanning, specifically with nmap, in [[Lab 2.2 - Port Scanning 2]]
 * * Also include commands for changing local password as well as RDP enabling
+* Overall, learned a lot about nmap and how powerful of a tool it is.
 </details>
 
 ***
