@@ -23,7 +23,7 @@ Below is a collected page of nmap commands, flags, and techniques:
 * * Runs nmap to scan a specific port (in this case the port for RDP) (IP and port can be changed)
 * ```sudo nmap 10.0.17.135 -p 1-6000 -sV```
 * * Runs nmap to scan a range of ports (IP and port can be changed), then performs version control on those ports (could be swapped for "-A" for more verbose output, happens AFTER ports have been found.)
-* sudo nmap 10.0.17.135 -p 135,139,445,3389 -A
+* ```sudo nmap 10.0.17.135 -p 135,139,445,3389 -A```
 * * Runs nmap to scan specific ports, then does OS detection, version detection, script tracing, and traceroute.
 
 ### Field notes
