@@ -34,8 +34,8 @@ Below are resources for tools that I found helpful while completing assignments 
 
 <summary></summary>  
  
-## .
-* .
+## Packet Tracer
+* [[Dedicated page for Packet Tracer]]
    
 </details>
 
@@ -44,3 +44,8 @@ Below are resources for tools that I found helpful while completing assignments 
 ### Ordered Technical journals
 Below are journal pages for technical processes ordered first to last in order of completion:   
 * [[Lab 2-1: Subnet Design]]
+
+### Terms to explore further:
+1. VLAN
+2. NAT
+3. DHCP
