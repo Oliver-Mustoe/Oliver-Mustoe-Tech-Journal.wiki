@@ -3,7 +3,7 @@ Below is a collected page of nmap commands, flags, and techniques:
 ### Flags
 * -p {port} - Specific port for nmap to scan, can run on a range, for example 1-6000, with "-p 1-6000"
 * -Pn - Tells nmap to skip ping test and scan every target host provided
-* -sn - Tells nmap to not scan ports after host discovery
+* -sn - Tells nmap to not scan ports after host discovery, default host discover "consists of an ICMP echo request, TCP SYN to port 443, TCP ACK to port 80" [nmap.org](https://nmap.org/book/man-host-discovery.html)
 * -n - Tells nmap not to do reverse DNS resolution
 * -sV - Tells nmap to do service/version detection
 * -A - Tells nmap to do OS detection, version detection, script tracing, and traceroute 
