@@ -10,9 +10,9 @@ Below is a collected page of nmap commands, flags, and techniques:
 
 ### One-liners
 * ```sudo nmap -n -sn 10.0.5.2-50 | awk '/Nmap scan report for/ {print $5}' >> sweep.txt```
-* * Runs nmap for host discovery on a range (10.0.5.2-50 is an example), uses awk to find specific lines that appear when nmap finds results, deliminates on whitespace and prints IP, appends to file (sweep.txt is an exammple.)
+* * Runs nmap for host discovery on a range (10.0.5.2-50 is an example), uses awk to find specific lines that appear when nmap finds results, deliminates on whitespace and prints IP, appends to file (sweep.txt is an example.)
 * ```sudo nmap 10.0.17.135 -p 3389```
-* * Runs nmap to scan a specific port (in this case the port for RDp) (IP and port can be changed)
+* * Runs nmap to scan a specific port (in this case the port for RDP) (IP and port can be changed)
 * ```sudo nmap 10.0.17.135 -p 1-6000 -sV```
 * * Runs nmap to scan a range of ports (IP and port can be changed), then performs version control on those ports (could be swapped for "-A" for more verbose output, happens AFTER ports have been found. According to nmap.org's page on "Service and Version Detection": "After TCP and/or UDP ports are discovered using one of the other scan methods, version detection interrogates those ports to determine more about what is actually running.")
 ### SOURCES:
