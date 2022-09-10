@@ -1,4 +1,4 @@
-In this lab, we designed a network for a school in packet tracer.
+In this lab, we designed a network for a school in Packet Tracer.
 
 # Notes
 ### Design Addressing
