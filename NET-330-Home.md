@@ -24,11 +24,11 @@ Below is a dropdown with chronological details about each week in NET-330
 * Took notes in [[NET-330-W2-Notes]]
 * Learned more about subnetting
 * Learned about how subnetting a network may go in [[Lab 2-1: Subnet Design]]
-</details>
 
 ## Week 3
 * Took notes in [[NET-330-W3-Notes]]
 * Learned about DHCP, and using DORA to explore it, in the lab [[Lab 3-3 DHCP Server in Packet Tracer]]
+</details>
 ***
 
 ### Tool references for NET-330
