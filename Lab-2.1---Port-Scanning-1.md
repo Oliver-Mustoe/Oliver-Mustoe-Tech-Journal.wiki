@@ -69,7 +69,7 @@ fi # End of if for parameters
 
 I also learned about the /dev/tcp file. The file “/dev/tcp/thehostip/thetcpport” is a pseudo-device file that can be used to open a TCP connection to the associated socket. A pseudo-device file is a device driver without an actual device. For example, “/dev/null” is another pseudo-device file that discards whatever is written to it.   
 
-I also worked with nmap to see how using sudo and non-sudo affects output in Wireshark. I also learned about the following flags
+I also worked with nmap to see how using sudo and non-sudo affects output in Wireshark. I learned about the following flags:
 
 * -p {port} - Specify Port
 * -Pn - Tells nmap to skip ping test and scan every target host provided
