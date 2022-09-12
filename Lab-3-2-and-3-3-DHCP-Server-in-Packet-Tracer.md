@@ -21,3 +21,7 @@ See [[Lab 2 1: Subnet Design]] for command breakdown.
 
 Then I used Copper-Crossover cable to connect the DHCP server to the East-Core-Switch on Fast Ethernet port 0/3. After this, I could ping from the DHCP server to any end-device on the network.
 ### Lab 3-3
+First I renamed my DHCP server to "DHCP-01", then I went to the Services tab and enabled DHCP.   
+
+Then I set the following configurations for the following pools:
+**NOTE:** serverPool is the default pool and will be the pool for VLAN 1 Management
