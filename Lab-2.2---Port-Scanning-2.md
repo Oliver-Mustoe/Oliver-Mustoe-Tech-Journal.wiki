@@ -13,7 +13,7 @@ And then enable it to go through the firewall with the command:
 * ```Enable-NetFirewallRule -DisplayGroup "Remote Desktop"```
 
 ### Reflection:
-Nmap is a powerful tool that I am still scraping the surface with. I need to remember that ports can be ranged, with "-", and that they should immediately come after the -p.   
+Nmap is a powerful tool that I am still scraping the surface with. I need to remember that ports can be ranged, with "{lowerport}-{higherport}", and that they should immediately come after the -p.   
 I also need to remember to keep updating my dedicated page for nmap commands and flags, found [HERE.](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Dedicated-NMAP-commands-and-techniques-page) 
 
 ### Sources:
