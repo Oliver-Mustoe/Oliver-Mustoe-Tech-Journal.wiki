@@ -27,7 +27,7 @@ Below is a dropdown with chronological details about each week in NET-330
 
 ## Week 3
 * Took notes in [[NET-330-W3-Notes]]
-* Learned about DHCP, and using DORA to explore it, in the lab [[Lab 3-3 DHCP Server in Packet Tracer]]
+* Learned about DHCP, and using DORA to explore it, in the lab [[Lab 3-2 3-3 DHCP Server in Packet Tracer]]
 </details>
 
 ***
