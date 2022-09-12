@@ -1,7 +1,7 @@
 In this lab, we added DHCP to the network we created in [[Lab 2-1: Subnet Design]], also the table in the lab is HEAVILY referenced.
 
 # Notes
-### 3-2
+### Lab 3-2
 First I added a generic server on the Management VLAN, "End Devices" > "Generic Server" (3rd from left) to the left of the East Core switch.   
 
 Then I gave an IP address from my Management VLAN subnet (10.7.10.2 with a mask of 255.255.255.0) and set the default gateway to a IP in my subnet table (10.7.10.1).   
@@ -20,4 +20,4 @@ no shutdown
 See [[Lab 2 1: Subnet Design]] for command breakdown.
 
 Then I used Copper-Crossover cable to connect the DHCP server to the East-Core-Switch on Fast Ethernet port 0/3. After this, I could ping from the DHCP server to any end-device on the network.
-### 3-3
+### Lab 3-3
