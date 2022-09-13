@@ -16,6 +16,7 @@ Below is a collected page of nmap commands, flags, and techniques:
 * -oG - Tells nmap to output scan in grepable format
 * --open - Tells nmap to only report open ports
 * -sL - Tells nmap to simply list each host of the networks specified, WITHOUT SENDING ANY PACKETS TO THE TARGET HOSTS
+* --dns-servers {server} - Tells nmap to do reverse DNS with certain DNS servers
 
 ### One-liners
 * ```sudo nmap -n -sn 10.0.5.2-50 | awk '/Nmap scan report for/ {print $5}' >> sweep.txt```
@@ -42,3 +43,4 @@ Below is a collected page of nmap commands, flags, and techniques:
 * https://nmap.org/book/man-version-detection.html
 * https://www.cisecurity.org/insights/white-papers/security-primer-remote-desktop-protocol#:~:text=Remote%20Desktop%20Protocol%20(RDP)%20is,typically%20over%20TCP%20port%203389.
 * https://learning.oreilly.com/library/view/kali-linux-penetration/9781119719083/c03.xhtml#head-2-22
+* https://nmap.org/book/host-discovery-dns.html
