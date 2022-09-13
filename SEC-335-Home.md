@@ -35,6 +35,9 @@ Below is a dropdown with chronological details about each week in SEC-335
 * Learned more about port scanning, specifically with nmap, in [[Lab 2.2 - Port Scanning 2]]
 * * Also include commands for changing local password as well as RDP enabling
 * Overall, learned a lot about nmap and how powerful of a tool it is
+### Week 3
+* As there was no lecture or required reading, I did not really take any notes (outside of the labs)
+* Learned about DNS enumeration in [[Class Activity 3.1 - DNS Enumeration]]
 </details>
 
 ***
