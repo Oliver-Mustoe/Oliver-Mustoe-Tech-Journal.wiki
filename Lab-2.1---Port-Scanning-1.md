@@ -4,7 +4,7 @@ In this Lab, we explored various things about ports scanning
 
 After looking at a Wireshark capture of a tcp connection, looking at the interplay of flags during setup and teardown. I enhanced the default port scanning script we were given.  
 
-Below is that script, [Link to source](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-335/Lab%202.1/portscanner.sh):
+Below is that script, [Link to source](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-335/week2/Lab%202.1/portscanner.sh):
 ```
 #!/bin/bash
 # Author: Oliver Mustoe
