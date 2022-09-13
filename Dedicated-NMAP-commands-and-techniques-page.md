@@ -15,7 +15,7 @@ Below is a collected page of nmap commands, flags, and techniques:
 * -O - Tells nmap to detect OS on target host
 * -oG - Tells nmap to output scan in grepable format
 * --open - Tells nmap to only report open ports
-
+* -sL - Tells nmap to simply list each host of the networks specified, WITHOUT SENDING ANY PACKETS TO THE TARGET HOSTS
 
 ### One-liners
 * ```sudo nmap -n -sn 10.0.5.2-50 | awk '/Nmap scan report for/ {print $5}' >> sweep.txt```
