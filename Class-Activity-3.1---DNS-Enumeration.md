@@ -1,4 +1,4 @@
-In the activity, we learned about DNS, and the treasure trove of information it can provide (hostnames, naming conventions, namespaces)
+In the activity, we learned about DNS, and the treasure trove of information it can provide (hostnames, naming conventions, namespaces.)
 
 # Notes
 First I modified my [portscanner.sh](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-335/week2/Lab%202.1/portscanner.sh) script to repeat the scan over a inputted network prefix (assuming /24 netid) targeting a specific TCP port (in this case associated with DNS).
