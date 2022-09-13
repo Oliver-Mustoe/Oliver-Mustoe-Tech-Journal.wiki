@@ -13,7 +13,8 @@ Below is a collected page of nmap commands, flags, and techniques:
 * -T{1,2,3,4,5} - set timing, higher is faster, 5 is too fast for normal use
 * --top-ports {number} - Tells nmap to scan highest ratio ports according to number
 * -O - Tells nmap to detect OS on target host
-
+* -oG - Tells nmap to output scan in grepable format
+* --open - Tells nmap to only report open ports
 
 
 ### One-liners
