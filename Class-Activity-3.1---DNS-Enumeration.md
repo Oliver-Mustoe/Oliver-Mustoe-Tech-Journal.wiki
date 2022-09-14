@@ -1,7 +1,7 @@
 In the activity, we learned about DNS, and the treasure trove of information it can provide (hostnames, naming conventions, namespaces.)
 
 # Notes
-First I modified my [portscanner.sh](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-335/week2/Lab%202.1/portscanner.sh) script to repeat the scan over a inputted network prefix (assuming /24 netid) targeting a specific TCP port (in this case associated with DNS).
+First I modified my [portscanner.sh](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-335/week2/Lab%202.1/portscanner.sh) script to repeat the scan over a inputted network prefix (assuming /24 netid) targeting a specific TCP port (in this case associated with DNS.)
 
 Below is the script (and a picture of a test run), [Link to source ('portscanner2')](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-335/week3/Activity_3.1/portscanner2.sh)
 ```
@@ -93,7 +93,7 @@ I then used nmap to find my DNS servers with the command:
 
 This generates a file, "dns-servers2.txt", which I parsed with the following command:
 * ```cat dns-servers2.txt | awk '/Host:/ {print $2}' | sort -u```
-* * Open file, cat, and pipe that into awk to look for the line with Host:, /Host:/, and print the 2nd field, whitespace delimited, then use sort with the unique, -u, flag.
+* * Open file, ```cat```, and pipe that into awk to look for the line with "Host:", ```/Host:/```, and print the 2nd field, whitespace delimited, then use sort with the unique, ```-u```, flag.
 
 Example of above:   
 ![D5](https://user-images.githubusercontent.com/71083461/189989685-71671464-688a-437f-a9bc-786a4d0b5a6b.PNG)
@@ -102,15 +102,15 @@ Example of above:
 Afterwards, I ran the following one liner to list targets while specifying a dns server:
 * ```sudo nmap -sL 10.0.5.1-254 --dns-servers 10.0.5.22 | awk '$5 ~ /sh.*ire.org/ {print $5,$6}'```
 * * Explanations of the nmap command (flags) can be found in the [[Dedicated NMAP commands and techniques page]]
-* * Tthe nmap command is piped into awk and it uses regex to match,~, field 5, delimited by space, and if the field contains “shire.org” with anything between the "h" and the "i",/sh.*ire.org/, does print field 5 and 6, {print $5,$6}.
+* * The nmap command is piped into awk and it uses regex to match, ```~```, field 5, delimited by space, and if the field contains “shire.org” with anything between the "h" and the "i",```/sh.*ire.org/```, prints field 5 and 6, ```{print $5,$6}```.
 
 Example of above:   
 ![D6](https://user-images.githubusercontent.com/71083461/189989701-8f56c45d-3e2b-4bfe-a370-c3cd0568cb92.PNG)
 
 
-Then, after attempting zone transfer of 2 intentionally weak DNS servers (commands are ```dig axfr @nsztm1.digi.ninja zonetransfer.me > zt.txt``` and ```dig axfr @nsztm2.digi.ninja zonetransfer.me >> zt.txt```) I parsed them using the following one-liner:
+Then after attempting zone transfer of 2 intentionally weak DNS servers (commands are ```dig axfr @nsztm1.digi.ninja zonetransfer.me > zt.txt``` and ```dig axfr @nsztm2.digi.ninja zonetransfer.me >> zt.txt```) I parsed them using the following one-liner:
 * ```cat zt.txt | awk '$4 ~ /^A$/ {print $1","$5}'```
-* * Open zt.txt, cat, and pipe it into awk and use regex to match, ~, field 4, delimited by space, and if the field begins and ends with A, /^A$/, then print field 1 comma field 5, {print $1","$2}.
+* * Open zt.txt, ```cat```, and pipe it into awk and use regex to match, ```~```, field 4, delimited by space, and if the field begins and ends with A, ```/^A$/```, then print field 1 comma field 5, ```{print $1","$5}```.
 
 Example of above:   
 ![D7](https://user-images.githubusercontent.com/71083461/189989726-22cffc15-9c1d-4236-9bcd-1f84976f94e6.PNG)
@@ -118,12 +118,12 @@ Example of above:
 
 
 ## Reflection
-A major takeaway I have from this week is the power of text formatting. Using awk and grep can make information from recon SIGNIFICANTLY more readable and usable (maybe in a report?!?!) This week, I especially found awk with it's regex to be useful, as you see in the commands above, and may have a dedicated page for it's continued use in the future. In my free time, I also study a bit of regex, which was extremely helpful this week and I plan to keep it up!
+A major takeaway I have from this week is the power of text formatting. Using awk and grep can make information from recon SIGNIFICANTLY more readable and usable (maybe in a report?!?!) This week, I especially found awk with regex to be useful, as you see in the commands above, and may have a dedicated page for it's continued use in the future. In my free time, I also study a bit of regex, which was extremely helpful this week and I plan to keep it up!
 
 ## Sources:
-https://linuxize.com/post/regular-expressions-in-grep/
-https://security.stackexchange.com/questions/227492/how-to-only-display-open-ports
-https://man7.org/linux/man-pages/man1/awk.1p.html
-https://www.gnu.org/software/gawk/manual/html_node/Regexp-Usage.html
-https://en.wikibooks.org/wiki/Regular_Expressions/POSIX_Basic_Regular_Expressions
-https://nmap.org/book/host-discovery-dns.html
+* https://linuxize.com/post/regular-expressions-in-grep/
+* https://security.stackexchange.com/questions/227492/how-to-only-display-open-ports
+* https://man7.org/linux/man-pages/man1/awk.1p.html
+* https://www.gnu.org/software/gawk/manual/html_node/Regexp-Usage.html
+* https://en.wikibooks.org/wiki/Regular_Expressions/POSIX_Basic_Regular_Expressions
+* https://nmap.org/book/host-discovery-dns.html
