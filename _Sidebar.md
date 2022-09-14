@@ -55,6 +55,8 @@
 * [[Lab 2.1 - Port Scanning 1]]
 * [[Lab 2.2 - Port Scanning 2]]
 
+**Week 3 Technical Journals**
+* [[Class Activity 3.1 - DNS Enumeration]]
 </details>
 
 <details>
@@ -63,3 +65,6 @@
 
 **Week 2 Technical Journals**
 * [[Lab 2-1: Subnet Design]]
+
+**Week 3 Technical Journals**
+* [[Class Activity 3.1 - DNS Enumeration]]
