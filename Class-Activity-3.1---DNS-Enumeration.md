@@ -70,19 +70,22 @@ Below is the script (and a picture of a test run), [Link to source ('dns-resolve
 netprefix=$1
 dns_server=$2
 
+# Check if variables are empty
 if [[ -n $netprefix ]] && [[ -n $dns_server ]]; then
 	echo "DNS resolution for $netprefix"
+	# For every number between 1-254
 	for prefix in $(seq 1 254); do
-		nslookup $netprefix.$prefix $dns_server 2>/dev/null | egrep '^[[:digit:]]' 
+		# nslookup for variables combined to IP, throw errors in /dev/nul
+		nslookup $netprefix.$prefix $dns_server 2>/dev/null | egrep '^[[:digit:]]' # Checks if digit starts line 
 	done # end of prefix loop
 
 	echo "
-	Done"
+DONE"
 else
 	echo "NEED 2 INPUTS, CURRENT INPUTS ARE: $1 and $2!"
 fi # end of non-zero check
 ```
-![D3](https://user-images.githubusercontent.com/71083461/189986355-5c155125-062b-4386-887c-3ff78563d5be.PNG)   
+![D3](https://user-images.githubusercontent.com/71083461/190203170-8abee6d2-cb20-48f0-ba5f-e806c0c0f913.PNG)   
 
 I then used nmap to find my DNS servers with the command:
 * ```sudo nmap -Pn 10.0.5.1-254 --open -p 53 -oG dns-servers2.txt```
