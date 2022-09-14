@@ -67,4 +67,4 @@
 * [[Lab 2-1: Subnet Design]]
 
 **Week 3 Technical Journals**
-* [[Class Activity 3.1 - DNS Enumeration]]
+* [[Lab 3 2 and 3 3 DHCP Server in Packet Tracer]]
