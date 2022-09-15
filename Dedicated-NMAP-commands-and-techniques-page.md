@@ -1,12 +1,13 @@
 Below is a collected page of nmap commands, flags, and techniques:
 
 ### Flags
-* -p {port} - Specific port for nmap to scan, can run on a range, for example 1-6000, with "-p 1-6000", and also on many specific ports, for example "-p 135,139,445,3389"
+* -p {port} - Specific port for nmap to scan, can run on a range, for example 1-6000, with "-p 1-6000", and also on many specific ports, for example "-p 135,139,445,3389". TCP can be specified by labeling ports, needs flags -sU and a specific TCP (like -sS), exp. T:53,U:53 to scan ports 53 TCP/UDP
 * * -p- - Tells nmap to scan every port (equivalent to "-p 1-65535")
 * -Pn - Tells nmap to skip ping test and scan every target host provided
 * -sn - Tells nmap to not scan ports after host discovery, default host discover "consists of an ICMP echo request, TCP SYN to port 443, TCP ACK to port 80" [nmap.org](https://nmap.org/book/man-host-discovery.html)
 * -n - Tells nmap not to do reverse DNS resolution
 * -sV - Tells nmap to do service/version detection
+* - sU - Tells nmap to do a UDP scan
 * -A - Tells nmap to do OS detection, version detection, script tracing, and traceroute 
 * -sS - Tells nmap to do a SYN scan, sends SYN to server to see if it will get a SYN/ACK back
 * -sU - Tells nmap to do a UDP port scan, slow, sends UDP packet and waits for response
