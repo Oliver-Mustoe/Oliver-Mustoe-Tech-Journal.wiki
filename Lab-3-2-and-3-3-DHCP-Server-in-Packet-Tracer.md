@@ -28,7 +28,7 @@ Then I set the following configurations for the following pools:
 ![image](https://user-images.githubusercontent.com/71083461/189750412-c03e0b74-9be5-4eb6-8f8f-4f0e6e2c7f3c.png)   
 
 Notes for DHCP configuration:
-* Above this should be boxes to fill in (with data labeling each what should go where), should be fairly self explanatory
+* Should be boxes to fill in (with labels indicating where IPs and stuff should go), should be fairly self explanatory
 * * Make sure to change the name, and click "Add" instead of "Save" for new pools
 * DNS should be 0.0.0.0
 * Starting IP is the first IP, recommended to start at 20, 50, or 100 in the last octet
@@ -36,7 +36,7 @@ Notes for DHCP configuration:
 * Make sure to set default gateway for router address for THAT VLAN
 * Pay attention to maximum users value! 
 
-To test my DHCP server, I added a workstation directly to EAST-Core-Switch on a open interface (configured for VLAN 1!) and using the command ```ipconfig /renew``, from the command line, I was able to recieve a IP in the "serverPool" pool.   
+To test my DHCP server, I added a workstation directly to EAST-Core-Switch on a open interface (configured for VLAN 1!) and using the command ```ipconfig /renew```, from the command line, I was able to recieve a IP in the "serverPool" pool.   
 
 Then on the East-Core-Switch, so that my DHCP requests could cross a router, I told the router to forward DHCP broadcasts from user VLANs with the commmands:
 ```
@@ -49,6 +49,6 @@ ip helper-address 10.7.11.1
 Command breakdown:
 1 & 2: Entering global configuration
 3. Selecting the VLAN needed
-4. Setting the helper address to the DHCP server
+4. Setting the helper address to the DHCP server (like a relay agent)
 
 Finally, I could change the configuration of all of the workstations and laptops from static to DHCP. After this, all systems should get a IP address (from there pool) and be able to ping around the network!
