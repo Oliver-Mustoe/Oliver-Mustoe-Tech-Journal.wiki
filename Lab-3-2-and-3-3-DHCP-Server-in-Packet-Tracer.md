@@ -27,11 +27,14 @@ Then I set the following configurations for the following pools:
 **NOTE:** serverPool is the **default pool**, also non-removable, and will be the pool used for VLAN 1 Management   
 ![image](https://user-images.githubusercontent.com/71083461/189750412-c03e0b74-9be5-4eb6-8f8f-4f0e6e2c7f3c.png)   
 
-Notes on above image:
+Notes for DHCP configuration:
+* Above this should be boxes to fill in (with data labeling each what should go where), should be fairly self explanatory
+* * Make sure to change the name, and click "Add" instead of "Save" for new pools
 * DNS should be 0.0.0.0
 * Starting IP is the first IP, recommended to start at 20, 50, or 100 in the last octet
 * ENSURE SUBNET MASK FOR VLAN IS CORRECT
-* Make sure to set default gateway for router address for THAT VLAN 
+* Make sure to set default gateway for router address for THAT VLAN
+* Pay attention to maximum users value! 
 
 To test my DHCP server, I added a workstation directly to EAST-Core-Switch on a open interface (configured for VLAN 1!) and using the command ```ipconfig /renew``, from the command line, I was able to recieve a IP in the "serverPool" pool.   
 
