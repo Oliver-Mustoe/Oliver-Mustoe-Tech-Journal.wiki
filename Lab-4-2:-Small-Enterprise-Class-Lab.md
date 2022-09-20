@@ -86,3 +86,10 @@ Then I setup my DNS server by:
 4. Updating DHCP to give DNS server
 
 Finally, I could ping DHCP and DNS with there DNS names!
+
+### Bonus
+On the router, I used the following command to check ip-helper address (PER VLAN):
+* ```sh ip int vlan 100```
+
+# Sources
+https://community.cisco.com/t5/switching/how-to-see-if-an-ip-helper-address-is-configured-on-a-vlan/td-p/2447385
