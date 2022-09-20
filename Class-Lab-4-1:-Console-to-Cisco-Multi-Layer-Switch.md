@@ -19,7 +19,7 @@ On my PuTTY, workstation, I would have setup a Serial connection (look on the le
 Then I would have gone back to "Session", category, and changed the "Serial line" to the same from "Ports (COM & LPT)" (could also save this session for future use). Then I would have clicked open to gain access.  
 
 In the console, I would enter privileged, ```enable```, config, ```conf t```, and use the following command to erase the NVRAM file system and remove all files (confirm at prompt):
-* ```write erase 
+* ```write erase``` 
 
 Then I would have used the following command, with **no** at the prompt, to save the config:
 * ```reload```
@@ -27,4 +27,4 @@ Then I would have used the following command, with **no** at the prompt, to save
 After confirming to reload the switch, I would reject the prompted setup setup wizard.  
 
 After reload, I would re-enter privileged mode and use the command ```show run``` to review default configuration. I would then use the following command to reset the hostname of the switch:
-* ``` hostname <ENTER_NAME_HERE>
+* ``` hostname <ENTER_NAME_HERE>```
