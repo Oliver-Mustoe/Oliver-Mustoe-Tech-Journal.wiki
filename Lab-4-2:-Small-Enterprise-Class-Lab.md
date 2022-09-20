@@ -81,8 +81,10 @@ With this I was able to add PC's (with DHCP) to different VLANS, ports, on diffe
 Then I setup my DNS server by:
 1. Assigning a static IP, Default subnet
 2. Connecting it to Data-Center-Core (if not already)
-3. Setting the following settings in the DNS section:
-![image](https://user-images.githubusercontent.com/71083461/191289005-3581b6b8-08b1-4560-a886-c868429e0e3b.png)
+3. Setting the following settings in the DNS section:  
+
+![image](https://user-images.githubusercontent.com/71083461/191289005-3581b6b8-08b1-4560-a886-c868429e0e3b.png)  
+
 4. Updating DHCP to give DNS server
 
 Finally, I could ping DHCP and DNS with there DNS names!
