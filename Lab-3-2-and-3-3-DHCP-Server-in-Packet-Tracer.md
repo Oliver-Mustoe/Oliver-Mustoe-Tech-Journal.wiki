@@ -38,7 +38,7 @@ Notes for DHCP configuration:
 
 To test my DHCP server, I added a workstation directly to EAST-Core-Switch on a open interface (configured for VLAN 1!) and using the command ```ipconfig /renew```, from the command line, I was able to recieve a IP in the "serverPool" pool.   
 
-Then on the East-Core-Switch, so that my DHCP requests could cross a router, I told the router to forward DHCP broadcasts from user VLANs with the commmands:
+Then on the East-Core-Switch, so that my DHCP requests could cross a router, I told the router to forward DHCP broadcasts from user VLANs with the commmands (example for VLAN 100):
 ```
 enable
 conf t
@@ -46,9 +46,9 @@ interface vlan 100
 ip helper-address 10.7.11.1
 ```
 
-Command breakdown:
-1 & 2: Entering global configuration
-3. Selecting the VLAN needed
-4. Setting the helper address to the DHCP server (like a relay agent)
+Command breakdown:  
+1 & 2. Entering global configuration  
+3. Selecting the VLAN needed  
+4. Setting the helper address to the DHCP server (like a relay agent)  
 
 Finally, I could change the configuration of all of the workstations and laptops from static to DHCP. After this, all systems should get a IP address (from there pool) and be able to ping around the network!
