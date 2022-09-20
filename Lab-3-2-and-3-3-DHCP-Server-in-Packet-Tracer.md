@@ -8,7 +8,7 @@ Then I gave an IP address from my Management VLAN subnet (10.7.10.2 with a mask 
 
 Then on the East-Core-Switch Fast Ethernet port 0/3, I configured it as an access port for VLAN 1.
 
-I then used the following commands to set an IP address from my Management subnet (.1) on the East-Core-Switch (```no shutdown``` since VLAN is disable by default):
+I then used the following commands to set an IP address from my Management subnet (.1) on the East-Core-Switch (```no shutdown``` since VLAN 1 is disable by default):
 ```
 enable
 conf t
