@@ -30,7 +30,7 @@ After reload, I would re-enter privileged mode and use the command ```show run``
 * ``` hostname <ENTER_NAME_HERE>```
 
 ## Alternative
-The following details some parts of the alternative that I did instead of the one above. As the in class lab was originally meant for my Github, I have just added notes for the alternative!
+The following details some parts of the alternative that I did instead of the one above. As the in-class lab was originally meant for my Github, I have just added notes for the alternative!
 
 ### Notes
 * Turn on router ports (may not be by default)
