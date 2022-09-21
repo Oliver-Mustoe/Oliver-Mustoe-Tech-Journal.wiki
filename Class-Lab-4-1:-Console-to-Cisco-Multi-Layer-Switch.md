@@ -35,18 +35,18 @@ The following details some parts of the alternative that I did instead of the on
 ### Notes
 * Turn on router ports (may not be by default)
 * How to change password (config mode)
-* * 1. enable 2. configure terminal 3. enable secret <PASSWORD> 4. end
+* * 1.```enable``` 2. ```configure terminal``` 3. ```enable secret <PASSWORD>``` 4. ```end```
 * Change banner (config mode)
-* * banner motd $
+* * ```banner motd $```
 * * * The “$” is how the command will know the motd is done
 * The enable secret command uses the MD5 hashing function to encrypt the password, which is a very secure method of protection.
-* "exec-timeout [minutes] [seconds]” for timeout
-* Configure console line with "line con <BEGINNING LINE> <LAST LINE>"
-* Configure console line with "line vty <BEGINNING LINE> <LAST LINE>"
-* Password command is “password <PASSWORD>”, follow that with “login”
-* Synchronous logging command is “logging synchronous”
-* Set history with “history size <AMOUNT>”
-* “service password-encryption” command for global password configuration
+* "```exec-timeout [minutes] [seconds]```” for timeout
+* Configure console line with "```line con <BEGINNING LINE> <LAST LINE>```"
+* Configure console line with "```line vty <BEGINNING LINE> <LAST LINE>```"
+* Password command is “```password <PASSWORD>```”, follow that with “```login```” to enable login
+* Synchronous logging command is “```logging synchronous```”
+* Set history with “```history size <AMOUNT>```”
+* “```service password-encryption```” command for global password configuration
 
 
 # Sources
