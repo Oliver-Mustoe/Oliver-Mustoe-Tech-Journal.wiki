@@ -46,7 +46,7 @@ The following details some parts of the alternative that I did instead of the on
 * Password command is “password <PASSWORD>”, follow that with “login”
 * Synchronous logging command is “logging synchronous”
 * Set history with “history size <AMOUNT>”
-* “service password-encryption” for global password configuration
+* “service password-encryption” command for global password configuration
 
 
 # Sources
