@@ -40,8 +40,10 @@ Below is a dropdown with chronological details about each week in SEC-335
 * Learned about DNS enumeration in [[Class Activity 3.1 - DNS Enumeration]]
 * Learned that nslookup uses UDP by default
 * * And the “-vc” flag "Specifies to use a virtual circuit (TCP connection) to transport queries to the name server or datagrams (UDP)." - [IBM](https://www.ibm.com/docs/en/zos/2.2.0?topic=command-nslookup-options)
-</details>
-
+### Week 3
+* Did not take lecture notes (Activity covers the concepts)
+* Complete my first engagement with the vulnerable machine "cupcake" in [[Activity 4.1 - Exploiting Cupcake]]
+* Learned about hacking laws
 ***
 
 ### Tool references for SEC-335
@@ -62,3 +64,4 @@ Below are journal pages for technical processes ordered first to last in order o
 * [[Lab 2.1 - Port Scanning 1]]
 * [[Lab 2.2 - Port Scanning 2]]
 * [[Class Activity 3.1 - DNS Enumeration]]
+* [[Activity 4.1 - Exploiting Cupcake]]
