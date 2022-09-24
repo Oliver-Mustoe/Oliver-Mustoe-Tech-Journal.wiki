@@ -45,6 +45,7 @@ Below is a dropdown with chronological details about each week in SEC-335
 * Complete my first engagement with the vulnerable machine "cupcake" in [[Activity 4.1 - Exploiting Cupcake]]
 * Learned about hacking laws
 </details>
+
 ***
 
 ### Tool references for SEC-335
