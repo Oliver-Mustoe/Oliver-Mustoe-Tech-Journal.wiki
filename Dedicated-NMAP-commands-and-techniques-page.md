@@ -35,7 +35,7 @@ Below is a collected page of nmap commands, flags, and techniques:
 * ```sudo nmap -sU -sS -sV 10.0.5.22 -p T:53,U:53```
 * * Run nmap on ports with UDP enabled, ```-sU```, with TCP, ```-sS``` for SYN scan, for 53 tcp, ```T:53```, and UDP, ```U:53```
 * ```sudo nmap 10.0.5.23 -sT -A --top-ports 100 -Pn -oG top100ports.txt && nmaptocsv -i top100ports.txt -d ","```
-* * Tell nmap to perform a connect scan,```-sT```, while conduction verbose service detection, ```-A```, on the top 100 well known ports, ```--top-ports 100```, while skiping host discovery, ```-Pn```, and exporting to a grepable format, ```-oG top100ports.txt```, AND take that grepable file and input, ```-i```, it into nmaptocsv with the delimiter of a comma, ```-d ","```.
+* * Tell nmap to perform a connect scan,```-sT```, while conduction verbose service detection, ```-A```, on the top 100 well known ports, ```--top-ports 100```, while skiping host discovery, ```-Pn```, and exporting to a grepable format, ```-oG top100ports.txt```, AND take that grepable file and input, ```-i```, it into nmaptocsv with the delimiter of a comma, ```-d ","```. This in result with a csv ready formatted scan printed to the console.
 
 ### Field notes
 * Filtered means that a firewall is protecting the port, indicates that it might be open but protected
