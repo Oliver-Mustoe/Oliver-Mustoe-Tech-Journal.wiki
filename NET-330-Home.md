@@ -30,9 +30,11 @@ Below is a dropdown with chronological details about each week in NET-330
 * Learned about DHCP, and using DORA to explore it, in the lab [[Lab 3 2 and 3 3 DHCP Server in Packet Tracer]]
 
 ## Week 4
-* Took notes in [[NET-330-W4-Notes]]
 * Learned some about working with a Cisco Multi-Layer switch in [[Class Lab 4-1: Console to Cisco Multi-Layer Switch]]
 * Built a small enterprise network in Packet Tracer for a healthcare facility in [[Lab 4-2: Small Enterprise-Class Lab]]
+
+### Week 5
+* Created a Small Enterprise lab in class with hardware in [[Lab 5-1: Class Lab Small Enterprise]]
 </details>
 
 ***
