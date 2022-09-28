@@ -4,7 +4,9 @@ The target: 10.0.5.21
 Description: A webserver with various biographies of its members (based on Lord of The Rings characters)  
 
 First I used the following command to get the targets hostname (DNS server is 10.0.5.22):
-*```nslookup 10.0.5.21 10.0.5.22```
+* ```nslookup 10.0.5.21 10.0.5.22```
+![D1](https://user-images.githubusercontent.com/71083461/192842659-a26d7d25-632f-411c-acc7-6109a8087c36.PNG)
+
 
 Then I used the ```cewl``` command to crawl each members biography to create a custom wordlist (will have to run the list per member):
 * ```sudo cewl -d 1 http://10.0.5.21/bios/{MEMBER} | grep '^[A-Z]' >> {MEMBER}_long.txt```
@@ -18,10 +20,11 @@ Note on above command:
 * * Could (and should) have used ```egrep``` instead of ```grep```.
 * Used ```-d 1``` since the ```-d``` flag specifies depth, and I only wanted wanted to go 1 deep (the page itself)
 
-In the interest of time, I shortened the above lists to about 4 or 5 each (**NOTE:** I did this based on what looked like a name/what the character would pick based on their online wiki.) I named each of these shortened lists {MEMBER}_short.txt
+In the interest of time, I shortened the above lists to about 4 or 5 words each (**NOTE:** I did this based on what looked like a name/what the character would pick based on their online wiki.) I named each of these shortened lists {MEMBER}_short.txt
 
-Then I used the ```rsmangler``` tool to mangle the above short wordlist to create what some might use as passwords:
-* ```rsmangler --file {MEMBER}_short.txt -x 12 -m 9  -l -s -e -i -p -u  -a --output {MEMBER}_mangled.txt```
+Then I used the ```rsmangler``` tool to mangle the short wordlist to create what some might use as passwords:
+* ```rsmangler --file {MEMBER}_short.txt -x 12 -m 9  -l -s -e -i -p -u  -a --output {MEMBER}_mangled.txt```  
+
 Note on above command:
 * Anything within ```{}``` is a variable to be replaced with a members name
 * No example screenshot since the command has no output (an example for a member would be: ```rsmangler --file samwise_short.txt -x 12 -m 9  -l -s -e -i -p -u  -a --output samwise_mangled.txt```)
@@ -47,14 +50,14 @@ Then I would use the ```dirb``` command to see what hidden pages are on the webs
 * ```sudo dirb http://10.0.5.21/ -r```
 ![D3](https://user-images.githubusercontent.com/71083461/192827376-c0ef3ef7-1ae2-4784-afe9-65dd46d5b5aa.PNG)  
 
-One of the directories (/admin) is a protected directory, so if you try to access the page you are prompted for a username and password needed for access:  
+One of the directories (/admin) is a protected directory, so if you try to access the page I am prompted for a username and password needed for access:  
 ![D4](https://user-images.githubusercontent.com/71083461/192827687-d14c5ce9-692b-4cb6-a010-336c6771df46.PNG)
 
-I would then use my mangled password lists to attempt to brute force a match, on HTTP, with the following ```hydra``` command:
+So I would then use my mangled password lists to attempt to brute force a match, on HTTP, with the following ```hydra``` command:
 * ```sudo hydra -l {MEMBER} -P {MEMBER}_mangled.txt -s 80 -f 10.0.5.21 http-get "/admin/"```
 
 Example successful output:  
-![D5 1](https://user-images.githubusercontent.com/71083461/192830709-8f2f472f-f069-45c5-adb0-83b6e6be2353.PNG)
+![D5 3](https://user-images.githubusercontent.com/71083461/192843462-dad8332d-215e-4ed0-ad01-4c3f1369c421.PNG)
 
   
 
@@ -77,7 +80,7 @@ To find these passwords for the usernames (usernames in this case are in the for
 * ```sudo hydra -l {MEMBER_FIRST_NAME}.{MEMBER_LAST_NAME} -P {MEMBER}_mangled.txt 10.0.5.21 -t 4 ssh```
 
 Example successful output:  
-![D6 2 - Copy](https://user-images.githubusercontent.com/71083461/192830740-b95b4622-05fe-4a99-bfdc-b1dd4edc4ae0.PNG)
+![D6 2](https://user-images.githubusercontent.com/71083461/192843499-3d3e925f-39ad-4bf3-9ee8-9f2090d9dbe5.PNG)
   
 
 Notes about above command:
@@ -94,6 +97,19 @@ Notes about above command:
 ### Personal
 * Know about the user
 * * I found that googling about the characters throughout this engagement helped greatly in my wordlist guessing
+* Use ```egrep```
+### Lab
+* Are your own passwords guessable?
+* **I would say that the majority of my passwords are not guessable. There are some that could be guessed based on OSINT on me.**
+* Are they repeated over multiple systems and services?
+* * **I have some passwords that are repeated across services, majority made when I was younger, but later services I have created passwords that are unique.**
+* Are they included in lists such as rockyou?
+* * **To my knowledge, none of my passwords are contained in a dictionary (such as rockyou.)**  
+* How can you improve your password tradecraft?
+* * I think I can be better about changing my passwords more often. I should also use more randomly generated passwords as opposed to ones I come up with myself.
+* What are you doing right?
+* * I ensure that all of my passwords contain a decent mix of numbers, letters, special characters, and capitalization. I also try to use passwords that are phrases instead of just a word. I also enable multi-factor authentication on many of my services to make up for the insecurity of passwords.
+
 # Sources:
 * https://www.cyberciti.biz/faq/searching-multiple-words-string-using-grep/
 * https://linuxcommandlibrary.com/man/cewl
