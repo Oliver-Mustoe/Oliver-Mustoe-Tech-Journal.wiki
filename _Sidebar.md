@@ -57,7 +57,11 @@
 
 **Week 3 Technical Journals**
 * [[Class Activity 3.1 - DNS Enumeration]]
+
+**Week 4 Technical Journals**
+* [Activity 4.1 - Exploiting Cupcake](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Activity-4.1---Exploiting-Cupcake)
 </details>
+
 
 <details>
 <summary>[[NET-330 Home]]</summary>    
@@ -68,3 +72,10 @@
 
 **Week 3 Technical Journals**
 * [[Lab 3 2 and 3 3 DHCP Server in Packet Tracer]]
+
+**Week 4 Technical Journals**
+* [Class Lab 4-1: Console to Cisco Multi-Layer Switch](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Class-Lab-4-1%3A-Console-to-Cisco-Multi-Layer-Switch)
+* [Lab 4-2: Small Enterprise-Class Lab](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-4-2%3A-Small-Enterprise-Class-Lab)
+
+**Week 5 Technical Journals**
+* [Lab 5-1: Class Lab Small Enterprise](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-5-1%3A-Class-Lab-Small-Enterprise)
