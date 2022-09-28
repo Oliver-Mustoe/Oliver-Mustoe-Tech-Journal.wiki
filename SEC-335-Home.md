@@ -44,6 +44,8 @@ Below is a dropdown with chronological details about each week in SEC-335
 * Did not take lecture notes (Activity covers the concepts)
 * Complete my first engagement with the vulnerable machine "cupcake" in [[Activity 4.1 - Exploiting Cupcake]]
 * Learned about hacking laws
+### Week 5
+* Learned how to perform password guessing in [[Lab 5.1: Password-Guessing]]
 </details>
 
 ***
