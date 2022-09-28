@@ -106,9 +106,9 @@ Notes about above command:
 * Are they included in lists such as rockyou?
 * * **To my knowledge, none of my passwords are contained in a dictionary (such as rockyou.)**  
 * How can you improve your password tradecraft?
-* * I think I can be better about changing my passwords more often. I should also use more randomly generated passwords as opposed to ones I come up with myself.
+* * **I think I can be better about changing my passwords more often. I should also use more randomly generated passwords as opposed to ones I come up with myself.**
 * What are you doing right?
-* * I ensure that all of my passwords contain a decent mix of numbers, letters, special characters, and capitalization. I also try to use passwords that are phrases instead of just a word. I also enable multi-factor authentication on many of my services to make up for the insecurity of passwords.
+* * **I ensure that all of my passwords contain a decent mix of numbers, letters, special characters, and capitalization. I also try to use passwords that are phrases instead of just a word. I also enable multi-factor authentication on many of my services to make up for the insecurity of passwords.**
 
 # Sources:
 * https://www.cyberciti.biz/faq/searching-multiple-words-string-using-grep/
