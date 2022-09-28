@@ -7,7 +7,7 @@ Should start from the beginning and work to the ending.
 
 Sentences shouldn't run on too much as to not fill up space and make the page look bad.   
 
-If the lab has clearly defined section (literally or very easy to impose own), the journal page should contain headers like the following:   
+**OPTIONAL:** If the lab has clearly defined section (literally or very easy to impose own), the journal page should contain headers like the following:   
 
 ### Section 1
 
@@ -33,4 +33,5 @@ Commands should also have flags and other processes done documented.
 ***
 | Version | Comments                     | Date   |
 |---------|------------------------------|--------|
+| v1.1    | Editing the need for section headers | 9/28/22 |
 | v1.0    | Initial style guide | 9/2/22 |
