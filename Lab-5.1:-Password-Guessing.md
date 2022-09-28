@@ -100,7 +100,7 @@ Notes about above command:
 * Use ```egrep```
 ### Lab
 * Are your own passwords guessable?
-* **I would say that the majority of my passwords are not guessable. There are some that could be guessed based on OSINT on me.**
+* * **I would say that the majority of my passwords are not guessable. There are some that could be guessed based on OSINT on me.**
 * Are they repeated over multiple systems and services?
 * * **I have some passwords that are repeated across services, majority made when I was younger, but later services I have created passwords that are unique.**
 * Are they included in lists such as rockyou?
