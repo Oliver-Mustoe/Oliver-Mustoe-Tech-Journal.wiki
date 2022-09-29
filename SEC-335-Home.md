@@ -46,6 +46,7 @@ Below is a dropdown with chronological details about each week in SEC-335
 * Learned about hacking laws
 ### Week 5
 * Learned how to perform password guessing in [[Lab 5.1: Password-Guessing]]
+* Learned about how to get into single user mode (and change root's password in the process!!!!) in [[Assignment 5.1 - Breaking into Kali]]
 </details>
 
 ***
