@@ -8,7 +8,7 @@ Then I selected the first option, “Kali GNU/Linux” (letter e), then tweaked 
 ![GITHUB_2](https://user-images.githubusercontent.com/71083461/193053811-22e24034-fe73-4241-834c-e078211d7efe.PNG)  
 
 After that I pressed CTRL+X, which after a time entered me into a root prompt where I executed the following (screenshot shows the commands in use):
-* ```mount -rw -o remount / 
+* ```mount -rw -o remount /```
 * * Mount the slash (_/_) directory
 * ```passwd```
 * * Set roots password
