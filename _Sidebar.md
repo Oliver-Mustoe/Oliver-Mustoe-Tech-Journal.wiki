@@ -79,3 +79,7 @@
 
 **Week 5 Technical Journals**
 * [Lab 5-1: Class Lab Small Enterprise](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-5-1%3A-Class-Lab-Small-Enterprise)
+
+**Week 6 Technical Journals**
+* [[Lab 6-1,2,3: NAT]]
+</details>
