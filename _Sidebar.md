@@ -60,6 +60,10 @@
 
 **Week 4 Technical Journals**
 * [Activity 4.1 - Exploiting Cupcake](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Activity-4.1---Exploiting-Cupcake)
+
+**Week 5 Technical Journals**
+* [Lab 5.1: Password-Guessing](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-5.1%3A-Password-Guessing)
+* [Assignment 5.1 - Breaking into Kali](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Assignment-5.1---Breaking-into-Kali)
 </details>
 
 
