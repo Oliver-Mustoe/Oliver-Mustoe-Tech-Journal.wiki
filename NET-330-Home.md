@@ -20,21 +20,25 @@ Below is a dropdown with chronological details about each week in NET-330
 * Learned more how a router thinks with doing some work on IP Addressing
 * Learned more about how to calculate the netid and hostid with binary AND [here](https://www.ccexpert.us/portable-command/binary-anding.html#:~:text=You%20use%20ANDing%20most%20often,network%20number%20of%20that%20address.&text=What%20is%20the%20network%20number,100.) and [here which focuses on the full operation](https://www.geeksforgeeks.org/what-is-network-id-and-host-id-in-ip-addresses/)  
 
-## Week 2
+### Week 2
 * Took notes in [[NET-330-W2-Notes]]
 * Learned more about subnetting
 * Learned about how subnetting a network may go in [[Lab 2-1: Subnet Design]]
 
-## Week 3
+### Week 3
 * Took notes in [[NET-330-W3-Notes]]
 * Learned about DHCP, and using DORA to explore it, in the lab [[Lab 3 2 and 3 3 DHCP Server in Packet Tracer]]
 
-## Week 4
+### Week 4
 * Learned some about working with a Cisco Multi-Layer switch in [[Class Lab 4-1: Console to Cisco Multi-Layer Switch]]
 * Built a small enterprise network in Packet Tracer for a healthcare facility in [[Lab 4-2: Small Enterprise-Class Lab]]
 
 ### Week 5
 * Created a Small Enterprise lab in class with hardware in [[Lab 5-1: Class Lab Small Enterprise]]
+
+### Week 6
+* Took notes in [[NET-330-W6-Notes]]
+* Worked on setting up various aspects of DNS in [[Lab 6-1,2,3: NAT]]
 </details>
 
 ***
