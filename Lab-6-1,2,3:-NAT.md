@@ -80,7 +80,7 @@ Breakdown of above commands:
 Finally I created a Static Rule with the command:
 * ```R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1```
 
-Below is copy pasts for R1 and R2:  
+Below is copy pastes for R1 and R2:  
 **R1 - COPY BLANK LINE**
 ```enable
 configure terminal
@@ -145,7 +145,7 @@ Then I would assign the pool and access rule to interface with NAT statement wit
 With PAT working, I was able to connect to the web service on the server 20.0.0.2 from the browser. To fully verify this process, I, on R1, used the following command to see the TCP ports used to track connections in the NAT Table:
 * ```R1#show ip nat translations```
 
-Copy pastes:
+Copy pastes:  
 R1 - COPY BLANK LINE
 ```
 ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0
