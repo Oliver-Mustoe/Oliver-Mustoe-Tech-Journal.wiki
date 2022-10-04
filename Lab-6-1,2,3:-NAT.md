@@ -150,7 +150,7 @@ I then defined the "Inside" and "Outside" interfaces, see 6-1, and created a Add
 After which I would create an access-list that defines which internal IP's, ```192.168.0.0``` in this case, can use the Public IP pool "test" (wildcard subnet mask):
 * ```R1(config)#access-list 1 permit 192.168.0.0 0.0.0.255```
 
-Then I would assign the pool and access rule to interface with NAT statement with the command, essentially list "1" clients can use the PAT IP in "test" when going from inside to outside (```overload``` for large amount of hosts):
+Then I would assign the pool and access rule to interface with NAT statement with the command, essentially list "1" clients can use the PAT IP in "test" when going from inside to outside (```overload``` for large amount of client usage):
 * ```R1(config)#ip nat inside source list 1 pool test overload```
 
 With PAT working, I was able to connect to the web service on the server 20.0.0.2 from the browser. To fully verify this process, I, on R1, used the following command to see the TCP ports used to track connections in the NAT Table:
