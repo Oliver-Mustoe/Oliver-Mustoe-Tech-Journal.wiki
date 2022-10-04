@@ -128,7 +128,7 @@ ip route 50.0.0.0 255.0.0.0 20.0.0.2
 ```
 
 ## Lab 6-2
-In this lab we used PAT to assign PC's on the 192.168.0.0/24 network a shared Public IP of 30.0.0.120.  
+In this lab we used PAT to assign PC's on the 192.168.0.0/24 network to use the Public IP of 30.0.0.120.  
 
 Finished screenshot:  
 ![image](https://user-images.githubusercontent.com/71083461/193702105-8aa87db0-ff22-47bf-826f-853e118436f0.png)  
