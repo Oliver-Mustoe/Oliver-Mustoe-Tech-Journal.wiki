@@ -142,15 +142,15 @@ Then, on router 1, I set the Default Route (or Gateway of Last Resort) to router
 
 "A Gateway of Last Resort or Default gateway is a route used by the router when no other known route exists to transmit the IP packet." --https://www.careerride.com/Networking-gateway-of-last-resort.aspx    
 
-I then defined the "Inside" and "Outside" interfaces, see 6-1, and created a Address Pool, "test", for Public IP addresses that clients, 192.168, can use with the command:
+I then defined the "Inside" and "Outside" interfaces, see 6-1, and created a Address Pool, "test", for Public IP addresses that clients can use with the command:
 * ```R1(config)#ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0```
 
 **NOTE:** there is only 1 IP in this pool (30.0.0.120)  
 
-After which I would create an access-list that defines which internal IP's can use the Public IP pool "test" (wildcard subnet mask):
+After which I would create an access-list that defines which internal IP's, ```192.168.0.0``` in this case, can use the Public IP pool "test" (wildcard subnet mask):
 * ```R1(config)#access-list 1 permit 192.168.0.0 0.0.0.255```
 
-Then I would assign the pool and access rule to interface with NAT statement with the command (```overload``` for large amount of hosts):
+Then I would assign the pool and access rule to interface with NAT statement with the command, essentially list "1" clients can use the PAT IP in "test" when going from inside to outside (```overload``` for large amount of hosts):
 * ```R1(config)#ip nat inside source list 1 pool test overload```
 
 With PAT working, I was able to connect to the web service on the server 20.0.0.2 from the browser. To fully verify this process, I, on R1, used the following command to see the TCP ports used to track connections in the NAT Table:
