@@ -81,6 +81,8 @@ Breakdown of above commands:
 
 Finally I created a Static Rule with the command:
 * ```R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1```
+* * Command explained more below as I found it confusing
+* * * ```ip nat inside source static {IP_OF_DEVICE} {NEW_PUBLIC_IP_OF_DEVICE}```
 
 With all of this finished, I was able to access the webpage on the webserver from a PC with the IP of "50.0.0.1"  
 
@@ -184,10 +186,6 @@ Because of almost entirely using other labs material, I only have the additional
 
 * On the CC router make sure to set up default route (or Gateway of Last Resort, this is the zeros) to Burlington telecom router:
 * * ```ip route 0.0.0.0 0.0.0.0 219.93.144.2```
-
-
-* Command explained more below as I found it confusing
-* * ```ip nat inside source static {IP_SET_TO_DEVICE} {NEW_PUBLIC_IP_OF_DEVICE}```
 
 * MAKE SURE TO SET THE **DEFAULT ROUTE**
 Finished screenshot:  
