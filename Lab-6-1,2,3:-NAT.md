@@ -63,7 +63,7 @@ And on Router 0 with the command:
 
 Here I could have Tested connectivity (on the PC's) by pinging the router addresses "20.0.0.1" and "30.0.0.1".
 
-Then I defined the Static NAT on Router 1 with the commands:
+Then I defined the inside and outside on my NAT interfaces, on Router 1, with the commands:
 ```
 R1(config)#interface fastEthernet 0/0
 R1(config-if)#ip nat inside
