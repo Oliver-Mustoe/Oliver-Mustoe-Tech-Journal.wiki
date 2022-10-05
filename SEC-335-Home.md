@@ -63,7 +63,7 @@ Below are resources for tools that I found helpful while completing assignments 
 * [[Dedicated NMAP commands and techniques page]]
 
 ## Passwords guessing & cracking (cewl, rsmangler, hydra, JtR, hashcat)
-Below is curated technical journals that cover tools related to password guessing and cracking:
+Below is curated technical journals that cover tools related to password guessing and cracking (shows workflow aswell):
 * [[Lab 5.1: Password-Guessing]]
 * [[Lab 6.1 Password Cracking - Linux]]
    
