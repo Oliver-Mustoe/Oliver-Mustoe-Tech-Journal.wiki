@@ -47,6 +47,8 @@ Below is a dropdown with chronological details about each week in SEC-335
 ### Week 5
 * Learned how to perform password guessing in [[Lab 5.1: Password-Guessing]]
 * Learned about how to get into single user mode (and change root's password in the process!!!!) in [[Assignment 5.1 - Breaking into Kali]]
+### Week 6
+* Learned how to perform password cracking in [[Lab 6.1 Password Cracking - Linux]]
 </details>
 
 ***
@@ -59,6 +61,11 @@ Below are resources for tools that I found helpful while completing assignments 
  
 ## NMAP
 * [[Dedicated NMAP commands and techniques page]]
+
+## Passwords guessing & cracking (cewl, rsmangler, hydra, JtR, hashcat)
+Below is curated technical journals that cover tools related to password guessing and cracking:
+* [[Lab 5.1: Password-Guessing]]
+* [[Lab 6.1 Password Cracking - Linux]]
    
 </details>
 
