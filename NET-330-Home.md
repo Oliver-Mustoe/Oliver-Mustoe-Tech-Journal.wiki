@@ -59,7 +59,11 @@ Below are resources for tools that I found helpful while completing assignments 
 ### Ordered Technical journals
 Below are journal pages for technical processes ordered first to last in order of completion:   
 * [[Lab 2-1: Subnet Design]]
-
+* [Lab 3 2 and 3 3 DHCP Server in Packet Tracer](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-3-2-and-3-3-DHCP-Server-in-Packet-Tracer)
+* [Class Lab 4-1: Console to Cisco Multi-Layer Switch](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Class-Lab-4-1%3A-Console-to-Cisco-Multi-Layer-Switch)
+* [Lab 4-2: Small Enterprise-Class Lab](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-4-2%3A-Small-Enterprise-Class-Lab)
+* [Lab 5-1: Class Lab Small Enterprise](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-5-1%3A-Class-Lab-Small-Enterprise)
+* [Lab 6-1,2,3: NAT](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-6-1%2C2%2C3%3A-NAT)
 ### Terms to explore further:
 1. VLAN
 2. NAT
