@@ -69,6 +69,8 @@ Below is curated technical journals that cover tools related to password guessin
    
 </details>
 
+***
+
 ### Ordered Technical journals
 Below are journal pages for technical processes ordered first to last in order of completion:   
 * [[Assignment 1.2 - Kali VM]]
