@@ -25,31 +25,37 @@ Below is a collected page of nmap commands, flags, and techniques:
 ```
 sudo nmap -n -sn 10.0.5.2-50 | awk '/Nmap scan report for/ {print $5}' >> sweep.txt
 ```
-* Runs nmap for host discovery on a range (10.0.5.2-50 is an example), uses awk to find specific lines that appear when nmap finds results, deliminates on whitespace and prints IP, appends to file (sweep.txt is an example.)
+* ^ Runs nmap for host discovery on a range (10.0.5.2-50 is an example), uses awk to find specific lines that appear when nmap finds results, deliminates on whitespace and prints IP, appends to file (sweep.txt is an example.)
+
 ```
 sudo nmap 10.0.17.135 -p 3389
 ```
-* Runs nmap to scan a specific port (in this case the port for RDP) (IP and port can be changed)
+* ^ Runs nmap to scan a specific port (in this case the port for RDP) (IP and port can be changed)
+
 ```
 sudo nmap 10.0.17.135 -p 1-6000 -sV
 ```
-* Runs nmap to scan a range of ports (IP and port can be changed), then performs version control on those ports (could be swapped for ```-A``` for more verbose output, happens AFTER ports have been found.)
+* ^ Runs nmap to scan a range of ports (IP and port can be changed), then performs version control on those ports (could be swapped for ```-A``` for more verbose output, happens AFTER ports have been found.)
+
 ```
 sudo nmap 10.0.17.135 -p 135,139,445,3389 -A
 ```
-* Runs nmap to scan specific ports, then does OS detection, version detection, script tracing, and traceroute on those ports.
+* ^ Runs nmap to scan specific ports, then does OS detection, version detection, script tracing, and traceroute on those ports.
+
 ```
 sudo nmap -Pn 10.0.5.1-254 --open -p 53 -oG dns-servers2.txt
 ```
-* Tell nmap to skip host discovery, ```-Pn```, scan across a 10.0.5.0/24, ```10.0.5.1-254```, only report open ports, ```--open```, and use a grepable output to send to dns-servers2.txt, ```-oG dns-servers2.txt```.
+* ^ Tell nmap to skip host discovery, ```-Pn```, scan across a 10.0.5.0/24, ```10.0.5.1-254```, only report open ports, ```--open```, and use a grepable output to send to dns-servers2.txt, ```-oG dns-servers2.txt```.
+
 ```
 sudo nmap -sU -sS -sV 10.0.5.22 -p T:53,U:53
 ```
-* Run nmap on ports with UDP enabled, ```-sU```, with TCP, ```-sS``` for SYN scan, for 53 tcp, ```T:53```, and UDP, ```U:53```
+* ^ Run nmap on ports with UDP enabled, ```-sU```, with TCP, ```-sS``` for SYN scan, for 53 tcp, ```T:53```, and UDP, ```U:53```
+
 ```
 sudo nmap 10.0.5.23 -sT -A --top-ports 100 -Pn -oG top100ports.txt && nmaptocsv -i top100ports.txt -d ","
 ```
-* Tell nmap to perform a connect scan,```-sT```, while conduction verbose service detection, ```-A```, on the top 100 well known ports, ```--top-ports 100```, while skiping host discovery, ```-Pn```, and exporting to a grepable format, ```-oG top100ports.txt```, AND take that grepable file and input, ```-i```, it into nmaptocsv with the delimiter of a comma, ```-d ","```. This in result with a csv ready formatted scan printed to the console.
+* ^ Tell nmap to perform a connect scan,```-sT```, while conduction verbose service detection, ```-A```, on the top 100 well known ports, ```--top-ports 100```, while skiping host discovery, ```-Pn```, and exporting to a grepable format, ```-oG top100ports.txt```, AND take that grepable file and input, ```-i```, it into nmaptocsv with the delimiter of a comma, ```-d ","```. This in result with a csv ready formatted scan printed to the console.
 
 ### Field notes
 * Filtered means that a firewall is protecting the port, indicates that it might be open but protected
