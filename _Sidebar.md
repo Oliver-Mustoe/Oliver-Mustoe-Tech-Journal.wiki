@@ -64,6 +64,28 @@
 **Week 5 Technical Journals**
 * [Lab 5.1: Password-Guessing](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-5.1%3A-Password-Guessing)
 * [Assignment 5.1 - Breaking into Kali](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Assignment-5.1---Breaking-into-Kali)
+
+**Week 6 Technical Journals**
+* [Lab 6.1 Password Cracking - Linux](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-6.1-Password-Cracking---Linux)
+<!---
+**Week 7 Technical Journals**
+*
+**Week 8 Technical Journals**
+*
+**Week 9 Technical Journals**
+*
+**Week 10 Technical Journals**
+*
+**Week 11 Technical Journals**
+*
+**Week 12 Technical Journals**
+*
+**Week 13 Technical Journals**
+*
+**Week 14 Technical Journals**
+*
+**Week 15 Technical Journals**
+--->
 </details>
 
 
@@ -86,4 +108,25 @@
 
 **Week 6 Technical Journals**
 * [[Lab 6-1,2,3: NAT]]
+
+<!---
+**Week 7 Technical Journals**
+*
+**Week 8 Technical Journals**
+*
+**Week 9 Technical Journals**
+*
+**Week 10 Technical Journals**
+*
+**Week 11 Technical Journals**
+*
+**Week 12 Technical Journals**
+*
+**Week 13 Technical Journals**
+*
+**Week 14 Technical Journals**
+*
+**Week 15 Technical Journals**
+--->
+
 </details>
