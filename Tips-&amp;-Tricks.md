@@ -44,8 +44,9 @@ https://euangoddard.github.io/clipboard2markdown/ -- Good website for copying no
 https://www.tablesgenerator.com/markdown_tables -- Good website for making markdown tables
 
 ***
-Indicates comments:
+Indicates comments (```<!---``` is start and ```--->``` is end):
 ```
 <!---
+
 --->
 ```
