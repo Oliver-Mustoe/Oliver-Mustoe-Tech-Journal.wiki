@@ -19,7 +19,7 @@ Below is a collected page of nmap commands, flags, and techniques:
 * ```-sL``` - Tells nmap to simply list each host of the networks specified, WITHOUT SENDING ANY PACKETS TO THE TARGET HOSTS
 * ```--dns-servers {server}``` - Tells nmap to do reverse DNS with certain DNS servers
 * ```--script {script}``` - Tells nmap to run a certain script, can be followed with ```--script-args``` to specify arguments in the script
-* ```-sT``` - Tells nmap to do a connect scan, connect is the same system call that webservers and other services do
+* ```-sT``` - Tells nmap to do a connect scan, connect is the same system call that webservers and other services do. It is the full 3-way handshake with the client (SYN,SYN/ACK,ACK)
 
 ### One-liners
 ```
