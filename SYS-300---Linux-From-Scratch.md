@@ -145,3 +145,4 @@ With all of this set, the command ```lsblk /dev/sdb -f``` should generate the fo
 
 ### Sources (Not Linux From Scratch)
 * https://linuxize.com/post/how-to-create-symbolic-links-in-linux-using-the-ln-command/
+* https://forums.linuxmint.com/viewtopic.php?t=306917
