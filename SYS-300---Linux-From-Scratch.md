@@ -143,8 +143,12 @@ I then finally set the needed partitions to mount on reboot in the “/etc/fstab
 UUID="{UUID of sdb5}"	none	swap	sw	0	0 
 ```
 
-With all of this set, the command ```lsblk /dev/sdb -f``` should generate the following
 ![image](https://user-images.githubusercontent.com/71083461/195171539-da0cc825-16d3-4b30-b09c-c07ffd183640.png)
+
+With all of this set, the command ```lsblk /dev/sdb -f``` should generate the following
+![image](https://user-images.githubusercontent.com/71083461/195194830-934cb79f-bd69-4a1b-9e64-5710585bca20.png)
+
+
 
 
 
