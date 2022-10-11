@@ -4,10 +4,10 @@ In this page I will detail my experience working through [Linux From Scratch](ht
 
 Version of the book I am using: [Version 11.2-systemd](https://www.linuxfromscratch.org/lfs/downloads/stable-systemd/LFS-11.2-SYSTEMD-BOOK.pdf)
 
-First I setup a mothership VM, where I would build the Linux system, with the following specifications:
+First I setup a mothership VM, where I would build the Linux system, with the following specifications:  
 Virtualization software: VMware Workstation
 System specifications:
-* Name: MOTHERSHIP-SYS300
+* VM Name: MOTHERSHIP-SYS300
 * OS: Xubuntu 20.04
 * RAM: 8GB
 * Processor: 1 (2 cores)
@@ -83,7 +83,7 @@ And also added a hard link between bash and /bin/sh with the command:
 With this set I got a clean run of [version-check.sh](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS300/version-check.sh):  
 ![Final_version_check](https://user-images.githubusercontent.com/71083461/195163206-122f2509-ca2b-456f-8623-6cfee32a9441.PNG)  
 
-With that set, I used the following command to check for where my "LFS.vmdk" disk had been called in the mothership:
+With that set, I used the following command to check for what my "LFS.vmdk" disk had been called in the mothership:
 * ```lsblk```
 
 Which resulted in the disk being labeled the name ```sdb``` (full path ```/dev/sdb```)
@@ -98,7 +98,7 @@ In a spreadsheet:
 Created in ```cfdisk```:  
 ![cfdisk_table](https://user-images.githubusercontent.com/71083461/195165497-39e709bc-c1f9-4997-8775-10784b00dd8c.PNG)  
 
-Then, after writing and exiting ``cfdisk``, I used the following commands to create the filesystem (“-L” is for labeling, **MAKE SURE TO SET THE RIGHT PARTITIONS TO THE RIGHT TYPE/LABEL -- reference spreadsheet and ```lsblk```):
+Then, after writing and exiting ``cfdisk``, I used the following commands to create the filesystem (“-L” is for labeling, **MAKE SURE TO SET THE RIGHT PARTITIONS TO THE RIGHT TYPE/LABEL -- reference spreadsheet and ```lsblk```**):
 * ```mkfs.ext2 /dev/sdb2 -L BOOTLFS```
 * * Sets the type of the partition to ext2, suitable for small infrequently updated partitions, labels it "BOOTLFS"
 * ```mkfs.ext4 /dev/sdb3 -L ROOTLFS```
@@ -119,10 +119,11 @@ Then I set the $LFS environment variable for my user (**differs from book so tha
 I would repeat the above commands for root.  
 
 Then I mounted the LFS partitions/enabled the swap partition with the commands:
-* ```mkdir /mnt/lfs```
-* ```echo “export LFS=/mnt/lfs” >> ~/.bashrc```
-* ```source ~/.bashrc```
-* ```echo $LFS ```
+* ```mkdir -pv $LFS```
+* ```mount -v -t ext4 /dev/sdb3 $LFS```
+* ```mkdir -v $LFS/home```
+* ```mount -v -t ext4 /dev/sdb4 $LFS/home```
+* ```/sbin/swapon -v /dev/sdb5```
 
 After this, I deviated from the book to setup automatic mounting so I could restart the system during the build process.
 
@@ -130,7 +131,7 @@ I used the command ```sudo blkid``` to get the UUID of ```sdb5``` swap partition
 ![temp](https://user-images.githubusercontent.com/71083461/195173070-c8d421c5-c715-4823-a270-9d0c6f954f20.PNG)
 
 
-I then finally set the needed partitions to mount on reboot in the “/etc/fstab” with the following text additional text:
+I then finally set the needed partitions to mount on reboot in the “/etc/fstab” file with the following text added (tabs inbetween items):
 ```
 /dev/sdb3	/mnt/lfs		ext4	defaults	1	1
 /dev/sdb4	/mnt/lfs/home	ext4	defaults	1	1
