@@ -82,7 +82,7 @@ Which resulted in:
 So I then had to install the un-acquired software with the command:
 * ```sudo sudo apt install binutils bison diffutils findutils gawk gcc g++ make m4 texinfo -y```
 
-And also added a hard link between bash and /bin/sh with the command:
+And also added a symbolic link between bash and /bin/sh with the command:
 * ```sudo ln -sf bash /bin/sh```
 
 With this set I got a clean run of [version-check.sh](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS300/version-check.sh):  
