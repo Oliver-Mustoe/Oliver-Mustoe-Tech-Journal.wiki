@@ -136,7 +136,7 @@ I used the command ```sudo blkid``` to get the UUID of ```sdb5``` swap partition
 ![temp](https://user-images.githubusercontent.com/71083461/195173070-c8d421c5-c715-4823-a270-9d0c6f954f20.PNG)
 
 
-I then finally set the needed partitions to mount on reboot in the “/etc/fstab” file with the following text added (tabs inbetween items):
+I then finally set the needed partitions to mount/enable on reboot in the “/etc/fstab” file with the following text added (tabs inbetween items):
 ```
 /dev/sdb3	/mnt/lfs		ext4	defaults	1	1
 /dev/sdb4	/mnt/lfs/home	ext4	defaults	1	1
