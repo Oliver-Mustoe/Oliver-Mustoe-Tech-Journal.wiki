@@ -5,7 +5,9 @@ In this page I will detail my experience working through [Linux From Scratch](ht
 Version of the book I am using: [Version 11.2-systemd](https://www.linuxfromscratch.org/lfs/downloads/stable-systemd/LFS-11.2-SYSTEMD-BOOK.pdf)
 
 First I setup a mothership VM, where I would build the Linux system, with the following specifications:  
-Virtualization software: VMware Workstation
+
+Virtualization software: VMware Workstation 16
+
 System specifications:
 * VM Name: MOTHERSHIP-SYS300
 * OS: Xubuntu 20.04
