@@ -1,10 +1,12 @@
 In this page I will detail my experience working through [Linux From Scratch](https://www.linuxfromscratch.org/)
 
 ***
-
+## Specifications:
 Version of the book I am using: [Version 11.2-systemd](https://www.linuxfromscratch.org/lfs/downloads/stable-systemd/LFS-11.2-SYSTEMD-BOOK.pdf)
 
 First I setup a mothership VM, where I would build the Linux system, with the following specifications:  
+
+Host OS: Windows 10
 
 Virtualization software: VMware Workstation 16
 
@@ -15,8 +17,10 @@ System specifications:
 * Processor: 1 (2 cores)
 * Disks: 2 50GB
 * * Second disk labeled "LFS.vmdk"
+* BIOS Boot
 
-## 
+## Chapter 2. Preparing the Host System
+
 After setting up my mothership OS I ran a ```sudo apt update``` and copied the following code into script [version-check.sh](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS300/version-check.sh) (not my own creation, came from book but stored on Github for convenience) on the mothership (checks for right versions/software):
 ```
 #!/bin/bash
@@ -80,7 +84,7 @@ So I then had to install the un-acquired software with the command:
 * ```sudo sudo apt install binutils bison diffutils findutils gawk gcc g++ make m4 texinfo -y```
 
 And also added a hard link between bash and /bin/sh with the command:
-* ```sudo ln -f bash /bin/sh```
+* ```sudo ln -sf bash /bin/sh```
 
 With this set I got a clean run of [version-check.sh](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SYS300/version-check.sh):  
 ![Final_version_check](https://user-images.githubusercontent.com/71083461/195163206-122f2509-ca2b-456f-8623-6cfee32a9441.PNG)  
