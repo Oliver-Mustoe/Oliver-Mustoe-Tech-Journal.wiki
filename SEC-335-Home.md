@@ -79,3 +79,6 @@ Below are journal pages for technical processes ordered first to last in order o
 * [[Lab 2.2 - Port Scanning 2]]
 * [[Class Activity 3.1 - DNS Enumeration]]
 * [[Activity 4.1 - Exploiting Cupcake]]
+* [[Lab 5.1: Password-Guessing]]
+* [[Assignment 5.1 - Breaking into Kali]]
+* [[Lab 6.1 Password Cracking - Linux]]
