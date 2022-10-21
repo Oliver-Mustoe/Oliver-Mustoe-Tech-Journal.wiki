@@ -40,9 +40,9 @@ This is a wiki containing tech journals with the purpose of reusing the informat
    
 </details>   
 
-[[NET-330 Home]]   
-[[SEC-335 Home]]   
-[[SYS-300 - Linux From Scratch]]
+* [[NET-330 Home]]   
+* [[SEC-335 Home]]   
+* [[SYS-300 - Linux From Scratch]]
 ### Extras
 * [[SYS255 Notes]]
 * [[Sources for Network Rebuild (Practical Assessment 2)]]
