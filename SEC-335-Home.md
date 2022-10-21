@@ -49,6 +49,11 @@ Below is a dropdown with chronological details about each week in SEC-335
 * Learned about how to get into single user mode (and change root's password in the process!!!!) in [[Assignment 5.1 - Breaking into Kali]]
 ### Week 6
 * Learned how to perform password cracking in [[Lab 6.1 Password Cracking - Linux]]
+
+### Week 7 - BREAK
+### Week 8
+* Learned about webshells
+* Exploited the host "Pippin" in [[Lab 7.1 - Exploiting Pippin]]
 </details>
 
 ***
