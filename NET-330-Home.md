@@ -40,7 +40,7 @@ Below is a dropdown with chronological details about each week in NET-330
 * Took notes in [[NET-330-W6-Notes]]
 * Worked on setting up various aspects of NAT in [[Lab 6-1,2,3: NAT]]
 
-### Week 7 - BREAk
+### Week 7 - BREAK
 
 ### Week 8
 * Learned about OSPF and how to use it in [[Lab 8-1B OSPF PT Activity]]
