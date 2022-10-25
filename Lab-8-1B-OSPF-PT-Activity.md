@@ -1,4 +1,4 @@
-In this lab, we used a starter Packet tracer file to setup Open Shorted Path First (OSPF) routing.
+In this lab, we used a starter Packet tracer file to setup Open Shortest Path First (OSPF) routing.
 
 # Notes
 First I downloaded the example packet tracer, which looked like the following:  
@@ -90,10 +90,10 @@ network 10.12.1.20 0.0.0.3 area 0
 Everything in "{}" should be replace by what it is describing.
 * ```enable``` and ```conf t``` = Getting into configuration mode
 * ```hostname {HOSTNAME}``` = Setting hostname
-* ```interface {INTERFACE_NAME (usually gig or fast)} {NUMBER/NUMBER}``` = get into the mode to configure the interface
+* ```interface {INTERFACE_NAME (usually gig or fast)} {NUMBER/NUMBER (usually 0/something)}``` = get into the mode to configure the interface
 * ```no shutdown``` = Turn the interface on
 * ```ip address {IP_ADDRESS} {SUBNET_MASK}``` = Setting the IP of that interface
-* ```router ospf 1``` = Get into the OSPF config on the router
+* ```router ospf {INSTANCE_NUMBER (usually 1)}``` = Get into the OSPF config on the router
 * ```network {CONNECTED_NETWORK} {WILDCARD_SUBNET_MASK_OF_CONNECTED_NETWORK (Sub 255 from subnet mask)} area {AREA_NUMBER (often 0 in a flat network)}``` = Advertise what networks are directly connected to the router being configured, in a certain area.
 
 Good note from notes:  
