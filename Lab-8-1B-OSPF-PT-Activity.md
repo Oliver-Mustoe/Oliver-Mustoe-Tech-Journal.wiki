@@ -17,7 +17,7 @@ With this I went to each PC (East and West) and set the following:
 * * xx = 20(east) or 40(west)
 
 Then I went to each of the routers and used the following commands (general description of commands below all): 
- 
+***
 **Border router: 1 networks**
 ```
 enable
@@ -30,7 +30,7 @@ router ospf 1
 network 10.12.1.0 0.0.0.7 area 0
 
 ```
-
+***
 **Datacenter router: 3 networks**
 ```
 enable
@@ -51,6 +51,7 @@ network 10.12.1.20 0.0.0.3 area 0
 network 10.12.1.0 0.0.0.7 area 0
 
 ```
+***
 **West router: 2 networks**
 ```
 enable
@@ -67,6 +68,7 @@ network 10.12.40.0 0.0.0.255 area 0
 network 10.12.1.32 0.0.0.3 area 0
 
 ```
+***
 **East router: 2 networks**
 ```
 enable
@@ -83,7 +85,7 @@ network 10.12.20.0 0.0.0.255 area 0
 network 10.12.1.20 0.0.0.3 area 0
 
 ```
-
+***
 ### Command Descriptions:
 Everything in "{}" should be replace by what it is describing.
 * ```enable``` and ```conf t``` = Getting into configuration mode
@@ -92,9 +94,9 @@ Everything in "{}" should be replace by what it is describing.
 * ```no shutdown``` = Turn the interface on
 * ```ip address {IP_ADDRESS} {SUBNET_MASK}``` = Setting the IP of that interface
 * ```router ospf 1``` = Get into the OSPF config on the router
-* ```network {CONNECTED_NETWORK} {WILDCARD_SUBNET_MASK_OF_CONNECTED_NETWORK (Sub 255 from subnet mask)} area {AREA_NUMBER (often 0 in a flat network)}``` = Advertise what networks are connected to the router being configured in a certain area.
+* ```network {CONNECTED_NETWORK} {WILDCARD_SUBNET_MASK_OF_CONNECTED_NETWORK (Sub 255 from subnet mask)} area {AREA_NUMBER (often 0 in a flat network)}``` = Advertise what networks are directly connected to the router being configured, in a certain area.
 
-Good note from notes:
+Good note from notes:  
 ![image](https://user-images.githubusercontent.com/71083461/197662269-a9b5df91-71d6-42af-affd-4448fa5b304a.png)
 
 
