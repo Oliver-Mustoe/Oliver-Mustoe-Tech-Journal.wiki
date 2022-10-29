@@ -105,3 +105,6 @@ Good note from notes:
 * https://networklessons.com/ospf/basic-ospf-configuration
 
 * https://www.cisco.com/c/en/us/td/docs/routers/access/800M/software/800MSCG/routconf.html 
+
+# Bonus
+How to do [[MD5 authentication in OSPF]], specific commands for the packet tracer used in this lab.
