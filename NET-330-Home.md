@@ -44,6 +44,7 @@ Below is a dropdown with chronological details about each week in NET-330
 
 ### Week 8
 * Learned about OSPF and how to use it in [[Lab 8-1B OSPF PT Activity]]
+* * Also, learned how to enable [[MD5 authentication in OSPF]]
 </details>
 
 ***
