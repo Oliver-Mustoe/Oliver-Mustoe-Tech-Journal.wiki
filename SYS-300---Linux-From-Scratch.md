@@ -151,7 +151,17 @@ With all of this set, the command ```lsblk /dev/sdb -f``` should generate the fo
 
 
 
-
+<!--
+## Chapter 3. Packages and Patches
+## Chapter 4. Final Preparations
+## Chapter 5. Compiling a Cross-Toolchain
+## Chapter 6. Cross Compiling Temporary Tools
+## Chapter 7. Entering Chroot and Building Additional Temporary Tools
+## Chapter 8. Installing Basic System Software
+## Chapter 9. System Configuration
+## Chapter 10. Making the LFS System Bootable
+## Chapter 11. The End
+-->
 
 ### Sources (Not Linux From Scratch)
 * https://linuxize.com/post/how-to-create-symbolic-links-in-linux-using-the-ln-command/
