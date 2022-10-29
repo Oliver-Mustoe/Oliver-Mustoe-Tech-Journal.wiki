@@ -53,5 +53,14 @@ ip ospf message-digest-key 1 md5 password123
 
 ```
 
+
+Can then check that it is working, takes time to set, with the following command (example output screenshot seen below, look for the message digest):
+```
+enable
+show ip ospf interface
+
+```
+![image](https://user-images.githubusercontent.com/71083461/198845752-637f859f-1f5f-4206-ac39-e8492fc74a5d.png)
+
 ## Sources:
 * https://networklessons.com/ospf/how-to-configure-ospf-md5-authentication
