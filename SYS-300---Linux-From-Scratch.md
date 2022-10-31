@@ -148,13 +148,166 @@ UUID="{UUID of sdb5}"	none	swap	sw	0	0
 With all of this set, the command ```lsblk /dev/sdb -f``` should generate the following
 ![image](https://user-images.githubusercontent.com/71083461/195194830-934cb79f-bd69-4a1b-9e64-5710585bca20.png)
 
-
-
-
-<!--
 ## Chapter 3. Packages and Patches
+***NOTE:*** All commands run as root
+
+With my partitions set, I used the following command (see note) to make a directory where I will download all of my packages and patches needed in future chapters with the command:
+* ```mkdir -v $LFS/sources```
+
+Then I would make the directory writable and sticky with the following command:
+* ```chmod -v a+wt $LFS/sources```
+
+(**NOTE:** I originally missed the above ```chmod``` command and did it later, but as it was prescribed in this chapter, I feel it should still go here.)
+
+I then made this [pastebin](https://pastebin.com/raw/XCYCKVip) based on the [wget-list-systemd](https://www.linuxfromscratch.org/lfs/view/stable-systemd/wget-list-systemd) from the book. I made the [pastebin](https://pastebin.com/raw/XCYCKVip) to update the packages expat, Python, and zlib.
+
+I then used ```wget``` to download the pastebin as "wget-list-systemd" with the command:
+* ```wget -O wget-list-systemd https://pastebin.com/raw/XCYCKVip```
+
+I then used that to download all of the packages and patches with the command:
+* ```wget --input-file=wget-list-systemd --continue --directory-prefix=$LFS/sources```
+
+To double check, I downloaded a "md5sums" file in the ```$LFS/sources``` directory to verify all of the correct packages are available with the following commands:
+```bash
+wget https://www.linuxfromscratch.org/lfs/view/stable-systemd/md5sums
+pushd $LFS/sources
+md5sum -c md5sums
+popd
+```
+
+**NOTE:** The above command will result in 4 listed files not being able to be read, this is since I upgraded from when the "md5sums" list was made. Below is a screenshot showing that 4 packages are missing, and using ```egrep```, that they are in fact not missing:
+![md5_checksum_m2](https://user-images.githubusercontent.com/71083461/199023872-6208d410-784e-4ea3-8cb7-e451f891c596.PNG)
+
+**NOTE 2:** I would later upgrade Python from 3.10.7 to 3.10.8 with the following commands (included making this [python pastebin](https://pastebin.com/raw/2UHaww1W)):
+```bash
+rm $LFS/sources/python-3.10.7-docs-html.tar.bz2
+rm $LFS/sources/Python-3.10.7.tar.xz
+wget -O python-update https://pastebin.com/raw/2UHaww1W
+wget --input-file=python-update --continue --directory-prefix=$LFS/sources
+```
+
 ## Chapter 4. Final Preparations
+**NOTE:** All commands run as root
+
+After getting the needed packages and files, I created the required directory layout with the following commands:
+```bash
+mkdir -pv $LFS/{etc,var} $LFS/usr/{bin,lib,sbin}
+
+for i in bin lib sbin; do ln -sv usr/$i $LFS/$i; done
+
+case $(uname -m) in x86_64) mkdir -pv $LFS/lib64 ;; esac
+```
+
+I then made a separate directory for the cross-complier with the command:
+* ```mkdir -pv $LFS/tools```
+
+After this I would create lfs user who is a member of the lfs group (with a home directory, bash shell, no ```/etc/skel`` directory copying, no password) with the commands:
+```bash
+groupadd lfs
+useradd -s /bin/bash -g lfs -m -k /dev/null lfs
+```
+
+I then used the following commands to make lfs the directory owner of $LFS, thereby giving full access to everything in $LFS, with the commands:
+```bash
+chown -v lfs $LFS/{usr{,/*},lib,var,etc,bin,sbin,tools}
+case $(uname -m) in x86_64) chown -v lfs $LFS/lib64 ;; esac
+```
+
+Below is a screenshot showing the previous commands in this chapter used:
+![LFS_user_creation_with_directory_creation_above_m2](https://user-images.githubusercontent.com/71083461/199027010-4e09b47e-8089-48e5-84b6-4364e44229ae.PNG)
+
+With these commands finished, I could login as the lfs used with the command:
+* ```su - lfs```
+
+While I was logged in as lfs, I created a new ```~/.bash_profile``` with the following commands to ensure no bad environmental variables from the host system go into the build environment (ensuring a clean environment):
+```bash
+cat > ~/.bash_profile << "EOF"
+exec env -i HOME=$HOME TERM=$TERM PS1='\u:\w\$ ' /bin/bash
+EOF
+```
+
+Screenshot of above commands:
+![lfs_bash_creation_pt1_m2](https://user-images.githubusercontent.com/71083461/199030380-36d3a44d-950c-4a77-8d0c-f5004f603022.PNG)
+
+
+I then created a .bashrc file with the following commands:
+```bash
+cat > ~/.bashrc << "EOF"
+set +h
+umask 022
+LFS=/mnt/lfs
+LC_ALL=POSIX
+LFS_TGT=$(uname -m)-lfs-linux-gnu
+PATH=/usr/bin
+if [ ! -L /bin ]; then PATH=/bin:$PATH; fi
+PATH=$LFS/tools/bin:$PATH
+CONFIG_SITE=$LFS/usr/share/config.site
+export LFS LC_ALL LFS_TGT PATH CONFIG_SITE
+EOF
+```
+The settings in the new .bashrc explained (descending order, ```set +h``` is 1):
+1. Turn of bash's hash function
+2. Set newly created files and directories to only be writable by owner, but readable/executable by anyone
+3. Set the LFS variable
+4. Set the LC_ALL variable (for the chroot environment)
+5 Set the LFS_TGT variable (important for building cross compiler and linker in the temporary toolchain)
+6. Set the PATH variable (for chapter 5
+7. Add ```/bin``` to the PATH variable if not sym link
+8. Put ```$LFS/tools/bin``` ahead of the standard PATH (prioritizes cross-compiler)
+9. Set CONFIG_SITE variable (override contamination from host config items)
+10. Export the variables for use within any sub-shell
+
+Screenshot of above commands:
+![lfs_bash_creation_pt3_m2](https://user-images.githubusercontent.com/71083461/199030513-7ef8d987-7c30-4613-9abc-ce0d8cc4e9db.PNG)
+
+I also did the following command to check for the presences (and moving if it is) with the command:
+* ```[ ! -e /etc/bash.bashrc ] || mv -v /etc/bash.bashrc /etc/bash.bashrc.NOUSE```
+
+I then used the following command to complete the environment with sourcing the user profile using the following command:
+* ```source ~/.bash_profile```
+
+Below screenshot shows the completed lfs user:
+![lfs_bash_creation_pt4_m2](https://user-images.githubusercontent.com/71083461/199030261-65d91a21-e161-4260-9d1f-8a0d4816594a.PNG)
+
 ## Chapter 5. Compiling a Cross-Toolchain
+After completing the environmental setup, I compiled several programs for a cross-toolchain. For each program I will include its name, directory I am starting my commands, pass (if needed), commands, and a short summary of the commands below.
+
+#### Binutil - Pass 1 (from $LFS/sources, put in time to measure SBU):
+```bash
+tar -xf binutils-2.39.tar.xz
+mv binutils-2.39 binutils
+cd binutils
+mkdir -v build
+cd build
+time { ../configure --prefix=$LFS/tools --with-sysroot=$LFS --target=$LFS_TGT --disable-nls --enable-gprofng=no --disable-werror && make && make install; }
+make
+make install
+```
+**Binutil summary:** Extracted and changed the directory name to remove version number from package. Then entered and created a dedicated build directory, where I prepared the package to be configured (prep install of the Binutil programs in the ```$LFS/tools``` directory, look at $LFS for the target of the system libraries, adjust Binutil build system for building a cross linker, disable internationalization/building gprofn, and finally prevent the build from stopping from warnings). With the packaged configured I compiled/installed the packaged.
+
+#### GCC (from $LFS/sources)
+```bash
+tar -xf gcc-12.2.0.tar.xz
+mv gcc-12.2.0 gcc
+cd gcc
+tar -xf ../mpfr-4.1.0.tar.xz
+mv -v mpfr-4.1.0 mpfr
+tar -xf ../gmp-6.2.1.tar.xz
+mv -v gmp-6.2.1 gmp
+tar -xf ../mpc-1.2.1.tar.gz
+mv -v mpc-1.2.1 mpc
+case $(uname -m) in x86_64) sed -e '/m64=/s/lib64/lib/' -i.orig gcc/config/i386/t-linux64 ;; esac
+mkdir -v build
+cd build
+../configure --target=$LFS_TGT --prefix=$LFS/tools --with-glibc-version=2.36 --with-sysroot=$LFS --with-newlib --without-headers --disable-nls --disable-shared--disable-multilib--disable-decimal-float --disable-threads --disable-libatomic --disable-libgomp --disable-libquadmath --disable-libssp--disable-libvtv--disable-libstdcxx --enable-languages=c,c++
+make
+make install
+cd ..
+cat gcc/limitx.h gcc/glimits.h gcc/limity.h > `dirname $($LFS_TGT-gcc -print-libgcc-file-name)`/install-tools/include/limits.h
+```
+**GCC summary:** Extracted and changed the directory name to remove version number from package. Then entered, unpacked GMP, MPFR, and MPC packages in the directory (as well as removing their version numbers), set the default directory for 64-bit libraries to "lib" (x86_64 hosts only), and created a dedicated build directory. In the build directory, I prepared the package to be configured (specify version of gblic, ensure inhibit_libc constant is definied when building libgcc, no headers, use GCC internal libraries statically, disable multilib config, disable other features that will fail to compile, set C and C++ compilers to be built). With the packaged configured I compiled/installed the packaged. Finally, I moved out of the build directory and created a full version of the internal headers (same as what GCC would do in normal circumstances.)
+<!--
+
 ## Chapter 6. Cross Compiling Temporary Tools
 ## Chapter 7. Entering Chroot and Building Additional Temporary Tools
 ## Chapter 8. Installing Basic System Software
