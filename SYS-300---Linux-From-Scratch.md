@@ -246,7 +246,7 @@ export LFS LC_ALL LFS_TGT PATH CONFIG_SITE
 EOF
 ```
 The settings in the new .bashrc explained (descending order, ```set +h``` is 1):
-1. Turn of bash's hash function
+1. Turn off bash's hash function
 2. Set newly created files and directories to only be writable by owner, but readable/executable by anyone
 3. Set the LFS variable
 4. Set the LC_ALL variable (for the chroot environment)
@@ -280,8 +280,6 @@ cd binutils
 mkdir -v build
 cd build
 time { ../configure --prefix=$LFS/tools --with-sysroot=$LFS --target=$LFS_TGT --disable-nls --enable-gprofng=no --disable-werror && make && make install; }
-make
-make install
 ```
 **Binutil summary:** Extracted and changed the directory name to remove version number from package. Then entered and created a dedicated build directory, where I prepared the package to be configured (prep install of the Binutil programs in the ```$LFS/tools``` directory, look at $LFS for the target of the system libraries, adjust Binutil build system for building a cross linker, disable internationalization/building gprofn, and finally prevent the build from stopping from warnings). With the packaged configured I compiled/installed the packaged.
 
