@@ -281,7 +281,7 @@ mkdir -v build
 cd build
 time { ../configure --prefix=$LFS/tools --with-sysroot=$LFS --target=$LFS_TGT --disable-nls --enable-gprofng=no --disable-werror && make && make install; }
 ```
-**Binutil summary:** Extracted and changed the directory name to remove version number from package. Then entered and created a dedicated build directory, where I prepared the package to be configured (prep install of the Binutil programs in the ```$LFS/tools``` directory, look at $LFS for the target of the system libraries, adjust Binutil build system for building a cross linker, disable internationalization/building gprofn, and finally prevent the build from stopping from warnings). With the packaged configured I compiled/installed the packaged.
+**Binutil summary:** Extracted and changed the directory name to remove version number from package. Then entered and created a dedicated build directory, where I prepared the package to be compiled (prep install of the Binutil programs in the ```$LFS/tools``` directory, look at $LFS for the target of the system libraries, adjust Binutil build system for building a cross linker, disable internationalization/building gprofn, and finally prevent the build from stopping from warnings). With the packaged configured I compiled/installed the packaged.
 
 **NOTE:** With using the time command, found SBU was about 2 minutes flat (see screenshot below):   
 ![SBU_m2](https://user-images.githubusercontent.com/71083461/199142496-89898ef7-c8ca-4972-ba2d-fd811ab115ec.PNG)  
@@ -307,9 +307,9 @@ make install
 cd ..
 cat gcc/limitx.h gcc/glimits.h gcc/limity.h > `dirname $($LFS_TGT-gcc -print-libgcc-file-name)`/install-tools/include/limits.h
 ```
-**GCC summary:** Extracted and changed the directory name to remove version number from package. Then entered, unpacked GMP, MPFR, and MPC packages in the directory (as well as removing their version numbers), set the default directory for 64-bit libraries to "lib" (x86_64 hosts only), and created a dedicated build directory. In the build directory, I prepared the package to be configured (specify version of gblic, ensure inhibit_libc constant is definied when building libgcc, no headers, use GCC internal libraries statically, disable multilib config, disable other features that will fail to compile, set C and C++ compilers to be built). With the packaged configured I compiled/installed the packaged. Finally, I moved out of the build directory and created a full version of the internal headers (same as what GCC would do in normal circumstances.)
+**GCC summary:** Extracted and changed the directory name to remove version number from package. Then entered, unpacked GMP, MPFR, and MPC packages in the directory (as well as removing their version numbers), set the default directory for 64-bit libraries to "lib" (x86_64 hosts only), and created a dedicated build directory. In the build directory, I prepared the package to be compiled (specify version of gblic, ensure inhibit_libc constant is definied when building libgcc, no headers, use GCC internal libraries statically, disable multilib config, disable other features that will fail to compile, set C and C++ compilers to be built). With the packaged configured I compiled/installed the packaged. Finally, I moved out of the build directory and created a full version of the internal headers (same as what GCC would do in normal circumstances.)
 
-## Linux-5.19.2 (from $LFS/sources)
+#### Linux-5.19.2 (from $LFS/sources)
 ```bash
 tar -xf linux-5.19.2.tar.xz
 cd linux-5.19.2
@@ -343,7 +343,7 @@ Sanity check screenshot:
 ![Sanity_check_m2](https://user-images.githubusercontent.com/71083461/199141379-803a9426-252b-4d27-98f2-29005e02a0e8.PNG)
 
 
-## Libstdc++ (from $LFS/sources)
+#### Libstdc++ (from $LFS/sources)
 ```bash
 cd gcc
 mkdir -v build2
