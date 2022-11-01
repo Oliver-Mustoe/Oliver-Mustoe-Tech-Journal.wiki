@@ -54,6 +54,17 @@ Below is a dropdown with chronological details about each week in SEC-335
 ### Week 8
 * Learned about webshells
 * Exploited the host "Pippin" in [[Lab 7.1 - Exploiting Pippin]]
+
+### Week 9
+<!---
+* Made a home testing lab in the assignment [] 
+-->
+* TBD
+### Week 10
+* Explored the Weevly webshell in [[Lab 8.1 - Weevely]]
+<!---
+* Explored reverse webshells in [[Lab 8.2 - Reverse Shells]]
+-->
 </details>
 
 ***
