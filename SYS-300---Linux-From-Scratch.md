@@ -339,7 +339,7 @@ echo 'int main(){}' | $LFS_TGT-gcc -xc -
 readelf -l a.out | grep ld-linux
 $LFS/tools/libexec/gcc/$LFS_TGT/12.2.0/install-tools/mkheaders
 ```
-**Gblic summary:** Extracted and entered the folder. Then I created a sym link for LSB complaince/created a compatibility sym link for proper operation of dynamic library loader. Afterwards I applied the FHS patch, created and moved into a dedicated build directory, and ensured that the ldconfig and sln utilities were installed. Then I prepared for compilation (configure Glib's build system to itself be cross-compiled with the cross-linker and cross compiler in ```$LFS/tools```, compile the library for 3.2+ Linux kernals, use headers recently installed in ```$LFS/usr/include```, and finally install library in /usr/lib.) Then I compiled/installed the package, as well as fixing the hardcoded path to the exec loader in ldd script. **I THEN DID THE SANITY CHECK (SEE SCREENSHOT BELOW)** and finalized the installation of the limits.h header.
+**Gblic summary:** Extracted and entered the folder. Then I created a sym link for LSB complaince/created a compatibility sym link for proper operation of dynamic library loader. Afterwards I applied the FHS patch, created and moved into a dedicated build directory, and ensured that the ldconfig and sln utilities were installed. Then I prepared for compilation (configure Glib's build system to itself be cross-compiled with the cross-linker and cross compiler in ```$LFS/tools```, compile the library for 3.2+ Linux kernals, use headers recently installed in ```$LFS/usr/include```, and finally install library in /usr/lib.) Then I compiled/installed the package, as well as fixing the hardcoded path to the exec loader in ldd script. **I THEN DID THE SANITY CHECK (SEE SCREENSHOT BELOW, DIFFERS FROM BOOK ACCORDING TO ERRATA)** and finalized the installation of the limits.h header.
 
 Sanity check screenshot:  
 ![Sanity_check_m2](https://user-images.githubusercontent.com/71083461/199141379-803a9426-252b-4d27-98f2-29005e02a0e8.PNG)
@@ -360,7 +360,12 @@ rm -v $LFS/usr/lib/lib{stdc++,stdc++fs,supc++}.la
 With all of this complete, the following test should work (see screenshot, MUST BE IN THE SAME DIRECTORY, ```milestone2.cpp``` must be filled with that information before running commands!):
 ![Milestone2_check_m2](https://user-images.githubusercontent.com/71083461/199142650-1a48a2f3-c6c9-45fe-bea3-10e3ac1796ac.PNG)
 
-
+Later, I would cleanup the extracted directories (**NOT GBLIC**) with the following commands from ```$LFS/sources```:
+```
+rm -rf binutils
+rm -rf gcc
+rm -rf linux-5.19.2
+```
 <!--
 
 ## Chapter 6. Cross Compiling Temporary Tools
