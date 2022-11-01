@@ -175,7 +175,7 @@ md5sum -c md5sums
 popd
 ```
 
-**NOTE:** The above command will result in 4 listed files not being able to be read, this is since I upgraded from when the "md5sums" list was made. Below is a screenshot showing that 4 packages are missing, and using ```egrep```, that they are in fact not missing:   
+**NOTE:** The above commands will result in 4 listed files not being able to be read, this is since I upgraded from when the "md5sums" list was made. Below is a screenshot showing that 4 packages are missing, and using ```egrep```, that they are in fact not missing:   
 ![md5_checksum_m2](https://user-images.githubusercontent.com/71083461/199023872-6208d410-784e-4ea3-8cb7-e451f891c596.PNG)
 
 **NOTE 2:** I would later upgrade Python from 3.10.7 to 3.10.8 with the following commands (included making this [python pastebin](https://pastebin.com/raw/6k4Y6DLC)):
