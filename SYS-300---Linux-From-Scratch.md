@@ -175,7 +175,7 @@ md5sum -c md5sums
 popd
 ```
 
-**NOTE:** The above command will result in 4 listed files not being able to be read, this is since I upgraded from when the "md5sums" list was made. Below is a screenshot showing that 4 packages are missing, and using ```egrep```, that they are in fact not missing:
+**NOTE:** The above command will result in 4 listed files not being able to be read, this is since I upgraded from when the "md5sums" list was made. Below is a screenshot showing that 4 packages are missing, and using ```egrep```, that they are in fact not missing:   
 ![md5_checksum_m2](https://user-images.githubusercontent.com/71083461/199023872-6208d410-784e-4ea3-8cb7-e451f891c596.PNG)
 
 **NOTE 2:** I would later upgrade Python from 3.10.7 to 3.10.8 with the following commands (included making this [python pastebin](https://pastebin.com/raw/2UHaww1W)):
@@ -213,7 +213,7 @@ chown -v lfs $LFS/{usr{,/*},lib,var,etc,bin,sbin,tools}
 case $(uname -m) in x86_64) chown -v lfs $LFS/lib64 ;; esac
 ```
 
-Below is a screenshot showing the previous commands in this chapter used:
+Below is a screenshot showing the previous commands in this chapter used:  
 ![LFS_user_creation_with_directory_creation_above_m2](https://user-images.githubusercontent.com/71083461/199027010-4e09b47e-8089-48e5-84b6-4364e44229ae.PNG)
 
 With these commands finished, I could login as the lfs used with the command:
@@ -226,7 +226,7 @@ exec env -i HOME=$HOME TERM=$TERM PS1='\u:\w\$ ' /bin/bash
 EOF
 ```
 
-Screenshot of above commands:
+Screenshot of above commands:  
 ![lfs_bash_creation_pt1_m2](https://user-images.githubusercontent.com/71083461/199030380-36d3a44d-950c-4a77-8d0c-f5004f603022.PNG)
 
 
@@ -257,7 +257,7 @@ The settings in the new .bashrc explained (descending order, ```set +h``` is 1):
 9. Set CONFIG_SITE variable (override contamination from host config items)
 10. Export the variables for use within any sub-shell
 
-Screenshot of above commands:
+Screenshot of above commands:  
 ![lfs_bash_creation_pt3_m2](https://user-images.githubusercontent.com/71083461/199030513-7ef8d987-7c30-4613-9abc-ce0d8cc4e9db.PNG)
 
 I also did the following command to check for the presences (and moving if it is) with the command:
@@ -266,11 +266,11 @@ I also did the following command to check for the presences (and moving if it is
 I then used the following command to complete the environment with sourcing the user profile using the following command:
 * ```source ~/.bash_profile```
 
-Below screenshot shows the completed lfs user:
+Below screenshot shows the completed lfs user:  
 ![lfs_bash_creation_pt4_m2](https://user-images.githubusercontent.com/71083461/199030261-65d91a21-e161-4260-9d1f-8a0d4816594a.PNG)
 
 ## Chapter 5. Compiling a Cross-Toolchain
-After completing the environmental setup, I compiled several programs for a cross-toolchain. For each program I will include its name, directory I am starting my commands, pass (if needed), commands, and a short summary of the commands below.
+After completing the environmental setup, I compiled several programs for a cross-toolchain. For each program compiled below is included its name, directory my commands start in, pass (if needed), all commands run during compilation, and a short summary of the commands below.
 
 #### Binutil - Pass 1 (from $LFS/sources, put in time to measure SBU):
 ```bash
@@ -284,6 +284,10 @@ make
 make install
 ```
 **Binutil summary:** Extracted and changed the directory name to remove version number from package. Then entered and created a dedicated build directory, where I prepared the package to be configured (prep install of the Binutil programs in the ```$LFS/tools``` directory, look at $LFS for the target of the system libraries, adjust Binutil build system for building a cross linker, disable internationalization/building gprofn, and finally prevent the build from stopping from warnings). With the packaged configured I compiled/installed the packaged.
+
+**NOTE:** With using the time command, found SBU was about 2 minutes flat (see screenshot below):   
+![SBU_m2](https://user-images.githubusercontent.com/71083461/199142496-89898ef7-c8ca-4972-ba2d-fd811ab115ec.PNG)  
+
 
 #### GCC (from $LFS/sources)
 ```bash
@@ -306,6 +310,57 @@ cd ..
 cat gcc/limitx.h gcc/glimits.h gcc/limity.h > `dirname $($LFS_TGT-gcc -print-libgcc-file-name)`/install-tools/include/limits.h
 ```
 **GCC summary:** Extracted and changed the directory name to remove version number from package. Then entered, unpacked GMP, MPFR, and MPC packages in the directory (as well as removing their version numbers), set the default directory for 64-bit libraries to "lib" (x86_64 hosts only), and created a dedicated build directory. In the build directory, I prepared the package to be configured (specify version of gblic, ensure inhibit_libc constant is definied when building libgcc, no headers, use GCC internal libraries statically, disable multilib config, disable other features that will fail to compile, set C and C++ compilers to be built). With the packaged configured I compiled/installed the packaged. Finally, I moved out of the build directory and created a full version of the internal headers (same as what GCC would do in normal circumstances.)
+
+## Linux-5.19.2 (from $LFS/sources)
+```bash
+tar -xf linux-5.19.2.tar.xz
+cd linux-5.19.2
+make mrproper
+make headers
+find usr/include -type f ! -name '*.h' -delete
+cp -rv usr/include $LFS/usr
+```
+**Linux summary:** Extracted and entered the Linux folder, made sure there was no stale files embedded, and extracted the user-visible kernel headers from the source. 
+
+## Glibc-2.36 (from $LFS/sources)
+```bash
+tar -xf glibc-2.36.tar.xz
+cd glibc-2.36
+case $(uname -m) in i?86)   ln -sfv ld-linux.so.2 $LFS/lib/ld-lsb.so.3 ;; x86_64) ln -sfv ../lib/ld-linux-x86-64.so.2 $LFS/lib64; ln -sfv ../lib/ld-linux-x86-64.so.2 $LFS/lib64/ld-lsb-x86-64.so.3 ;; esac
+patch -Np1 -i ../glibc-2.36-fhs-1.patch
+mkdir -v build
+cd build
+echo "rootsbindir=/usr/sbin" > configparms
+../configure --prefix=/usr --host=$LFS_TGT --build=$(../scripts/config.guess) --enable-kernel=3.2 --with-headers=$LFS/usr/include libc_cv_slibdir=/usr/lib
+make
+make DESTDIR=$LFS install
+sed '/RTLDLIST=/s@/usr@@g' -i $LFS/usr/bin/ldd
+echo 'int main(){}' | $LFS_TGT-gcc -xc - 
+readelf -l a.out | grep ld-linux
+$LFS/tools/libexec/gcc/$LFS_TGT/12.2.0/install-tools/mkheaders
+```
+**Gblic summary:** Extracted and entered the folder. Then I created a sym link for LSB complaince/created a compatibility sym link for proper operation of dynamic library loader. Afterwards I applied the FHS patch, created and moved into a dedicated build directory, and ensured that the ldconfig and sln utilities were installed. Then I prepared for compilation (configure Glib's build system to itself be cross-compiled with the cross-linker and cross compiler in ```$LFS/tools```, compile the library for 3.2+ Linux kernals, use headers recently installed in ```$LFS/usr/include```, and finally install library in /usr/lib.) Then I compiled/installed the package, as well as fixing the hardcoded path to the exec loader in ldd script. **I THEN DID THE SANITY CHECK (SEE SCREENSHOT BELOW)** and finalized the installation of the limits.h header.
+
+Sanity check screenshot:  
+![Sanity_check_m2](https://user-images.githubusercontent.com/71083461/199141379-803a9426-252b-4d27-98f2-29005e02a0e8.PNG)
+
+
+## Libstdc++ (from $LFS/sources)
+```bash
+cd gcc
+mkdir -v build2
+cd build2
+../libstdc++-v3/configure  --host=$LFS_TGT  --build=$(../config.guess)--prefix=/usr --disable-multilib  --disable-nls --disable-libstdcxx-pch--with-gxx-include-dir=/tools/$LFS_TGT/include/c++/12.2.0
+make
+make DESTDIR=$LFS install
+rm -v $LFS/usr/lib/lib{stdc++,stdc++fs,supc++}.la
+```
+**Libstdc++ summary:** Entered the GCC folder, created a new build folder, prepared for compilation (specified to use newly created cross compiler, prevented installation of precompiled files, installed directory for include files.) With the packaged configured I compiled/installed the packaged. Finally I removed the libtool archive files.
+
+With all of this complete, the following test should work (see screenshot, MUST BE IN THE SAME DIRECTORY, ```milestone2.cpp``` must be filled with that information before running commands!):
+![Milestone2_check_m2](https://user-images.githubusercontent.com/71083461/199142650-1a48a2f3-c6c9-45fe-bea3-10e3ac1796ac.PNG)
+
+
 <!--
 
 ## Chapter 6. Cross Compiling Temporary Tools
