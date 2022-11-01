@@ -167,7 +167,7 @@ I then used ```wget``` to download the pastebin as "wget-list-systemd" with the 
 I then used that to download all of the packages and patches with the command:
 * ```wget --input-file=wget-list-systemd --continue --directory-prefix=$LFS/sources```
 
-To double check, I downloaded a "md5sums" file in the ```$LFS/sources``` directory to verify all of the correct packages are available with the following commands:
+To double check, I downloaded a "md5sums" file in the ```$LFS/sources``` directory to verify all of the correct packages are downloaded with the following commands:
 ```bash
 wget https://www.linuxfromscratch.org/lfs/view/stable-systemd/md5sums
 pushd $LFS/sources
@@ -201,13 +201,13 @@ case $(uname -m) in x86_64) mkdir -pv $LFS/lib64 ;; esac
 I then made a separate directory for the cross-complier with the command:
 * ```mkdir -pv $LFS/tools```
 
-After this I would create lfs user who is a member of the lfs group (with a home directory, bash shell, no ```/etc/skel`` directory copying, no password) with the commands:
+After this I would create and lfs user who is a member of the lfs group (with a home directory, bash shell, no ```/etc/skel`` directory copying, no password) with the commands:
 ```bash
 groupadd lfs
 useradd -s /bin/bash -g lfs -m -k /dev/null lfs
 ```
 
-I then used the following commands to make lfs the directory owner of $LFS, thereby giving full access to everything in $LFS, with the commands:
+I then used the following commands to make the lfs user the directory owner of $LFS, thereby giving full access to everything in $LFS, with the commands:
 ```bash
 chown -v lfs $LFS/{usr{,/*},lib,var,etc,bin,sbin,tools}
 case $(uname -m) in x86_64) chown -v lfs $LFS/lib64 ;; esac
@@ -216,7 +216,7 @@ case $(uname -m) in x86_64) chown -v lfs $LFS/lib64 ;; esac
 Below is a screenshot showing the previous commands in this chapter used:  
 ![LFS_user_creation_with_directory_creation_above_m2](https://user-images.githubusercontent.com/71083461/199027010-4e09b47e-8089-48e5-84b6-4364e44229ae.PNG)
 
-With these commands finished, I could login as the lfs used with the command:
+With these commands finished, I could login as lfs with the command:
 * ```su - lfs```
 
 While I was logged in as lfs, I created a new ```~/.bash_profile``` with the following commands to ensure no bad environmental variables from the host system go into the build environment (ensuring a clean environment):
@@ -260,7 +260,7 @@ The settings in the new .bashrc explained (descending order, ```set +h``` is 1):
 Screenshot of above commands:  
 ![lfs_bash_creation_pt3_m2](https://user-images.githubusercontent.com/71083461/199030513-7ef8d987-7c30-4613-9abc-ce0d8cc4e9db.PNG)
 
-I also did the following command to check for the presences (and moving if it is) with the command:
+I also did the following command to check for the presence ```/etc/bash.bashrc``` (and moving if it is) with the command:
 * ```[ ! -e /etc/bash.bashrc ] || mv -v /etc/bash.bashrc /etc/bash.bashrc.NOUSE```
 
 I then used the following command to complete the environment with sourcing the user profile using the following command:
