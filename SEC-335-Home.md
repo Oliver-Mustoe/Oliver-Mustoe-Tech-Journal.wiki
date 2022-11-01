@@ -82,6 +82,7 @@ Below are resources for tools that I found helpful while completing assignments 
 Below is curated technical journals that cover tools related to password guessing and cracking (shows workflow aswell):
 * [[Lab 5.1: Password-Guessing]]
 * [[Lab 6.1 Password Cracking - Linux]]
+* Later half of [Lab 7.1 - Exploiting Pippin](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-7.1---Exploiting-Pippin)
    
 </details>
 
