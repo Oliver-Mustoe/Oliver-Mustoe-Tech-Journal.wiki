@@ -41,8 +41,9 @@ Below is a dropdown with chronological details about each week in NET-330
 * Worked on setting up various aspects of NAT in [[Lab 6-1,2,3: NAT]]
 
 ### Week 7 - BREAK
-
 ### Week 8
+* Hardware lab
+### Week 9
 * Learned about OSPF and how to use it in [[Lab 8-1B OSPF PT Activity]]
 * * Also, learned how to enable [[MD5 authentication in OSPF]]
 </details>
