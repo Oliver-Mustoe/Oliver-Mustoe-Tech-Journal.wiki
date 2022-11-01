@@ -201,7 +201,7 @@ case $(uname -m) in x86_64) mkdir -pv $LFS/lib64 ;; esac
 I then made a separate directory for the cross-complier with the command:
 * ```mkdir -pv $LFS/tools```
 
-After this I would create and lfs user who is a member of the lfs group (with a home directory, bash shell, no ```/etc/skel`` directory copying, no password) with the commands:
+After this I would create an lfs user who is a member of the lfs group (with a home directory, bash shell, no ```/etc/skel`` directory copying, no password) with the commands:
 ```bash
 groupadd lfs
 useradd -s /bin/bash -g lfs -m -k /dev/null lfs
