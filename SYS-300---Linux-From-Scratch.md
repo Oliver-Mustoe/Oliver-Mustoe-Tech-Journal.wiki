@@ -251,7 +251,7 @@ The settings in the new .bashrc explained (descending order, ```set +h``` is 1):
 3. Set the LFS variable
 4. Set the LC_ALL variable (for the chroot environment)
 5. Set the LFS_TGT variable (important for building cross compiler and linker in the temporary toolchain)
-6. Set the PATH variable (for chapter 5
+6. Set the PATH variable (for chapter 5)
 7. Add ```/bin``` to the PATH variable if not sym link
 8. Put ```$LFS/tools/bin``` ahead of the standard PATH (prioritizes cross-compiler)
 9. Set CONFIG_SITE variable (override contamination from host config items)
