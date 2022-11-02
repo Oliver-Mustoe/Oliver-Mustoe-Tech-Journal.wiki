@@ -88,6 +88,7 @@ ip address 192.168.3.2 255.255.255.252
 no shutdown
 router bgp 34908
 neighbor 192.168.3.1 remote-as 2054
+network 10.15.6.0 mask 255.255.255.0
 
 ```
 ***
@@ -104,6 +105,7 @@ ip address 192.168.4.2 255.255.255.252
 no shutdown
 router bgp 5132
 neighbor 192.168.4.1 remote-as 2054
+network 10.200.24.0 mask 255.255.255.0
 
 ```
 ***
@@ -148,22 +150,20 @@ network 192.168.1.0 mask 255.255.255.252
 network 192.168.2.0 mask 255.255.255.252
 
 ```
-
 ### Command explanations:
-Everything in "{}" should be replace by what it is describing.
-* enable and conf t = Getting into configuration mode
-* hostname {HOSTNAME} = Setting hostname
-* interface {INTERFACE_NAME (usually gig or fast)} {NUMBER/NUMBER (usually 0/something)} = get into the mode to configure the interface
-* no shutdown = Turn the interface on
-* ip address {IP_ADDRESS} {SUBNET_MASK} = Setting the IP of that interface
-* router ospf {INSTANCE_NUMBER (usually 1)} = Get into the OSPF config on the router
-* network {CONNECTED_NETWORK} {WILDCARD_SUBNET_MASK_OF_CONNECTED_NETWORK (Sub 255 from subnet mask)} area {AREA_NUMBER (often 0 in a flat network)} = Advertise what networks are directly connected to the router being configured, in a certain area.
-* router bgp {AS_NUMBER}
-* neighbor {IP_ADDR} remote-as {DEVICE_WITH_IP_ADDR_AS}
-* network {NETWORK_IP_ADDR} mask {SUBNET_MASK}
-* redistribute ospf {NUM (same as number from router OSPF)} = Redistribute routes from other protocols to the OSPF process.
+* ```enable``` and ```conf t``` = Getting into configuration mode
+* ```hostname {HOSTNAME}``` = Setting hostname
+* ```interface {INTERFACE_NAME (usually gig or fast)} {NUMBER/NUMBER (usually 0/something)}``` = get into the mode to configure the interface
+* ```no shutdown``` = Turn the interface on
+* ```ip address {IP_ADDRESS} {SUBNET_MASK}``` = Setting the IP of that interface
+* ```router ospf {INSTANCE_NUMBER (usually 1)}``` = Get into the OSPF config on the router
+* ```network {CONNECTED_NETWORK} {WILDCARD_SUBNET_MASK_OF_CONNECTED_NETWORK (Sub 255 from subnet mask)} area {AREA_NUMBER (often 0 in a flat network)}``` = Advertise what networks are directly connected to the router being configured, in a certain area.
+* ```router bgp {AS_NUMBER}``` = Create BGP instance on router with AS number (used for other routers to neighbor.)
+* ```neighbor {IP_ADDR} remote-as {DEVICE_WITH_IP_ADDR_AS}``` = Identify peer neighbors with IP address and it's AS number.
+* ```network {NETWORK_IP_ADDR} mask {SUBNET_MASK}``` = Advertise the network (route) with BGP (**NOTE:** Only one router should be advertising a network (route).)
+* ```redistribute ospf {NUM (same as number from router OSPF)}``` = Redistribute routes from other protocols to the OSPF process.
 * default-information originate = Have OSPF advertise the default route to neighbors.
-* ip route 0.0.0.0  0.0.0.0 {IP_ADDRESS} = Specify the IP of the default route (route to take when no other routes can be taken.)
+* ```ip route 0.0.0.0  0.0.0.0 {IP_ADDRESS}``` = Specify the IP of the default route (route to take when no other routes can be taken.)
 
 ## Extras
 **BTV-ROUTER:**
