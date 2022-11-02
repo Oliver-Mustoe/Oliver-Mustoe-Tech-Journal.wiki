@@ -1,7 +1,11 @@
 In these labs, we used BGP and OSPF to setup networks that are able to talk to one another through ISP routers.
 
 # Notes
-Below are the router configurations to setup the given packet tracer (see screenshot.) As 9-2 is an extension of 9-1, I decided to show the configurations for 9-2 as the "main" configurations. Below all of the main router configurations is an "Extras" section which has the the pre-9-2 configuration for BTV-ROUTER, since it was the only router config changed from 9-1 to 9-2. Below the main configurations is and explanation of what each command is doing (general usage, not specified to any device.)
+Below are the router configurations to setup the given packet tracer (see screenshot.) As 9-2 is an extension of 9-1, I decided to show the configurations for 9-2 as the "main" configurations. Below all of the main router configurations is an "Extras" section which has the the pre-9-2 configuration for BTV-ROUTER, since it was the only router config changed from 9-1 to 9-2. Below the main configurations is and explanation of what each command is doing (general usage, not specified to any device.)  
+
+![image](https://user-images.githubusercontent.com/71083461/199574462-60026845-ecb5-41af-b764-2aae264f108a.png)
+
+
 ***
 **BTV-ROUTER:**
 ```
