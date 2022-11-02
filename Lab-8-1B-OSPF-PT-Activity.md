@@ -87,7 +87,7 @@ network 10.12.1.20 0.0.0.3 area 0
 ```
 ***
 ### Command Descriptions:
-Everything in "{}" should be replace by what it is describing.
+Everything in ```{}``` should be replace by what it is asking for.
 * ```enable``` and ```conf t``` = Getting into configuration mode
 * ```hostname {HOSTNAME}``` = Setting hostname
 * ```interface {INTERFACE_NAME (usually gig or fast)} {NUMBER/NUMBER (usually 0/something)}``` = get into the mode to configure the interface
