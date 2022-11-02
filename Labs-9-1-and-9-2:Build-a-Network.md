@@ -151,6 +151,7 @@ network 192.168.2.0 mask 255.255.255.252
 
 ```
 ### Command explanations:
+Replace everything in ```{}``` with what it is asking for:
 * ```enable``` and ```conf t``` = Getting into configuration mode
 * ```hostname {HOSTNAME}``` = Setting hostname
 * ```interface {INTERFACE_NAME (usually gig or fast)} {NUMBER/NUMBER (usually 0/something)}``` = get into the mode to configure the interface
