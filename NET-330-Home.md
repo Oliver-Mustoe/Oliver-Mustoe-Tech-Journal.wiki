@@ -47,7 +47,7 @@ Below is a dropdown with chronological details about each week in NET-330
 * Learned about OSPF and how to use it in [[Lab 8-1B OSPF PT Activity]]
 * * Also, learned how to enable [[MD5 authentication in OSPF]]
 ### Week 10
-* Configured a network to use BGP and OSPF in [[Labs 9-1 and 9-2:Build-a-Network]]
+* Configured a network/s to use BGP and OSPF in [[Labs 9-1 and 9-2:Build-a-Network]]
 </details>
 
 
