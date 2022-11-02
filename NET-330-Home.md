@@ -48,6 +48,8 @@ Below is a dropdown with chronological details about each week in NET-330
 * * Also, learned how to enable [[MD5 authentication in OSPF]]
 </details>
 
+### Week 10
+* Configured a network to use BGP and OSPF in [[Labs 9-1 and 9-2:Build-a-Network]]
 ***
 
 ### Tool references for NET-330
