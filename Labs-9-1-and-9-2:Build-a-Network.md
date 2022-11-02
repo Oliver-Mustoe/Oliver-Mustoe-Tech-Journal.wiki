@@ -162,7 +162,7 @@ network 192.168.2.0 mask 255.255.255.252
 * ```neighbor {IP_ADDR} remote-as {DEVICE_WITH_IP_ADDR_AS}``` = Identify peer neighbors with IP address and it's AS number.
 * ```network {NETWORK_IP_ADDR} mask {SUBNET_MASK}``` = Advertise the network (route) with BGP (**NOTE:** Only one router should be advertising a network (route).)
 * ```redistribute ospf {NUM (same as number from router OSPF)}``` = Redistribute routes from other protocols to the OSPF process.
-* default-information originate = Have OSPF advertise the default route to neighbors.
+* ```default-information originate``` = Have OSPF advertise the default route to neighbors.
 * ```ip route 0.0.0.0  0.0.0.0 {IP_ADDRESS}``` = Specify the IP of the default route (route to take when no other routes can be taken.)
 
 ## Extras
