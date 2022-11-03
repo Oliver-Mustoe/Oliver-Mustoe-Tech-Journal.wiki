@@ -18,7 +18,7 @@ With this, I could interact with sec335-rocky with my ```nc``` session!
 I would then test this further by using the Weevely webshell I made in [Lab 8.1 - Weevely](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-8.1---Weevely) to execute the same native bash reverse shell on the Pippin target (10.0.5.25). Below is a screenshot showing this process as well as showing I can execute commands on the target:  
 ![D2](https://user-images.githubusercontent.com/71083461/199617092-5831c045-64d4-4792-8f6a-1e6fe170514a.PNG)
 
-Then I logged onto my Windows VM and turned off Windows Defender with the following command:
+Then I logged onto my Windows VM and turned off Windows Defender with the following command in Powershell:
 * ```Set-MpPreference -DisableRealtimeMonitoring $true```
 
 Afterwards, with a ```nc``` listener (same command as above) on my Kali VM, I could run the following code in Command Prompt on my Windows VM to have a powershell reverse shell in Kali (example of this in screenshot):
