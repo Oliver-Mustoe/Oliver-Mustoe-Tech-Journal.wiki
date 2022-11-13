@@ -64,6 +64,8 @@ Below is a dropdown with chronological details about each week in SEC-335
 * Explored the Weevly webshell in [[Lab 8.1 - Weevely]]
 * Explored reverse webshells in [[Lab 8.2 - Reverse Shells]]
 
+### Week 11
+* Use SQL injection to exploit a target "gloin" in [[Lab 9.2 - Exploiting Gloin]]
 </details>
 
 ***
