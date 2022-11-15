@@ -775,7 +775,7 @@ Then I cleaned up the system by (commands underneath):
 
 I also decided to not backup, but did take a snapshot.  
 
-With this, I can go into my chroot environment (where it will tell me im root) and can see the system size is around 2GB after cleaning (```df -h```) as seen in the screenshot below:
+With this, I can go into my chroot environment (where it will tell me im root) and can see the system size is around 2GB after cleaning (```df -h```) as seen in the screenshot below:  
 ![image](https://user-images.githubusercontent.com/71083461/202013894-e4856908-87b0-4cca-ab36-8f5062b06bf6.png)
 
 
