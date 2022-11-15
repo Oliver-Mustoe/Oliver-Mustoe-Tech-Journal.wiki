@@ -49,8 +49,11 @@ Below is a dropdown with chronological details about each week in NET-330
 ### Week 10
 * Configured BGP and OSPF to setup networks that are able to talk to one another through ISP routers in [[Labs 9-1 and 9-2:Build-a-Network]]
 </details>
+### Week 11
+* Learned about IPSEC
 
-
+### Week 12
+* Learned about network zoning and defenses in [[Homework Lab 11-1 Cisco Access-List Assignment]]
 ***
 
 ### Tool references for NET-330
