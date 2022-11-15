@@ -706,7 +706,7 @@ chmod -v 664  /var/log/lastlog
 chmod -v 600  /var/log/btmp
 ```
 
-Next I built several additional temporary tools (all while in chroot/in the ```/sources``` directory) with the following commands:
+Next I built several additional temporary tools (all while in chroot/starting in the ```/sources``` directory). Below is the commands that I ran for each tool:
 ### Gettext (in chroot enviro: /sources):
 ```bash
 tar -xf gettext-0.21.tar.xz 
