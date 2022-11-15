@@ -366,7 +366,7 @@ rm -rf linux-5.19.2
 ```
 
 ## Chapter 6. Cross Compiling Temporary Tools
-In this chapter, I cross-compiled basic utilities using my the previously built cross-toolchain. All commands for building the basic utilities start in ```$LFS/sources``` unless otherwise specified. Below is the build commands for each utility:
+In this chapter, I cross-compiled basic utilities using my the previously built cross-toolchain. All commands for building the basic utilities start in ```$LFS/sources``` unless otherwise specified. Below is the build commands I ran for each utility:
 
 ### M4-1.4.19:
 ```
@@ -552,13 +552,67 @@ ln -sv gcc $LFS/usr/bin/cc
 ```
 (**NOTE:** I originally messed up this step and needed to re-run the ```../configure``` command, run ```make distclean``` and the run ```make``` and the commands required below.)
 
+## Chapter 7. Entering Chroot and Building Additional Temporary Tools
+In this chapter, I built the remaining missing bits of the temp system (tools needed by build machinery.) I also made use of a "chroot" environment for building. Until inside the chroot environment, all commands I run are as root.
+
+First I changed the ownership of ```$LFS/*``` directories to root to prevent possible malicious manipulation with the lfs user with the commands:
+```
+chown -R root:root $LFS/{usr,lib,var,etc,bin,sbin,tools}
+case $(uname -m) in x86_64) chown -R root:root $LFS/lib64 ;; esac
+```
+
+And then I used the following command to create directories for the file systems to be mounted:
+* ```mkdir -pv $LFS/{dev,proc,sys,run}```
+
+With those set, I manually mounted and populated /dev on the new system with bind mounting the MOTHERSHIP's /dev directory with the command.
+* ```mount -v --bind /dev $LFS/dev```
+
+I then used the following commands to mount the virtual kernel filesystems not already set:
+```
+mount -v --bind /dev/pts $LFS/dev/pts
+mount -vt proc proc $LFS/proc
+mount -vt sysfs sysfs $LFS/sys
+mount -vt tmpfs tmpfs $LFS/run
+```
+
+I also used the following command to create a needed directory if ```/dev/shm``` is a sym link to ```/run/shm```:
+* ```if [ -h $LFS/dev/shm ]; then mkdir -pv $LFS/$(readlink $LFS/dev/shm); fi```
+
+I then needed to re-set my sym link for ```$LFS/lib64/ld-linux-x86-64.so.2``` since it had not been made earlier, this is a departure from the book as the link was SUPPOSED to be made earlier, but for some reason had not in my case (misspelling?) I did this with the following command (run from ```$LFS/lib64```:
+* ```ln -sfv ../lib/ld-linux-x86-64.so.2 $LFS/lib64```
+
+With my link re-set, I could use the following command to enter the chroot environment!:
+```
+chroot "$LFS" /usr/bin/env -i   \
+    HOME=/root                  \
+    TERM="$TERM"                \
+    PS1='(lfs chroot) \u:\w\$ ' \
+    PATH=/usr/bin:/usr/sbin     \
+    /bin/bash --login
+```
+
+Screenshots showing the link process/chroot working:  
+![Successful_chroot_m3](https://user-images.githubusercontent.com/71083461/202002434-885e4663-8f85-4762-9abc-0f1b90cb9740.PNG)  
+![Successful_chroot__2m3](https://user-images.githubusercontent.com/71083461/202002451-a5f49166-e80b-473c-9c3b-3bfb11cfca18.PNG)
+
+(**NOTE:** If I wanted to shutdown MOTHERSHIP now, I would need to re-mount the bind mount for /dev and the other unmounted virtual kernel filesystems!!!)
+
+From here, all commands run will be inside the chroot environment!
+
+Then I created some root-level directories needed with the command:
+* ```mkdir -pv /{boot,home,mnt,opt,srv}```
+
+Afterwards I created the required subdirectories below root level with the following commands:
+```
+
+```
 
 
 
 <!--
 
 
-## Chapter 7. Entering Chroot and Building Additional Temporary Tools
+
 ## Chapter 8. Installing Basic System Software
 ## Chapter 9. System Configuration
 ## Chapter 10. Making the LFS System Bootable
