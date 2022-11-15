@@ -59,13 +59,13 @@ ip access-group MAIL-WEB out
 ```
 
 Explanation of commands run (basic ```enable``` and ```conf t``` are not explained here, look at back at journals for explanations):
-* ip access-list {TYPE} {NAME} = Create an access list with a certain type, standard or extended, and name
+* ```ip access-list {TYPE} {NAME}``` = Create an access list with a certain type, standard or extended, and name
 * For standard lists ONLY:
-* * permit/deny {IP_ADDRESS} {WILDCARD_MASK} = permit or deny a certain IP with a subnet mask (reversed for wildcard mask, sub 255 from each octet)
-* * permit any = for deny lists, make sure that a hidden deny is nullified
+* * ```permit/deny {IP_ADDRESS} {WILDCARD_MASK}``` = permit or deny a certain IP with a subnet mask (reversed for wildcard mask, sub 255 from each octet)
+* * ```permit any``` = for deny lists, make sure that a hidden deny is nullified
 * For extended lists ONLY:
-* * permit/deny {protocol} {SOURCE_IP} {WILDCARD_MASK} {SOURCE_IP} {WILDCARD_MASK} eq {PORT} = permit or deny a certain source IP (can be "any") with subnet mask, the destination IP (can be "any") with subnet mask and a port
-* * permit ip any any = for deny lists, make sure that a hidden deny is nullified
-* ip access-group {NAME} in/out = apply the access-list to a interface either being inbound (is the router receiving the packets through this interface?) or outbound (is the router sending the packets through this interface?)
+* * ```permit/deny {protocol} {SOURCE_IP} {WILDCARD_MASK} {SOURCE_IP} {WILDCARD_MASK} eq {PORT}``` = permit or deny a certain source IP (can be "any") with subnet mask, the destination IP (can be "any") with subnet mask and a port
+* * ```permit ip any any``` = for deny lists, make sure that a hidden deny is nullified
+* ```ip access-group {NAME} in/out``` = apply the access-list to a interface either being inbound (is the router receiving the packets through this interface?) or outbound (is the router sending the packets through this interface?)
 
 (**NOTE:** Need to remake access-lists again if messed up, recommended to write down first then put into packet tracer next.) 
