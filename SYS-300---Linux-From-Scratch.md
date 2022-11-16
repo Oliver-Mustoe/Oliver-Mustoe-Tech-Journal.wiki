@@ -448,7 +448,9 @@ cd findutils-4.9.0
 ./configure --prefix=/usr --localstatedir=/var/lib/locate --host=$LFS_TGT --build=$(build-aux/config.guess)
 make
 make DESTDIR=$LFS install
-Gawk-5.1.1
+```
+### Gawk-5.1.1:
+```bash
 tar -xf gawk-5.1.1.tar.xz 
 cd gawk-5.1.1
 sed -i 's/extras//' Makefile.in
