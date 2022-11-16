@@ -42,7 +42,7 @@ Explanation from the challenge 1: "Configure only Mail access to the Mail Server
 
 Explanation from the challenge 2: "Configure only Web access to the Web Server (192.168.20.201)"
 
-The following code was run on Router 1 to complete these challenge:
+The following code was run on Router 1 to complete these challenges:
 ```
 enable
 
