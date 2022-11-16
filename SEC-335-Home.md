@@ -56,9 +56,8 @@ Below is a dropdown with chronological details about each week in SEC-335
 * Exploited the host "Pippin" in [[Lab 7.1 - Exploiting Pippin]]
 
 ### Week 9
-<!---
-* Made a home testing lab in the assignment [] 
--->
+* Made a home testing lab in the assignment [Assignment F.1 - Home Pentesting Lab] 
+
 * COMING SOON
 ### Week 10
 * Explored the Weevly webshell in [[Lab 8.1 - Weevely]]
