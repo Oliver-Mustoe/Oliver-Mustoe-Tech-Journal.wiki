@@ -773,7 +773,7 @@ Then I cleaned up the system by (commands underneath):
 * ```find /usr/{lib,libexec} -name \*.la -delete```
 3. Removing the ```/tools``` directory
 * ```rm -rf /tools```
-4. Removing the extracted directories created in chapter 6/7 (book did this as building, decided to go it at the end to prevent accidental deletion)
+4. Removing the extracted directories created in chapter 6/7 (book did this as building, decided to do it at the end to prevent accidental deletion)
 * ```find /sources/ -maxdepth 1 | egrep '[^z][[:digit:]]$' | xargs rm -r```
 
 I also decided to not backup, but did take a snapshot.  
