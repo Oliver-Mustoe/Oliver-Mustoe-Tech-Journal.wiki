@@ -58,7 +58,6 @@ Below is a dropdown with chronological details about each week in SEC-335
 ### Week 9
 * Made a home testing lab in the assignment [[Assignment F.1 - Home Pentesting Lab]] 
 
-* COMING SOON
 ### Week 10
 * Explored the Weevly webshell in [[Lab 8.1 - Weevely]]
 * Explored reverse webshells in [[Lab 8.2 - Reverse Shells]]
