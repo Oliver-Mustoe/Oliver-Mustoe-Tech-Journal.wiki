@@ -68,4 +68,4 @@ Explanation of commands run, everything in {} should be replace by what it is as
 * * ```permit ip any any``` = for deny lists, make sure that a hidden deny is nullified
 * ```ip access-group {NAME} in/out``` = apply the access-list to a interface either being inbound (is the router receiving the packets through this interface?) or outbound (is the router sending the packets through this interface?)
 
-(**NOTE:** Need to remake access-lists again if messed up, recommended to write down first then put into packet tracer next.) 
+(**NOTE:** Need to remake access-lists again if messed up, recommended to write down first then put into packet tracer. Also, only **1** ACL for inbound and **1** for outbound!) 
