@@ -555,7 +555,7 @@ make DESTDIR=$LFS install
 ln -sv gcc $LFS/usr/bin/cc
 ```
 
-(**NOTE:** I originally messed up this step and needed to re-run the ```../configure``` command, run ```make distclean``` and the run ```make``` and the commands required below.)
+(**NOTE:** I originally messed up this step and needed to re-run the ```../configure``` command, the run ```make distclean``` and the run ```make``` and the commands required below.)
 
 ## Chapter 7. Entering Chroot and Building Additional Temporary Tools
 In this chapter, I built the remaining missing bits of the temp system (tools needed by build machinery.) I also made use of a "chroot" environment for building. Until inside the chroot environment, all commands I run are as root.
@@ -583,7 +583,7 @@ mount -vt tmpfs tmpfs $LFS/run
 I also used the following command to create a needed directory if ```/dev/shm``` is a sym link to ```/run/shm```:
 * ```if [ -h $LFS/dev/shm ]; then mkdir -pv $LFS/$(readlink $LFS/dev/shm); fi```
 
-I then needed to re-set my sym link for ```$LFS/lib64/ld-linux-x86-64.so.2``` since it had not been made earlier, this is a departure from the book as the link was SUPPOSED to be made earlier, but for some reason had not in my case (misspelling?) I did this with the following command (run from ```$LFS/lib64```:
+I then needed to re-set my sym link for ```$LFS/lib64/ld-linux-x86-64.so.2``` since it had not been made earlier, this is a departure from the book as the link was SUPPOSED to be made earlier, but for some reason had not in my case (misspelling?) I did this with the following command (run from ```$LFS/lib64```):
 * ```ln -sfv ../lib/ld-linux-x86-64.so.2 $LFS/lib64```
 
 With my link re-set, I could use the following command to enter the chroot environment!:
@@ -626,9 +626,9 @@ install -dv -m 1777 /tmp /var/tmp
 ```
 
 I then created a sym link to satisify utilities that expect ```/etc/mtab``` to be present:
-* ```mkdir -pv /{boot,home,mnt,opt,srv}```
+* ```ln -sv /proc/self/mounts /etc/mtab```
 
-After that, I created a basic ```/etc/hosts`` file with the commands:
+After that, I created a basic ```/etc/hosts``` file with the commands:
 ```bash
 cat > /etc/hosts << EOF
 127.0.0.1  localhost $(hostname)
@@ -636,7 +636,7 @@ cat > /etc/hosts << EOF
 EOF
 ```
 
-And I created a ```/etc/passwd``` file and a ```/etc/group``` fil for the user "root" to be able to login with the commands:
+And I created a ```/etc/passwd``` file and a ```/etc/group``` file for the user "root" to be able to login with the commands:
 ```bash
 # /etc/passwd
 cat > /etc/passwd << "EOF"
@@ -696,14 +696,14 @@ EOF
 ```
 
 I also added a temporary regular user with the following commands:
-```
+```bash
 echo "tester:x:101:101::/home/tester:/bin/bash" >> /etc/passwd
 echo "tester:x:101:" >> /etc/group
 install -o tester -d /home/tester
 ```
 
 Afterwards I initialized the log files, with proper permissions, with the commands:
-```
+```bash
 touch /var/log/{btmp,lastlog,faillog,wtmp}
 chgrp -v utmp /var/log/lastlog
 chmod -v 664  /var/log/lastlog
@@ -738,7 +738,7 @@ make
 make install
 ```
 
-### Python(in chroot enviro: /sources):
+### Python (in chroot enviro: /sources):
 ```bash
 tar -xf Python-3.10.8.tar.xz 
 cd Python-3.10.8
@@ -747,7 +747,7 @@ make
 make install
 ```
 
-### Texinfo(in chroot enviro: /sources):
+### Texinfo (in chroot enviro: /sources):
 ```bash
 tar -xf texinfo-6.8.tar.xz 
 cd texinfo-6.8
@@ -756,7 +756,7 @@ make
 make install
 ```
 
-### Util-linux(in chroot enviro: /sources):
+### Util-linux (in chroot enviro: /sources):
 ```bash
 tar -xf util-linux-2.38.1.tar.xz 
 cd util-linux-2.38.1
@@ -764,7 +764,6 @@ mkdir -pv /var/lib/hwclock
 ./configure ADJTIME_PATH=/var/lib/hwclock/adjtime --libdir=/usr/lib --docdir=/usr/share/doc/util-linux-2.38.1 --disable-chfn-csh --disable-login --disable-nologin --disable-su --disable-setpriv --disable-runuser --disable-pylibmount --disable-static --without-python runstatedir=/run
 make
 make install
-history
 ```
 
 Then I cleaned up the system by (commands underneath):
@@ -774,7 +773,7 @@ Then I cleaned up the system by (commands underneath):
 * ```find /usr/{lib,libexec} -name \*.la -delete```
 3. Removing the ```/tools``` directory
 * ```rm -rf /tools```
-4. Removing the extracted directories created in chapter 6/7
+4. Removing the extracted directories created in chapter 6/7 (book did this as building, decided to go it at the end to prevent accidental deletion)
 * ```find /sources/ -maxdepth 1 | egrep '[^z][[:digit:]]$' | xargs rm -r```
 
 I also decided to not backup, but did take a snapshot.  
