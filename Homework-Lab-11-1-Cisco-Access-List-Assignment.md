@@ -57,8 +57,8 @@ permit tcp any 192.168.20.201 0.0.0.0 eq 80
 interface fa 0/0
 ip access-group MAIL-WEB out
 ```
-
-Explanation of commands run, everything in {} should be replace by what it is asking for. (basic ```enable``` and ```conf t``` are not explained here, look at back at journals for explanations):
+## Explanations
+Explanation of commands run, everything in {} should be replace by what it is asking for. (basic ```enable``` and ```conf t``` are not explained here, look at [Dedicated Page for Packet Tracer](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Dedicated-page-for-Packet-Tracer#dedicated-table-of-packet-tracer-commands)):
 * ```ip access-list {TYPE} {NAME}``` = Create an access list with a certain type, standard or extended, and name
 * For standard lists ONLY:
 * * ```permit/deny {IP_ADDRESS} {WILDCARD_MASK}``` = permit or deny a certain IP with a subnet mask (reversed for wildcard mask, sub 255 from each octet)
