@@ -493,7 +493,9 @@ cd patch-2.7.6
 ./configure --prefix=/usr --host=$LFS_TGT --build=$(build-aux/config.guess)
 make
 make DESTDIR=$LFS install
-Sed-4.8
+```
+### Sed-4.8:
+```bash
 tar -xf sed-4.8.tar.gz 
 cd sed-4.8
 ./configure --prefix=/usr --host=$LFS_TGT
