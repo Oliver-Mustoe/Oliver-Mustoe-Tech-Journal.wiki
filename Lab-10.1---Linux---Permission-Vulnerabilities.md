@@ -31,3 +31,8 @@ And I could use the following command to find world writable files (no errors, c
 
 # Sources
 * https://www.thegeekdiary.com/what-is-suid-sgid-and-sticky-bit/
+* https://docs.oracle.com/cd/E19683-01/816-4883/6mb2joatb/index.html
+* https://askubuntu.com/questions/679344/how-can-i-find-world-writable-files-and-folders-and-set-the-sticky-bit
+* https://www.redhat.com/sysadmin/suid-sgid-sticky-bit
+* https://unix.stackexchange.com/questions/93327/using-a-perl-compatible-regex-with-gnu-grep-p
+* https://stackoverflow.com/questions/8374742/regex-last-occurrence
