@@ -70,6 +70,8 @@ Below is a dropdown with chronological details about each week in SEC-335
 * Exploited the target Nancurinir in [[Lab 10.2 - Exploiting Nancurinir]]
 </details>
 
+### Week 13
+* Learned how to use Metasploit in [[Lab 11.1 - The Metasploit Framework]]
 ***
 
 ### Tool references for SEC-335
