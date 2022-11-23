@@ -108,3 +108,11 @@ Below are journal pages for technical processes ordered first to last in order o
 * [[Lab 5.1: Password-Guessing]]
 * [[Assignment 5.1 - Breaking into Kali]]
 * [[Lab 6.1 Password Cracking - Linux]]
+* [Lab 7.1 - Exploiting Pippin](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-7.1---Exploiting-Pippin)
+* [Assignment F.1 - Home Pentesting Lab](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Assignment-F.1---Home-Pentesting-Lab)
+* [Lab 8.1 - Weevely](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-8.1---Weevely)
+* [Lab 8.2 - Reverse Shells](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-8.2---Reverse-Shells)
+* [Lab 9.2 - Exploiting Gloin](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-9.2---Exploiting-Gloin)
+* [Lab 10.1 - Linux - Permission Vulnerabilities](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-10.1---Linux---Permission-Vulnerabilities)
+* [Lab 10.2 - Exploiting Nancurinir](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-10.2---Exploiting-Nancurinir)
+* [Lab 11.1 - The Metasploit Framework](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-11.1---The-Metasploit-Framework)
