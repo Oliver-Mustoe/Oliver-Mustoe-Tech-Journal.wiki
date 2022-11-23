@@ -67,25 +67,27 @@
 
 **Week 6 Technical Journals**
 * [Lab 6.1 Password Cracking - Linux](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-6.1-Password-Cracking---Linux)
-<!---
-**Week 7 Technical Journals**
-*
+
 **Week 8 Technical Journals**
-*
+* [Lab 7.1 - Exploiting Pippin](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-7.1---Exploiting-Pippin)
+
 **Week 9 Technical Journals**
-*
+* [Assignment F.1 - Home Pentesting Lab](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Assignment-F.1---Home-Pentesting-Lab)
+
 **Week 10 Technical Journals**
-*
+* [Lab 8.1 - Weevely](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-8.1---Weevely)
+* [Lab 8.2 - Reverse Shells](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-8.2---Reverse-Shells)
+
 **Week 11 Technical Journals**
-*
+* [Lab 9.2 - Exploiting Gloin](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-9.2---Exploiting-Gloin)
+
 **Week 12 Technical Journals**
-*
+* [Lab 10.1 - Linux - Permission Vulnerabilities](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-10.1---Linux---Permission-Vulnerabilities)
+* [Lab 10.2 - Exploiting Nancurinir](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-10.2---Exploiting-Nancurinir)
+
 **Week 13 Technical Journals**
-*
-**Week 14 Technical Journals**
-*
-**Week 15 Technical Journals**
---->
+* [Lab 11.1 - The Metasploit Framework](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-11.1---The-Metasploit-Framework)
+
 </details>
 
 
