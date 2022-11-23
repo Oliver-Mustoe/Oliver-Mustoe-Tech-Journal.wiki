@@ -68,10 +68,12 @@ Below is a dropdown with chronological details about each week in SEC-335
 ### Week 12
 * Learned about Linux permission Vulnerabilities in [[Lab 10.1 - Linux - Permission Vulnerabilities]]
 * Exploited the target Nancurinir in [[Lab 10.2 - Exploiting Nancurinir]]
-</details>
 
 ### Week 13
 * Learned how to use Metasploit in [[Lab 11.1 - The Metasploit Framework]]
+</details>
+
+
 ***
 
 ### Tool references for SEC-335
