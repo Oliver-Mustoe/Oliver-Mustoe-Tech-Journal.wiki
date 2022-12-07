@@ -1915,8 +1915,8 @@ cat > /etc/shells << "EOF"
 
 I would then leave the default behaviors of systemd intact, such as clearing the screen at boot time.
 
-## Chapter 10. Making the LFS System Bootable & Chapter 11. The End
-In these chapters, I configured the final pieces to make my LFS system bootable. I would also created the necessary VMware equipment to actually boot it.
+## Chapter 10. Making the LFS System Bootable
+In this chapters, I configured the final pieces to make my LFS system bootable.
 
 First I would create a /etc/fstab file with the following commands (since this system will be transported from the mothership onto another VM, used "sda" instead of "sdb". I would also make use of the partition spreadsheet made in [chapter 2](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/SYS-300---Linux-From-Scratch#chapter-2-preparing-the-host-system) and ```lsblk``` to find what goes where.):
 ```bash
@@ -2005,7 +2005,11 @@ ff02::2   ip6-allrouters
 # End
 ```
 
-With all of this done, I would completely logout and unmount all of LFS partitions with the commands:
+
+## Chapter 11. The End
+In this chapter I would setup my LFS installation to boot and have the capabilities required of Milestone 5.
+
+With chapter 10 done, I would completely logout and unmount all of LFS partitions with the commands:
 ```bash
 logout
 umount -v $LFS/dev/pts
