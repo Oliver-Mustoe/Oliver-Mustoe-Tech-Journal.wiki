@@ -785,7 +785,7 @@ With this, I can go into my chroot environment (where it will tell me im root) a
 ## Chapter 8. Installing Basic System Software
 **NOTE:** To avoid confusion in this and later chapters, all commands run until the logout sequence in chapter 11 are run in the chroot environment UNLESS SPECIFIED! So when referring to "/etc" for example, I am referring to "/mnt/lfs/etc".
 
-In this chapter, I installed all of the software for my LFS system. Below includes the packages name, and the build instructions (All start in chroot "/sources", extracting package, navigating into the folder, preparing for compilation, compiling, making sure compilation is successful with test suite, installing) for the package. Some packages contain instructions that are wildly outside of this scope and if that is the case then instructions are provided in the code in the form of comments/explanations below the code:
+In this chapter, I installed all of the software for my LFS system. Below includes the packages name, and the build instructions (All start in chroot "/sources", extracting package, navigating into the folder, preparing for compilation, compiling, making sure compilation is successful with test suite, and instal) for the package. Some packages contain instructions that are wildly outside of this scope and if that is the case then instructions are provided in the code in the form of comments/explanations below the code:
 
 ### Man-pages-5.13:
 ```bash
