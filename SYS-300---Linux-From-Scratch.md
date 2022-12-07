@@ -1995,14 +1995,15 @@ EOF
 echo "LFS-Oliver" > /etc/hostname
 cat > /etc/hosts << "EOF"
 # Begin
-.0.0.1 localhost.localdomain localhost
-.0.1.1 LFS-Oliver
+127.0.0.1 localhost.localdomain localhost
+127.0.1.1 LFS-Oliver
  
 ::1       localhost ip6-localhost ip6-loopback
 ff02::1   ip6-allnodes
 ff02::2   ip6-allrouters
  
 # End
+EOF
 ```
 
 
