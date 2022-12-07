@@ -2044,7 +2044,7 @@ I would then do the following change to my DHCP config to enable networking (use
 ![image12](https://user-images.githubusercontent.com/71083461/206245290-2ca0a38c-3256-4bee-b01a-0f1ee45159db.png)  
 
 And I would then execute the following commands to setup the different types of releases on the system:
-```
+```bash
 echo 11.2-systemd > /etc/lfs-release
 cat > /etc/lsb-release << "EOF"
 DISTRIB_ID="LFS"
