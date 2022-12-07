@@ -1224,7 +1224,7 @@ tar -xf ncurses-6.3.tar.gz
 cd ncurses-6.3
 ./configure --prefix=/usr --mandir=/usr/share/man --with-shared --without-debug --without-normal --with-cxx-shared --enable-pc-files --enable-pc-files --enable-widec --with-pkg-config-libdir=/usr/lib/pkgconfig
 make
-# Install, install a specific package that is needed, remove a useless static archive
+# Install, a specific package that is needed, remove a useless static archive
 make DESTDIR=$PWD/dest install
 install -vm755 dest/usr/lib/libncursesw.so.6.3 /usr/lib
 rm -v dest/usr/lib/libncursesw.so.6.3
