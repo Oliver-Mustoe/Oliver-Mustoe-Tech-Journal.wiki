@@ -2025,7 +2025,7 @@ umount -v $LFS
 ```
 ![image1](https://user-images.githubusercontent.com/71083461/206243605-cb0dd664-799f-4e12-98bf-cc9d1a911bf9.png)
 
-I would then shutdown mothership, created a linked clone of mother ship (right click the VM > Manage > Clone... > Current state > Full clone > Named "Clone of mothership2 (chapter 11)"). The clone should look like this:  
+I would then shutdown mothership, created a full clone of mother ship (right click the VM > Manage > Clone... > Current state > Full clone > Named "Clone of mothership2 (chapter 11)"). The clone should look like this:  
 ![image](https://user-images.githubusercontent.com/71083461/206244167-a6b6f069-d512-4dd7-bc40-be490220243d.png)  
 
 Then I created a new virtual machine with a Custom configuration and the following essential non-default settings below:  
