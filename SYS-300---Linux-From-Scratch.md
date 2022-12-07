@@ -990,7 +990,7 @@ unset SRCDIR
 #
 make test
 make install
-# Make installed directory writable debugging symbols can be removed
+# Make installed directory writable so debugging symbols can be removed
 chmod -v u+w /usr/lib/libtcl8.6.so
 # 
 # Install Tcl headers
