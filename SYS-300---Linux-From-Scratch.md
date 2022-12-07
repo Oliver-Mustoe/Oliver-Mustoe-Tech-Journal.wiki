@@ -1814,13 +1814,13 @@ EOF
 ### resolv.conf
 ```bash
 cat > /etc/resolv.conf << "EOF"
-> # Begin
-> 
-> nameserver 8.8.8.8
-> nameserver 8.8.4.4
-> 
-> # End
-> EOF
+# Begin
+
+nameserver 8.8.8.8
+nameserver 8.8.4.4
+
+# End
+EOF
 ```
 ## old hostname
 * ```echo "LFS" > /etc/hostname```
@@ -1828,17 +1828,17 @@ cat > /etc/resolv.conf << "EOF"
 ### old hosts
 ```bash
 cat > /etc/hosts << "EOF"
-> # Begin
-> 
-> 127.0.0.1 localhost.localdomain localhost
-> 127.0.1.1 lfs.example.org LFS
-> 
-> ::1       localhost ip6-localhost ip6-loopback
-> ff02::1   ip6-allnodes
-> ff02::2   ip6-allrouters
-> 
-> # End
-> EOF
+# Begin
+
+127.0.0.1 localhost.localdomain localhost
+127.0.1.1 lfs.example.org LFS
+
+::1       localhost ip6-localhost ip6-loopback
+ff02::1   ip6-allnodes
+ff02::2   ip6-allrouters
+
+# End
+EOF
 ```
 
 I then checked my system clock with:
@@ -1853,64 +1853,64 @@ Decided not to configure the console, and set the following for my locale.conf, 
 ### locale.conf
 ```bash
 cat > /etc/locale.conf << "EOF"
-> LANG=en_US.utf8
-> EOF
+LANG=en_US.utf8
+EOF
 ```
 ### inputrc
 ```bash
 cat > /etc/inputrc << "EOF"
-> # Begin
-> 
-> # Allow wrap to the next line
-> set horizontal-scroll-mode Off
-> 
-> # Enable 8-bit input
-> set meta-flag On
-> set input-meta On
-> 
-> # Turns off 8th bit stripping
-> set convert-meta Off
-> 
-> # Keep the 8th bit for display
-> set output-meta On
-> 
-> # No bell
-> set bell-style none
-> 
-> # Following maps the escape sequence of the value
-> # contained in the 1st argument to the readline specific functions
-> "\eOd": backward-word
-> "\eOc": forward-word
-> 
-> # Linux console
-> "\e[1~": beginning-of-line
-> "\e[4~": end-of-line
-> "\e[5~": beginning-of-history
-> "\e[6~": end-of-history
-> "\e[3~": delete-char
-> "\e[2~": quoted-insert
-> 
-> # xterm
-> "\eOH": beginning-of-line
-> "\eOF": end-of-line
-> 
-> # Konsole
-> "\e[H": beginning-of-line
-> "\e[F": end-of-line
-> 
-> # End
+# Begin
+
+# Allow wrap to the next line
+set horizontal-scroll-mode Off
+
+# Enable 8-bit input
+set meta-flag On
+set input-meta On
+
+# Turns off 8th bit stripping
+set convert-meta Off
+
+# Keep the 8th bit for display
+set output-meta On
+
+# No bell
+set bell-style none
+
+# Following maps the escape sequence of the value
+# contained in the 1st argument to the readline specific functions
+"\eOd": backward-word
+"\eOc": forward-word
+
+# Linux console
+"\e[1~": beginning-of-line
+"\e[4~": end-of-line
+"\e[5~": beginning-of-history
+"\e[6~": end-of-history
+"\e[3~": delete-char
+"\e[2~": quoted-insert
+
+# xterm
+"\eOH": beginning-of-line
+"\eOF": end-of-line
+
+# Konsole
+"\e[H": beginning-of-line
+"\e[F": end-of-line
+
+# End
 ```
 
 ## shells
 ```bash
 cat > /etc/shells << "EOF"
-> # Begin
-> 
-> /bin/sh
-> /bin/bash
-> 
-> # End
-> EOF
+# Begin
+
+/bin/sh
+/bin/bash
+
+# End
+EOF
 ```
 
 I would then leave the default behaviors of systemd intact, such as clearing the screen at boot time.
