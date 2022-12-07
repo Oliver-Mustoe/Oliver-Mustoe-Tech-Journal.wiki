@@ -2035,6 +2035,7 @@ With this created VM, I could boot into my LFS:
 
 I would then do the following change to my DHCP config to enable networking (used ```ip a``` to get my interface name of "enp2s1":  
 * ```systemctl restart systemd-networkd```  
+
 ![image12](https://user-images.githubusercontent.com/71083461/206245290-2ca0a38c-3256-4bee-b01a-0f1ee45159db.png)  
 
 And I would then execute the following commands to setup the different types of releases on the system:
