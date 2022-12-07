@@ -1461,7 +1461,7 @@ make check
 make install
 ```
 
-### Python-3.10.6:
+### Python-3.10.8:
 ```bash
 # NOTE - Had to reinstall this once (did the same commands up until “make install”. I also did not install the documentation)
 tar -xf Python-3.10.8.tar.xz 
