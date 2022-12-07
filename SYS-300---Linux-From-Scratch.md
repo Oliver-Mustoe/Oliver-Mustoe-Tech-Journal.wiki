@@ -1738,7 +1738,8 @@ make install
 ln -sfv /etc/machine-id /var/lib/dbus
 ```
 
-Man-DB-2.10.2
+### Man-DB-2.10.2:
+```bash
 tar -xf dbus-1.14.0.tar.xz 
 cd dbus-1.14.0
 ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var --runstatedir=/run --disable-static --disable-doxygen-docs --disable-xml-docs --docdir=/usr/share/doc/dbus-1.1.14.0 --with-system-socket=/run/dbus/system_bus_socket
