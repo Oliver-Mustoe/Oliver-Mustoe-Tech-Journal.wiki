@@ -1795,7 +1795,7 @@ userdel -r tester
 ## Chapter 9. System Configuration
 In this chapter I configured necessary configuration files and systemd services. **NOTE:** throughout the chapter, I decided not to disable any systemd services.
 
-I would run the following commands to setup DHCP, my /etc/resolv.conf, my hostname, and a /etc/hosts file. My DHCP configuration was changed when I booted the system and the /etc/hosts config was changed in chapter 10 [here]() and the hostname was changed [here]():
+I would run the following commands to setup DHCP, my /etc/resolv.conf, my hostname, and a /etc/hosts file. My DHCP configuration was changed when I booted the system and the /etc/hosts config and the hostname was changed in chapter 10 [here](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/SYS-300---Linux-From-Scratch#then-i-would-correct-my-hostname-and-etchosts-like-the-following):
 
 ### DHCP
 ```bash
