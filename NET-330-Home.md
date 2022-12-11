@@ -79,6 +79,10 @@ Below are journal pages for technical processes ordered first to last in order o
 * [Lab 4-2: Small Enterprise-Class Lab](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-4-2%3A-Small-Enterprise-Class-Lab)
 * [Lab 5-1: Class Lab Small Enterprise](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-5-1%3A-Class-Lab-Small-Enterprise)
 * [Lab 6-1,2,3: NAT](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-6-1%2C2%2C3%3A-NAT)
+* [[Lab 8-1B OSPF PT Activity]]
+* [[MD5 authentication in OSPF]]
+* [[Labs 9-1 and 9-2:Build-a-Network]]
+* [[Homework Lab 11-1 Cisco Access-List Assignment]]
 ### Terms to explore further:
 1. VLAN
 2. NAT
