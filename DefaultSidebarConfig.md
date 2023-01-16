@@ -3,10 +3,9 @@ Below is the default sidebar config for classes
 ***
 
 <details>
-<summary>[[XXX]]</summary>    
+<summary>[[XXX Home]]</summary>    
 <br>   
 
-**Week Y Technical Journals**
-* [[Z]]
+**Week Technical Journals**
 
 </details>
