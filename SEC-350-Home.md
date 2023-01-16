@@ -23,7 +23,7 @@ Below is a dropdown with chronological details about each week in SEC-350
 
 ***
 
-### Helpful references for XXX
+### Helpful references for SEC-350
 Below are resources  for concepts/tools/ideas that I found helpful while completing assignments (in the dropdown)
 <details>  
 
