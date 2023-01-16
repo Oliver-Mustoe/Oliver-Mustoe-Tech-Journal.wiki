@@ -43,6 +43,10 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 * [[NET-330 Home]]   
 * [[SEC-335 Home]]   
 * [[SYS-300 - Linux From Scratch]]
+* [[SEC-350 Home]]
+* [[SEC-480 Home]]
+
+
 ### Extras
 <details>
 <summary>Tool references</summary>
