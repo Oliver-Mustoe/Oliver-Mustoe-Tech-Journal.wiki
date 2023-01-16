@@ -111,24 +111,14 @@
 **Week 6 Technical Journals**
 * [[Lab 6-1,2,3: NAT]]
 
-<!---
-**Week 7 Technical Journals**
-*
-**Week 8 Technical Journals**
-*
 **Week 9 Technical Journals**
-*
+* [Lab 8-1B OSPF PT Activity](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-8-1B-OSPF-PT-Activity)
+* [MD5 authentication in OSPF](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/MD5-authentication-in-OSPF)
+
 **Week 10 Technical Journals**
-*
-**Week 11 Technical Journals**
-*
+* [Labs 9-1 and 9-2:Build-a-Network](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Labs-9-1-and-9-2%3ABuild-a-Network)
+
 **Week 12 Technical Journals**
-*
-**Week 13 Technical Journals**
-*
-**Week 14 Technical Journals**
-*
-**Week 15 Technical Journals**
---->
+* [Homework Lab 11-1 Cisco Access-List Assignment](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Homework-Lab-11-1-Cisco-Access-List-Assignment)
 
 </details>
