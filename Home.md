@@ -73,3 +73,4 @@ Below is curated technical journals that cover tools related to password guessin
 * [[DefaultLandingPage]]
 * [[DefaultJournalPageStyleGuide]]
 * [[DefaultNotesPage]]
+* [[DefaultSidebarConfig]]
