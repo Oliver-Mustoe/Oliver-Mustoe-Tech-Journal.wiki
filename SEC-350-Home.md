@@ -32,8 +32,8 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 ## VyOS
 * [[Vyos reference]]
 
-## Rsyslog
-* [[rsyslog reference]]
+## Syslog
+* [[Syslog reference]]
    
 </details>
 
