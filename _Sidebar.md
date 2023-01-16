@@ -122,3 +122,11 @@
 * [Homework Lab 11-1 Cisco Access-List Assignment](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Homework-Lab-11-1-Cisco-Access-List-Assignment)
 
 </details>
+
+<details>
+<summary>[[SEC-350]]</summary>    
+<br>   
+
+**Week Technical Journals**
+
+</details>
