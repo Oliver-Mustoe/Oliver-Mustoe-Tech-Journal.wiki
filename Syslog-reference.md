@@ -1,4 +1,4 @@
-Cant find something, check in the backup [rsyslog reference](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/rsyslog_reference.md)
+Cant find something, check in the backup [Syslog reference](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Syslog_reference.md)
 
 # Syslog reference
 This page contains configurations/tips on working with the rsyslog. Periodically, journaling notes that contain setup involving VyOS will also be linked on this page.
