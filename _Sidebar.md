@@ -124,7 +124,7 @@
 </details>
 
 <details>
-<summary>[[SEC-350]]</summary>    
+<summary>[[SEC-350 Home]]</summary>    
 <br>   
 
 **Week Technical Journals**
