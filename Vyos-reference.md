@@ -1,5 +1,3 @@
-Cant find something, check in the backup [Vyos reference](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_reference.md)
-
 # Vyos reference
 This page contains configurations/tips on working with the VyOS. Periodically, journaling notes that contain setup involving VyOS will also be linked on this page.
 
@@ -87,4 +85,6 @@ save
 ```
 
 
-## Linked journals
+***
+
+Cant find something, check in the backup [Vyos reference](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_reference.md)
