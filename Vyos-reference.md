@@ -1,5 +1,5 @@
 # Vyos reference
-This page contains configurations/tips on working with the VyOS. Periodically, journaling notes that contain setup involving VyOS will also be linked on this page.
+This page contains configurations/tips on working with the VyOS.
 
 **Table of contents**
 1. [Vyos configs](#vyos-configs)
