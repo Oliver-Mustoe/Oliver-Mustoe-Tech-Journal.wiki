@@ -17,7 +17,8 @@ Below is a dropdown with chronological details about each week in SEC-350
 <summary></summary>   
 
 ### Week 1
-* 
+* Added to my resources with [[Vyos reference]] and [[Syslog reference]]
+* Setup security routing and DMZ's in [[Lab 1.1 - Routing and DMZ]]
    
 </details>
 
