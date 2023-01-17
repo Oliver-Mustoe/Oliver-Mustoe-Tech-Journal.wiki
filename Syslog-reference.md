@@ -35,7 +35,7 @@ First, on the logging client, install rsyslog. For example, on a Redhat based cl
 sudo dnf install rsyslog 
 ```
 
-Then add the following line to a .conf file in `/etc/rsyslog.d`. For example, this tutorial will use a file called "sec350.conf".
+Then add the following line to a .conf file in `/etc/rsyslog.d`. For example, this tutorial will use a file called "sec350.conf". Replace `{LOG_server_IP}` with the IP of the logging server.
 ```
 user.notice @{LOG_server_IP}
 ```
@@ -56,6 +56,7 @@ To test Syslog, run the command `logger -t test SOMETHING` from your logging cli
 - https://firewalld.org/documentation/howto/open-a-port-or-service.html
 - https://firewalld.org/documentation/howto/reload-firewalld.html
 - https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/security_guide/sec-viewing_current_status_and_settings_of_firewalld
+
 
 ***
 
