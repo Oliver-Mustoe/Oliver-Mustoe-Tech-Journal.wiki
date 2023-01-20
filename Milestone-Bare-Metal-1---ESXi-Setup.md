@@ -1,5 +1,25 @@
 This page journals content related to NET/SEC/SYS-480 milestone 1.
 
+
+
+**Table of contents**
+
+1. [VM Inventory](#vm-inventory)
+
+2. [ESXi Installation](#esxi-installation)
+
+3. [ISOS and Networking](#isos-and-networking)
+
+4. [480-fw](#480-fw)
+
+5. [xubuntu and proof](#xubuntu-and-proof)
+   
+   1. [Milestone 1 proof](#milestone-1-proof)
+
+6. [Sources](#sources-for-all)
+
+
+
 ## VM Inventory
 
 - [xubuntu-wan](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/VM-Inventory/xubuntu-wan.md)
@@ -166,16 +186,10 @@ I then set the following customized settings with the following notes:
 
 ![image](https://user-images.githubusercontent.com/71083461/213784116-a5b8f085-f15f-4a69-a9a6-fbbf22d9fa09.png) ![image](https://user-images.githubusercontent.com/71083461/213784129-d6acb667-8594-4d16-ab47-f312387a201b.png)
 
-
-
 After reviewing the following matched the desired setup, clicked “FINISH”: ![image](https://user-images.githubusercontent.com/71083461/213784149-a26d0394-dd6f-4b8b-ba9c-6b02f27bf270.png)
-
-
 
 Then, from within the virtual machines menu, I selected and started the new virtual machine:
 ![image](https://user-images.githubusercontent.com/71083461/213784183-48d6c0e2-657c-4ee2-98ca-b1e6ae50fdbb.png)
-
-
 
 Then from the “Console” dropdown, I opened a console in a new tab, and logged into VyOS with the default user “vyos” with the password “vyos”. Once logged in, I started the VyOS install with the command:
 
@@ -185,14 +199,10 @@ Install image
 
 ![image](https://user-images.githubusercontent.com/71083461/213784211-dae52b64-92fd-4b9c-9d26-6148c85c9fc1.png)
 
-
-
 NOTE FOR VYOS INSTALL: By choosing default options, I mean the ones automatically selected when a user presses the Enter key at prompts (the answer within the brackets.)
 
 Along the install process, the only non-default option I would choose is the option that asks about destroying all data on /dev/sda, to which I would enter “yes”. Besides this, I answered with the Enter key:
 ![image](https://user-images.githubusercontent.com/71083461/213784233-e8f02b76-885e-4ce7-91d8-ff79aabfa32c.png)
-
-
 
 When prompted, I would then change the password for the vyos user.
 
@@ -213,8 +223,6 @@ save
 Result of above on the interfaces using the ```show interfaces``` command:
 ![image](https://user-images.githubusercontent.com/71083461/213784270-c91b5d97-cedb-4c0e-98cd-af7c9e3730f8.png)
 
-
-
 I then set eth0 to dhcp, and enabled ssh on the VM with the following commands (if already in configure mode from previous commands, skip initial “configure” command):
 
 ```
@@ -227,8 +235,6 @@ save
 
 Result of above using the `show` command:
 ![image](https://user-images.githubusercontent.com/71083461/213784325-f9c932c1-ef93-4577-85ff-7b3ada3c833c.png)
-
-
 
 Then I used the commands `exit` and `poweroff` to shutoff the VM.
 
@@ -320,6 +326,79 @@ I then finished, then I accessed the console for xubuntu, and followed this setu
 4. In “Installation type, chose to “Erase disk and install Xubuntu” (default), pressed “Install Now”  
    ![image](https://user-images.githubusercontent.com/71083461/213786734-04b7384d-87eb-4fc8-b67a-31845d9d3349.png)    
 5. When asked about disk changes, just continued on
+6. Selected “New York” timezone
+7. Setup the following user  
+   ![image](https://user-images.githubusercontent.com/71083461/213786750-4b24f844-6399-45c4-a5de-2968629cd973.png)  
+8. Once installation was complete, I chose to restart  
+   ![image](https://user-images.githubusercontent.com/71083461/213786768-f390dbf8-d8ab-4478-9223-39ae06e4d25b.png)  
+   NOTE: I did have to manually turn the VM off and on from the dashboard since the Logo to Xubuntu came up like it SHOULD have loaded, but after leaving it for 5 minutes and checking the performance graph on the VMs menu, I power cycled it. This solved the issue.
+
+With all of this set, I was met with a login screen and was able to login and use the Desktop:
+![image](https://user-images.githubusercontent.com/71083461/213786846-fe80d51b-f469-4e5b-b1ad-b65a7f9a8782.png)
+
+Then I ran the instructors provided [script](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-desktop.sh) to prepare ubuntu desktop for linked cloning:
+
+```bash
+sudo -i
+wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-desktop.sh
+chmod +x ubuntu-desktop.sh
+./ubuntu-desktop.sh
+```
+
+![image](https://user-images.githubusercontent.com/71083461/213786912-950add84-b230-443f-9f77-73d5448ccfbf.png)
+
+I then cleaned up with `rm` and shutdown the VM:  
+![image](https://user-images.githubusercontent.com/71083461/213786936-cf45749f-b627-48c7-bbfc-b53318181434.png)
+
+I would then go back to the VMs menu, select “Edit” and change the CD/DVD drive to “Host device”:
+![image](https://user-images.githubusercontent.com/71083461/213786974-cb1f6239-0a65-45dc-8b96-92972eb712e4.png)
+
+And then I would select “Actions” from the VMs menu and take a Base snapshot like the following:
+![image](https://user-images.githubusercontent.com/71083461/213786996-f4cacc3c-f4b0-4751-8bca-274693b5b805.png)
+NOTE: Seemingly anywhere on the VMs menu I can right click and get the same menu as “Actions”
+
+Afterwards I would go back to the VMs menu, select “Edit”, and set the network adapter to “480-WAN”
+![image](https://user-images.githubusercontent.com/71083461/213787032-203fdbdb-81c3-482f-99aa-960cac6e7e9b.png)
+
+I then powered on the system and ran the following commands as root to add a sudo user/add that user to the sudo group:
+
+```bash
+adduser olivermustoe
+usermod -aG sudo olivermustoe
+```
+
+Then I powercycled the VM, logged in as “olivermustoe” and removed the champuser user:
+
+```bash
+sudo userdel -r champuser
+```
+
+End result:
+![image](https://user-images.githubusercontent.com/71083461/213787079-8ce94884-20bf-4001-b98c-44119851002f.png)
+
+NOTE: Ran `userdel` command once before a power cycle, but it said the "champuser" account was used by a process, so I powercycled the machine again and was able to effectively remove the user with the same command.
+
+I then (from the network connections > wired connection 1) added the following static IP address:
+![image](https://user-images.githubusercontent.com/71083461/213787109-360572e2-8102-469d-841f-d67310151b7d.png)
+NOTE: Make sure that Method is set to “Manual” or else even if you have an address listed, xubuntu will still try for a DHCP address.
+
+I would also set my hostname to “xubuntu-wan” with the following command:
+
+```bash
+sudo hostnamectl set-hostname xubuntu-wan
+```
+
+**Reflection:**
+
+Having only setup 2 VMs, I can say that the process of manually setting up VMs can be a fun, but time-consuming process on ESXi. The install of xubuntu was very smooth, except for when I tried to restart the VM, it froze on startup. This may have been due to the installation media still being install?!? But after checking that the VM was not consuming resources for a good amount of time, I decided to power cycle it and it worked flawlessly from there! The instructore provided script was also very interesting to me, as I wonder if there are guides that exist to prep VMs for this, or it is just general Linux knowledge. As I go through the course, I might develop a resource for this if it becomes a bigger part of the course. With the base setup done, I can't wait to see any more additions we make to it/how we start automating the process in future weeks!
+
+#### Milestone 1 proof:
+
+![image](https://user-images.githubusercontent.com/71083461/213787148-605dd07a-01bd-4082-a548-8919f00077f4.png)
+
+# Sources for all:
+
+- https://www.techtarget.com/searchvmware/definition/VMware-vSphere
 6. Selected “New York” timezone
 7. Setup the following user  
    ![image](https://user-images.githubusercontent.com/71083461/213786750-4b24f844-6399-45c4-a5de-2968629cd973.png)  
