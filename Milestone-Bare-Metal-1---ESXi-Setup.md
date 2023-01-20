@@ -393,3 +393,7 @@ Having only setup 2 VMs, I can say that the process of manually setting up VMs c
 # Sources for all:
 
 - https://www.techtarget.com/searchvmware/definition/VMware-vSphere
+
+***
+
+Can't find something? Look in the [Backup file](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Milestone%20Bare%20Metal%201%20%20-%20ESXi%20Setup.md)
