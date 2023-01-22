@@ -20,8 +20,8 @@ Below is a dropdown with chronological details about each week in SEC-480
 #### 1/20/23
 * Created [[Milestone Bare Metal 1 - ESXi Setup]]
 #### 1/20/23 - 1/22/23
-* Worked on [[Milestone Bare Metal 1 - ESXi Setup]]
-* Tested video recordings
+* Polished [[Milestone Bare Metal 1 - ESXi Setup]]
+
    
 </details>
 
