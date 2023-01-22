@@ -3,7 +3,9 @@ This is my landing page for SEC-480, where you will find the following:
 ### Class description
 Taken from course [Canvas]():   
 ```
-PUT DESCRIPTION OF CLASS FROM SYLLABUS/LINK THE CANVAS LINK ABOVE TO CANVAS PAGE
+Welcome to NET/SEC/SYS480, an advanced CNCS course that explores late breaking topics in Security, Networking and Systems Administration.  This year's 
+course running will have a decidedly Systems Administration focus but will incorporate a good deal of Security and Virtual Networking concepts that you  
+likely have not seen before.  
 ```
 ***
 
@@ -30,8 +32,8 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 
 <summary></summary>  
  
-## .
-* .
+## VyOS
+* [[Vyos reference]]
    
 </details>
 
