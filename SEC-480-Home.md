@@ -19,8 +19,11 @@ Below is a dropdown with chronological details about each week in SEC-480
 * Finished Milestone 1 technical aspect, took notes of process for later Github Journal
 #### 1/20/23
 * Created [[Milestone Bare Metal 1 - ESXi Setup]]
-#### 1/20/23 - 1/22/23
+#### 1/20/23 - 1/21/23
 * Polished [[Milestone Bare Metal 1 - ESXi Setup]]
+### Week 2
+#### 1/22/23 - 1/23/23
+* Polished and filmed video for [[Milestone Bare Metal 1 - ESXi Setup]]
 
    
 </details>
