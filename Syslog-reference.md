@@ -88,7 +88,7 @@ Then, restart syslog, and from the logging client, execute the test seen in the 
 
 ![image](https://user-images.githubusercontent.com/71083461/214688669-8fbfa865-8083-4908-af01-05c1712ce1cf.png)
 
-Which will result in the message logged (after second command) in a folder for the clients hostname (shown in first command):
+Which will result in the message logged (shown in second command output) in a folder for the clients hostname (shown in first command output):
 
 ![image](https://user-images.githubusercontent.com/71083461/214689060-4af191b9-72d0-4120-b709-09409e925229.png)  
 
@@ -97,7 +97,6 @@ Which will result in the message logged (after second command) in a folder for t
 - https://firewalld.org/documentation/howto/open-a-port-or-service.html
 - https://firewalld.org/documentation/howto/reload-firewalld.html
 - https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/security_guide/sec-viewing_current_status_and_settings_of_firewalld
-
 
 ***
 
