@@ -22,6 +22,8 @@ Below is a dropdown with chronological details about each week in SEC-350
 
 ### Week2
 * Created a page about [[Time settings]]
+* Added to my [[Vyos reference]] and [[Syslog reference]]
+* Created a page dedicated to this weeks lab [[Lab 2.2 - Syslog Organization on log01]]
 </details>
 
 ***
