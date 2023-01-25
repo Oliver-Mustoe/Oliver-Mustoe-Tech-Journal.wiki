@@ -1,58 +1,104 @@
-This technical journal will cover/link to the following information:
+# Syslog reference
 
-1. [Augment your documentation to include how to change a vyos password](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Vyos-reference#change-password-for-vyos-user)
+This page contains configurations/tips on working with the rsyslog.
 
-2. [If you've not done so in your SYS classes, make sure to document how to use ssh keybased authentication.  Make this happen from mgmt01 to at least web01 or log01.](#ssh-keybased-authentication-setup)
+**Table of contents**
 
-3. [Address how to log authpriv messages on linux systems](#authpriv-logging-on-linux)
+1. [Configuring syslog service on logging server](#configuring-syslog-service-on-logging-server)
+2. [Configuring syslog service on logging client](#configuring-syslog-service-on-logging-client)
+3. [Custom log organization](#custom-log-organization)
 
-4. [your rsyslog documentation to cover the new drop in file configuration on the server as well as the changes to the web01 client to forward authentication events.](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Syslog-reference#custom-log-organization)
+## Configuring syslog service on logging server
 
-5. [Describe how to forward authentication events from vyos to a remote syslog server](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Vyos-reference#forward-authentication-messages-to-rsyslog)
-
-6. [Make sure to capture any difficulties or observations as reflections](#reflection)
-
-# SSH keybased authentication setup
-
-The following commands can be used for passwordless SSH:
+First, on the logging server, install "rsyslog" from your repository. Then, enable port 514 tcp/udp. For example on a Redhat server, the following commands would be used to install, setup firewall, and check the firewall:
 
 ```bash
-# Sets up keys
-ssh-keygen -t rsa -b 4096
-# Delivers keys to designated host
-ssh-copy-id -i ~/.ssh/id_rsa.pub {USER}@{IP}
-# Add key to ssh-agent (can add -t flag to specify time)
-ssh-add ~/.ssh/id_rsa.pub
+sudo dnf install rsyslog  
+firewall-cmd --permanent --zone=public --add-port=514/tcp  
+firewall-cmd --permanent --zone=public --add-port=514/udp  
+firewall-cmd --reload  
+firewall-cmd --list-all
 ```
 
-(**NOTES:** `{USER}@{IP}` is the user/ip of the host you wish to passwordless SSH into.)
+Then the following lines must be uncommented in `/etc/rsyslog.conf`:
+![image](https://user-images.githubusercontent.com/71083461/212767775-7454ce85-6b1d-4ec7-b525-7fed245863f7.png)
 
-Below shows the process of setting up SSH keybased authentication to a host with a user of "olivermustoe" and a IP of "172.16.50.5" (keys already generated):
-
-![image](https://user-images.githubusercontent.com/71083461/214702657-0064d95f-e8df-4e74-9d35-77b25cd5582f.png)
-
-# Authpriv logging on Linux
-
-**Prereqs**: Following information expects a [syslog client setup](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Syslog-reference#configuring-syslog-service-on-logging-client). Output of logs will be set according to the settings outlined in [Time settings](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Time-settings).
-
-Inside "/etc/rsyslod.d", add the following to the .conf file, in this case "sec350-client.conf". (First line should already exist)
-
-```
-authpriv.* @{LOG_server_IP}
-```
-
-![image](https://user-images.githubusercontent.com/71083461/214685204-580be8ee-e2ba-433a-8489-a34a680737e0.png)  
-
-Then the service should be restarted:
+Afterwards, restart the rsyslog service with the following command:
 
 ```bash
 sudo systemctl restart rsyslog
 ```
 
-After trying to login/successfully logging in, information should populate in "/var/log/remote-syslog/{HOSTNAME}/{DATE}.sshd.log" like the following:
+And then check if rsyslog is listening on the appropriate ports with the following command (image is desired output from a test server):
 
-![D3-new](https://user-images.githubusercontent.com/71083461/214685555-4bc59aca-ae3d-4d6e-b12b-8a7def74feec.PNG)
+```bash
+netstat -tupan | grep 514
+```
 
-# Reflection
+![image](https://user-images.githubusercontent.com/71083461/212768235-a94d145f-2ec0-40ef-804b-935fe4082250.png)
 
-This week in SEC-350 was a lighter, but still informative week compared to the last week. I have dealt with logging before, but usually in the context of troubleshooting a problem. Because the problem is not usually time sensitive, I have never thought to make any sort of logs more robust in the time zone management, so this is good info to know. During the custom log organization, one of my collogues had a problem with their logging not changing. One of the major differences I saw between his and mine was that I created the file initially as root, and effectively filled in the content via VIM (initially tried to cat redirect it into the file, but that ran into issues.) While I am unsure if those were the causes, I will perform the action in a similar manner moving forward to ensure I don't run into issues. I have used SSH key authentication many times in the past, but never did it when it wasn't a requirement for the lab. As I move forward through the course, I will make sure to add this to my designated machines for faster system administration.
+## Configuring syslog service on logging client
+
+First, on the logging client, install rsyslog. For example, on a Redhat based client the following would be run:
+
+```bash
+sudo dnf install rsyslog 
+```
+
+Then add the following line to a .conf file in `/etc/rsyslog.d`. For example, this tutorial will use a file called "sec350.conf". Replace `{LOG_server_IP}` with the IP of the logging server.
+
+```bash
+user.notice @{LOG_server_IP}
+```
+
+**IN THE ABOVE LINE:**
+
+* user=syslog facility
+* notice=syslog priority
+* @=UDP (@@=TCP)
+
+Example configuration (file should be edited with proper permissions!):
+![image](https://user-images.githubusercontent.com/71083461/212943446-58e2143f-b867-4f8a-9c89-1c4801f127c9.png)
+
+To test Syslog, run the command `logger -t test SOMETHING` from your logging client. This should appear in the logging server's `/var/log/messages` file. Below is a test showing the logging server "log01-oliver" receiving the test "TESTFROMWEB01TOLOG01" from "web01-oliver", a logging client:
+![image](https://user-images.githubusercontent.com/71083461/212769825-b12dfe85-7b96-46f6-9c12-1355314d2d61.png)
+
+## Custom log organization
+
+First, on the logging server, comment out the following lines inside "/etc/rsyslog.conf":
+
+![image](https://user-images.githubusercontent.com/71083461/214687950-57827681-960f-41fd-83ef-268275c863fe.png)  
+
+Then create a .conf file, such as “03-sec350.conf”, in /etc/rsyslog.d **AS ROOT**. Give it the following [instructor provided content](https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf):
+
+```
+module(load="imudp")
+input(type="imudp" port="514" ruleset="RemoteDevice")
+template(name="DynFile" type="string"
+    string="/var/log/remote-syslog/%HOSTNAME%/%$YEAR%.%$MONTH%.%$DAY%.%PROGRAMNAME%.log"
+)
+ruleset(name="RemoteDevice"){
+    action(type="omfile" dynaFile="DynFile")
+}
+```
+
+![image](https://user-images.githubusercontent.com/71083461/214688465-af6b3636-97a5-4d9d-8ef6-efa03aa3e69e.png)  
+
+Then, restart syslog, and from the logging client, execute the test seen in the screenshot below:
+
+![image](https://user-images.githubusercontent.com/71083461/214688669-8fbfa865-8083-4908-af01-05c1712ce1cf.png)
+
+Which will result in the following being logged:
+
+![image](https://user-images.githubusercontent.com/71083461/214689060-4af191b9-72d0-4120-b709-09409e925229.png)  
+
+## Sources:
+
+- https://firewalld.org/documentation/howto/open-a-port-or-service.html
+- https://firewalld.org/documentation/howto/reload-firewalld.html
+- https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/security_guide/sec-viewing_current_status_and_settings_of_firewalld
+
+
+***
+
+Cant find something, check in the backup [Syslog reference](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Syslog_reference.md)
