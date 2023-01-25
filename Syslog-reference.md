@@ -63,13 +63,13 @@ Example configuration (file should be edited with proper permissions!):
 To test Syslog, run the command `logger -t test SOMETHING` from your logging client. This should appear in the logging server's `/var/log/messages` file. Below is a test showing the logging server "log01-oliver" receiving the test "TESTFROMWEB01TOLOG01" from "web01-oliver", a logging client:
 ![image](https://user-images.githubusercontent.com/71083461/212769825-b12dfe85-7b96-46f6-9c12-1355314d2d61.png)
 
-# Custom log organization
+## Custom log organization
 
 First, on the logging server, comment out the following lines inside "/etc/rsyslog.conf":
 
 ![image](https://user-images.githubusercontent.com/71083461/214687950-57827681-960f-41fd-83ef-268275c863fe.png)  
 
-Then create a .conf file, such as “03-sec350.conf”, in /etc/rsyslog.d **AS ROOT**. Give it the following [instructor provided content](https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf):
+Then create a .conf file, such as “03-sec350.conf”, in /etc/rsyslog.d **AS ROOT**. Gave it the following [instructor provided content](https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf):
 
 ```
 module(load="imudp")
