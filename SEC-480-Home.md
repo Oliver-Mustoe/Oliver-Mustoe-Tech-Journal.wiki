@@ -24,6 +24,9 @@ Below is a dropdown with chronological details about each week in SEC-480
 ### Week 2
 #### 1/22/23 - 1/23/23
 * Polished and filmed video for [[Milestone Bare Metal 1 - ESXi Setup]]
+### Week 2
+* Created and finished [[Milestone 2- AD]]
+* Created and finished [[Milestone 3 - vCenter]]
 
    
 </details>
