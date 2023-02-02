@@ -42,7 +42,10 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 
 ## [Network diagrams](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/tech_journal_backups/SEC-350/Network_diag)
 * [1/24/23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Network_diag/diagram_1-24-23.md)
-   
+
+## Wazuh
+* [[Wazuh reference]]
+
 </details>
 
 ***
