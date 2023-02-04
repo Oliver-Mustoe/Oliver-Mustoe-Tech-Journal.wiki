@@ -27,6 +27,8 @@ Below is a dropdown with chronological details about each week in SEC-480
 ### Week 2
 * Created and finished [[Milestone 2- AD]]
 * Created and finished [[Milestone 3 - vCenter]]
+### Week 3
+* Created and finished [[Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones]]
 
    
 </details>
