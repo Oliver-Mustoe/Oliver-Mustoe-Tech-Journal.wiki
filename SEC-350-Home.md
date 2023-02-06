@@ -29,6 +29,11 @@ Below is a dropdown with chronological details about each week in SEC-350
 - Updated references from labs
 - Created [[Wazuh reference]]
 - Updated network diagram (plan to keep upgrading this as we add new boxes)
+
+### Week 4
+- Create a page dedicated to this weeks lab [[Lab 4.1 - Network Firewalls 1]]
+- Started planning for the [[Assessment]]
+
 </details>
 
 ***
