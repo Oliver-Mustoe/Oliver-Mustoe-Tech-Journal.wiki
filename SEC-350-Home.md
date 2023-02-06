@@ -24,6 +24,11 @@ Below is a dropdown with chronological details about each week in SEC-350
 * Created a page about [[Time settings]]
 * Added to my [[Vyos reference]] and [[Syslog reference]]
 * Created a page dedicated to this weeks lab [[Lab 2.2 - Syslog Organization on log01]]
+
+### Week 3
+- Updated references from labs
+- Created [[Wazuh reference]]
+- Updated network diagram (plan to keep upgrading this as we add new boxes)
 </details>
 
 ***
@@ -53,3 +58,6 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 ### Ordered Technical journals
 Below are journal pages for technical processes ordered first to last in order of completion:   
 * .
+
+### Current network architecture (1/30/23)
+![image](https://user-images.githubusercontent.com/71083461/217070114-b5c92891-545d-43cc-af4e-a2f09a917e6a.png)
