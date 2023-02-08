@@ -64,5 +64,6 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 Below are journal pages for technical processes ordered first to last in order of completion:   
 * .
 
+***
 ### Current network architecture (1/30/23)
 ![image](https://user-images.githubusercontent.com/71083461/217070114-b5c92891-545d-43cc-af4e-a2f09a917e6a.png)
