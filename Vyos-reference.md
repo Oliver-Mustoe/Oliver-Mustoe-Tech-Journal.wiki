@@ -11,14 +11,15 @@ This page contains configurations/tips on working with the VyOS.
 
 ## Vyos configs:
 
-Current VyOS config (All VyOS hosts): W3 -- [1-31-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/1-31-23.md)
+Current VyOS config (All VyOS hosts): W4 -- [2-8-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/2-8-23.md)
 
 Old VyOS configs:
 
+- W3 -- [1-31-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/1-31-23.md)
 - W2 -- [1-25-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/1-25-23.md)
 - W1 -- [1-16-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/1-16-23.md)
 
-Configuration acquired with running the following on a VyOS system:
+Configuration acquired by running the following on a VyOS system or running [my script](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-350/FirewallExporter.sh) with `./FirewallExporter.sh 192.168.1.1 192.168.1.2`:
 
 ```
 show configuration commands | grep -v "syslog\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
@@ -113,8 +114,6 @@ save
 
   **^ NOTE FOR ABOVE:** `{LOGGING_SERVER_IP}` is the IP of the server you wish to forward syslog messages too. For more information about setting up a syslog logging server, see [here](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Syslog-reference)
 
-
-
 ### Configure RIP:
 
 ```
@@ -126,8 +125,6 @@ save
 ```
 
 **^ NOTE FOR ABOVE:** First set command enables RIP on the interface AND sets the network configured for the interface to be advertised, second sets what additional network to advertise
-
-
 
 ### Create Firewall Zones:
 
@@ -152,8 +149,6 @@ save
 ```
 
 **^ NOTE FOR ABOVE:** Create one zone per interface, for example with a WAN, LAN, DMZ setup you would run the above command with the name, `WAN` for example, set to the interface it is supposed to go to, `eth0` for example. Number of firewalls should be zone*2 (two interfaces/zone = 2 firewalls, three interfaces/zones = 6 firewalls, etc.)
-
-
 
 ### Create Firewall Rules:
 
@@ -198,19 +193,13 @@ Below is a collection of helpful firewall rules, each of these should be began w
       set firewall name {NAME1-TO-NAME2} 1 state established enable
       ```
 
-
-
 ## Debugging
 
 ### Firewalls
 
 Firewalls can be tricky, as it can get very confusing very quickly about what is going where to who.
 
-
-
 When making firewalls/zones, make sure to use a coherent naming scheme and, for convience, name the firewalls ZONE-to-ZONE to make it easier to debug.
-
-
 
 Some debugging commands below, output will differe depending if `configure` has been run or not (found it to be more helpful in config mode!):
 
@@ -220,8 +209,6 @@ show firewall
 # Show all of the zones
 show zone
 ```
-
- 
 
 Below shows the commands needed to be run to setup fw-mgmt in my environment (see the [Current network architecture](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/SEC-350-Home#current-network-architecture-13023)) for an in production example:
 
@@ -270,8 +257,6 @@ set firewall name MGMT-to-LAN rule 20 action accept
 commit
 save
 ```
-
-
 
 ## Sources
 
