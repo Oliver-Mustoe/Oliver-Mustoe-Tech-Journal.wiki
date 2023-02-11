@@ -31,8 +31,8 @@ Below is a dropdown with chronological details about each week in SEC-480
 * Created and finished [[Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones]]
 ### Week 4
 * Noticed that I unfortunately, in the process of automating my documentation process, was accidently uploading pictures with lower quality (.gif instead of .png) in my documentation. This affected Milestones 2-4. After reviewing the milestones, I believe that the images are still legible aka you can still derive the needed information. In case this does affect the ability to see the pictures accurately, I have uploaded the used images for the milestones as a reference in the following folders (images go by 2's in order from top to bottom on the Milestone page. Milestone 2 and 3 are combined)
-- [Milestone 2 and 3 images](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/tech_journal_backups/SEC-480/Image_reference/Milestone%202%20and%203%20images)
-- [Milestone 4 images](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images)
+  - [Milestone 2 and 3 images](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/tech_journal_backups/SEC-480/Image_reference/Milestone%202%20and%203%20images)
+  - [Milestone 4 images](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images)
    
 </details>
 
