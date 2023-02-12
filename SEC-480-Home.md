@@ -37,6 +37,7 @@ Below is a dropdown with chronological details about each week in SEC-480
   - [[Rev-Milestone 2- AD]]
   - [[Rev-Milestone 3 - vCenter]]
   - [[Rev-Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones]]
+- Created and finished [[Milestone 5 - 480-utils.psm1]]
    
 </details>
 
