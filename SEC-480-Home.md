@@ -57,7 +57,7 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 ***
 
 ### Ordered Technical journals
-Below are journal pages for technical processes ordered first to last in order of completion:   
+Below are journal pages for technical processes ordered first to last in order of completion (non-revised versions for M2-4 can be found in the chronological journal):   
 * [[Milestone Bare Metal 1 - ESXi Setup]]
 * [Rev-Milestone 2- AD](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Rev-Milestone-2--AD)
 * [Rev-Milestone 3 - vCenter](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Rev-Milestone-3---vCenter)
