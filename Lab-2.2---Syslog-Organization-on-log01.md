@@ -22,7 +22,7 @@ ssh-keygen -t rsa -b 4096
 # Delivers keys to designated host
 ssh-copy-id -i ~/.ssh/id_rsa.pub {USER}@{IP}
 # Add key to ssh-agent (can add -t flag to specify time)
-ssh-add ~/.ssh/id_rsa.pub
+ssh-add ~/.ssh/id_rsa
 ```
 
 (**NOTES:** `{USER}@{IP}` is the user/ip of the host you wish to passwordless SSH into.)
