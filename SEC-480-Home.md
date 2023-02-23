@@ -1,6 +1,6 @@
 # Welcome to my SEC-480 Tech Journal!!!
 This is my landing page for SEC-480, where you will find the following:
-### Class description
+### <img src="https://raw.githubusercontent.com/Oliver-Mustoe/Oliver-Mustoe/main/git_images/Champlain_College_seal.png" width="15"> Class description
 Taken from course [Canvas]():   
 ```
 Welcome to NET/SEC/SYS480, an advanced CNCS course that explores late breaking topics in Security, Networking and Systems Administration.  This year's 
@@ -9,12 +9,12 @@ likely have not seen before.
 ```
 ***
 
-### Chronological Journal for SEC-480
+### :book: Chronological Journal for SEC-480
 Below is a dropdown with chronological details about each week in SEC-480
 <details>  
 <summary></summary>   
 
-### Week 1
+### :date: Week 1
 #### 1/18/23
 * Finished Milestone 1 technical aspect, took notes of process for later Github Journal
 #### 1/20/23
@@ -24,12 +24,12 @@ Below is a dropdown with chronological details about each week in SEC-480
 ### Week 2
 #### 1/22/23 - 1/23/23
 * Polished and filmed video for [[Milestone Bare Metal 1 - ESXi Setup]]
-### Week 2
+### :date: Week 2
 * Created and finished [[Milestone 2- AD]]
 * Created and finished [[Milestone 3 - vCenter]]
-### Week 3
+### :date: Week 3
 * Created and finished [[Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones]]
-### Week 4
+### :date: Week 4
 * Noticed that I unfortunately, in the process of automating my documentation process, was accidently uploading pictures with lower quality (.gif instead of .png) in my documentation. This affected Milestones 2-4. After reviewing the milestones, I believe that the images are still legible aka you can still derive the needed information. In case this does affect the ability to see the pictures accurately, I have uploaded the used images for the milestones as a reference in the following folders (images go by 2's in order from top to bottom on the Milestone page. Milestone 2 and 3 are combined)
   - [Milestone 2 and 3 images](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/tech_journal_backups/SEC-480/Image_reference/Milestone%202%20and%203%20images)
   - [Milestone 4 images](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images)
@@ -43,7 +43,7 @@ Below is a dropdown with chronological details about each week in SEC-480
 
 ***
 
-### Helpful references for SEC-480
+### :open_file_folder: Helpful references for SEC-480
 Below are resources  for concepts/tools/ideas that I found helpful while completing assignments (in the dropdown)
 <details>  
 
@@ -56,7 +56,7 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 
 ***
 
-### Ordered Technical journals
+### :receipt: Ordered Technical journals
 Below are journal pages for technical processes ordered first to last in order of completion (non-revised versions for M2-4 can be found in the chronological journal):   
 * [[Milestone Bare Metal 1 - ESXi Setup]]
 * [Rev-Milestone 2- AD](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Rev-Milestone-2--AD)
