@@ -4,14 +4,14 @@ Also reference [[DefaultJournalPageStyleGuide]]
 ***
 # Welcome to my XXX Tech Journal!!!
 This is my landing page for XXX, where you will find the following:
-### Class description
+### <img src="https://raw.githubusercontent.com/Oliver-Mustoe/Oliver-Mustoe/main/git_images/Champlain_College_seal.png" width="15"> Class description
 Taken from course [Canvas]():   
 ```
 PUT DESCRIPTION OF CLASS FROM SYLLABUS/LINK THE CANVAS LINK ABOVE TO CANVAS PAGE
 ```
 ***
 
-### Chronological Journal for XXX
+### :book: Chronological Journal for XXX
 Below is a dropdown with chronological details about each week in XXX
 <details>  
 <summary></summary>   
@@ -23,7 +23,7 @@ Below is a dropdown with chronological details about each week in XXX
 
 ***
 
-### Helpful references for XXX
+### :open_file_folder: Helpful references for XXX
 Below are resources  for concepts/tools/ideas that I found helpful while completing assignments (in the dropdown)
 <details>  
 
@@ -36,7 +36,7 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 
 ***
 
-### Ordered Technical journals
+### :receipt: Ordered Technical journals
 Below are journal pages for technical processes ordered first to last in order of completion:   
 * .
 
@@ -44,5 +44,6 @@ Below are journal pages for technical processes ordered first to last in order o
 ***
 | Version | Comments                                              | Date   |
 |---------|-------------------------------------------------------|--------|
-| v1.1    | Expanding tools | 1/16/22 |
-| v1.0    | Initial default formatting for landing pages | 9/2/22 |
+| v2      | Emoji                                                 | 2/22/22 |
+| v1.1    | Expanding tools                                       | 1/16/22 |
+| v1.0    | Initial default formatting for landing pages          | 9/2/22 |
