@@ -16,7 +16,7 @@ Below is a dropdown with chronological details about each week in XXX
 <details>  
 <summary></summary>   
 
-### Week 1
+### :date: Week 1
 * [[DefaultJournalPageGuide]]
    
 </details>
