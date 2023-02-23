@@ -56,6 +56,12 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 ## :bookmark_tabs: Wazuh
 * [[Wazuh reference]]
 
+## :bookmark_tabs: SSH keys
+* [[SSH keys reference]]
+
+## :bookmark_tabs: Netplan
+* [[Netplan reference]]
+
 </details>
 
 ***
