@@ -1,5 +1,5 @@
 This is a wiki containing tech journals with the purpose of reusing the information in later assignments.
-## Classes:
+## :books: Classes:
 <details>
 <summary>SYS255 Journals</summary>
 <br>   
@@ -47,7 +47,7 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 * [[SEC-480 Home]]
 
 
-## Extras
+## :toolbox: Extras
 <details>
 <summary>Tool references</summary>
 <br>   
@@ -73,7 +73,7 @@ Below is curated technical journals that cover tools related to password guessin
 * [[Tips & Tricks]]
 * [How to make ssh-keys for github](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
 
-## Default formatting
+## :clipboard: Default formatting
 * [[DefaultLandingPage]]
 * [[DefaultJournalPageStyleGuide]]
 * [[DefaultNotesPage]]
