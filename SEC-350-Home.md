@@ -34,6 +34,15 @@ Below is a dropdown with chronological details about each week in SEC-350
 - Create a page dedicated to this weeks lab [[Lab 4.1 - Network Firewalls 1]]
 - Started planning for the [[Assessment]]
 
+### 📆 Week 5
+- Worked with osquery with a partner, link to [group created documentation](https://paul-gleason.gitbook.io/sec-350-enterprise-and-network-security-controls-1/projects/osquery)
+
+### 📆 Week 6
+- Made [SSH keys reference](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/SSH-keys-reference)
+- Made [Netplan reference](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Netplan-reference)
+- Updated my Network diagram
+- Created a dedicated listing for [[Lab 6.1 Port Forwarding and Jump Boxes]]
+
 </details>
 
 ***
