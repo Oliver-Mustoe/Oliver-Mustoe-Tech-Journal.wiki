@@ -11,10 +11,13 @@ This page contains configurations/tips on working with the VyOS.
 
 ## Vyos configs:
 
-Current VyOS config (All VyOS hosts): W4 -- [2-8-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/2-8-23.md)
+Current SEC-350 VyOS config (All VyOS hosts): W6 -- [2-23-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/2-8-23.md)
+
+
 
 Old VyOS configs:
 
+- W4 -- [2-8-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/2-8-23.md)
 - W3 -- [1-31-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/1-31-23.md)
 - W2 -- [1-25-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/1-25-23.md)
 - W1 -- [1-16-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/1-16-23.md)
@@ -128,7 +131,7 @@ commit
 save
 ```
 
-**^ NOTE FOR ABOVE:** The destination port is what a user is TRYING TO CONNECT TO, when they do on the inbound-interface/protocol - it will be translated to a request going to the translation address on the tranlation port A.K.A it translates the users request to point to a certain IP on a certain port if the request is on a certain port/interface.
+**^ NOTE FOR ABOVE:** The destination port is what a user is TRYING TO CONNECT TO, when they do on the inbound-interface/protocol - it will be translated to a request going to the translation address on the translation port A.K.A it translates the users request to point to a certain IP on a certain port if the request is on a certain port/interface. Could in theory also have a destination address with or without a destination port.
 
 ### Forward authentication messages to rsyslog
 
@@ -300,6 +303,7 @@ save
 
 - https://docs.vyos.io/en/latest/configuration/service/dns.html
 - [The night of living dead protocols: RIPv2](https://blog.vyos.io/the-night-of-living-dead-protocols-ripv2)
+- [NAT &mdash; VyOS 1.3.x (equuleus) documentation](https://docs.vyos.io/en/equuleus/configuration/nat/index.html)
 
 ***
 
