@@ -42,6 +42,9 @@ Below is a dropdown with chronological details about each week in SEC-480
 ### :date: Week 5 & 6
 - Created and finished [[Milestone 6 - Blue Network and vyos Provisioning with Ansible]]
 
+### :date: Week 8
+- Created and finished [[Milestone 7 - Deploying and Post Provisioning of BlueX Linux Servers]]
+
 </details>
 
 ***
