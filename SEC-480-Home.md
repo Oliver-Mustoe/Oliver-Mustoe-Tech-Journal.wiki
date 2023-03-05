@@ -10,7 +10,7 @@ likely have not seen before.
 ***
 
 ### :book: Chronological Journal for SEC-480
-Below is a dropdown with chronological details about each week in SEC-480
+Below is a dropdown with chronological details about each week in SEC-480 (if commands dont work, try retyping the spaces)
 <details>  
 <summary></summary>   
 
