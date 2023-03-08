@@ -1,5 +1,5 @@
 This is a wiki containing tech journals with the purpose of reusing the information in later assignments.
-## :books: Classes:
+## :books: Classes
 <details>
 <summary>SYS255 Journals</summary>
 <br>   
