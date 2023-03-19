@@ -5,8 +5,8 @@ This page journals content related to NET/SEC/SYS-480 milestone 8.
 **Table of contents**
 
 1. [480-utils updates](#480-utils-updates)
-2. [8.1 Splunk Enterprise Installation](#8.1-splunk-enterprise-installation)
-3. [8.2 Splunk Forwarder installation](#8.2-splunk-forwarder-installation)
+2. [8.1 Splunk Enterprise Installation](#81-splunk-enterprise-installation)
+3. [8.2 Splunk Forwarder installation](#82-splunk-forwarder-installation)
 4. [Milestone 8 reflection](#milestone-8-reflection)
 5. [Created files](#created-files)
 6. [Sources for Milestone 8](#sources-for-milestone-8)
