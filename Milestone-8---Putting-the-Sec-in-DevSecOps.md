@@ -175,7 +175,7 @@ cp -r ~/Downloads/splunk-add-on-for-unix-and-linux_880.tgz files/splunk/
 
 Then I created a Ansible script/Inventory ([splunk-enterprise-setup.yaml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/splunk-enterprise-setup.yaml)) to do the following:
 
-1. Install Splunk onto the Splunk VM with the following parameters (see [here](milestone-8.md#created-files) for the created files list):
+1. Install Splunk onto the Splunk VM with the following parameters (see [here](#created-files) for the created files list):
    1. Hostname: splunk
    2. IP: 10.0.5.200/24
    3. Create a splunk service user
@@ -205,7 +205,7 @@ I chose to use ubuntu-1 (10.0.5.30/24) as my Splunk forwarder, where in its logs
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
 
-I then created an Ansible script ([splunk-forwarder-setup.yaml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/splunk-forwarder-setup.yaml))/Updated my splunk-inventory for the following requirements (see [here](milestone-8.md#created-files) for the created files list):
+I then created an Ansible script ([splunk-forwarder-setup.yaml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/splunk-forwarder-setup.yaml))/Updated my splunk-inventory for the following requirements (see [here](#created-files) for the created files list):
 
 1. Install the Splunk universal forwarder on ubuntu-1
 2. Have the configuration on ubuntu-1 sends logs to the 480 index
