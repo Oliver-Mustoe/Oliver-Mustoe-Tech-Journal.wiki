@@ -25,7 +25,7 @@ Deploy-Clone -LinkedClone -VMName ubuntu.22.04.1.base -CloneVMName splunk -defau
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/.gitbook/assets/image (3) (2).png" alt=""><figcaption></figcaption></figure>
 
-Then in my 480-utils function, I added the following function to allow the editing of deployed VMs:
+Then in my [480-utils](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/Modules/480-utils/480-utils.psm1) function, I added the following function to allow the editing of deployed VMs:
 
 ```powershell
 function Edit-VMs ([string]$defaultJSON="",[string]$VM="",[int]$CPU=0,[int]$Memory=0) {
