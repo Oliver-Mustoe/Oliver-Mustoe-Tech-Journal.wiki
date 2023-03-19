@@ -1,5 +1,3 @@
-# Milestone 8
-
 This page journals content related to NET/SEC/SYS-480 milestone 8.
 
 **Table of contents**
