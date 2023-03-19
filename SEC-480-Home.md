@@ -47,7 +47,7 @@ Below is a dropdown with chronological details about each week in SEC-480 (if co
 - Noticed that for some reason in my conversion process sometimes non-breaking spaces are inserted where just spaces should be, luckily it seems that when Github processes the non-breaking spaces for either wiki or code, they become spaces so the commands work (only doesnt work if you go into wiki > edit it > copy the command.) The non-breaking spaces are converted to regular spaces in wiki non-editing, markdowns in code, AND raw code. I dont know how these spaces got into my markdown, but they appear completely like spaces on most terminals BUT completely breaks the commands in them. I will fix this for the next milestone, but from testing I believe that **all code blocks on Github are good**. This might be the issue but I am going to investigate this issue more. **FUTURE NOTE FOR SELF: IF COMMANDS ARENT WORKING, RETYPE THE SPACES IN THE TERMINAL**
   - Moral of the story, check all of the code blocks
 ### :date: Week 9/10
-- Created and finished [Milestone 8 - Putting the Sec in DevSecOps]
+- Created and finished [[Milestone 8 - Putting the Sec in DevSecOps]]
 </details>
 
 
