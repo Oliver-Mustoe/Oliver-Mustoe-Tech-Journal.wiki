@@ -232,17 +232,17 @@ The steps for creating the Splunk enterprise and forwarder was a very mixed proc
 
 1.  [splunk-enterprise-setup.yaml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/splunk-enterprise-setup.yaml)
 
-    1. A ansible playbook to fully provision a ubuntu VM from linked state to being a splunk enterprise server (first part of script shown):
+    1. An ansible playbook to fully provision a ubuntu VM from linked state to being a splunk enterprise server (first part of script shown):
 
     <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/.gitbook/assets/image (10).png" alt=""><figcaption></figcaption></figure>
 2.  [splunk-forwarder-setup.yaml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/splunk-forwarder-setup.yaml)
 
-    1. A ansible playbook to provision a configured ubuntu VM with a splunk forwarder (first part of script shown):
+    1. An ansible playbook to provision a configured ubuntu VM with a splunk forwarder (first part of script shown):
 
     <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 3.  [splunk-inventory.yaml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/inventories/splunk-inventory.yaml)
 
-    1. A ansible inventory of both the enterprise and forwarder machines as well as needed variables:
+    1. An ansible inventory of both the enterprise and forwarder machines as well as needed variables:
 
     <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 4.  [user-seed.j2](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/files/splunk/user-seed.j2)
