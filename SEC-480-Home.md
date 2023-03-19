@@ -48,6 +48,9 @@ Below is a dropdown with chronological details about each week in SEC-480 (if co
   - Moral of the story, check all of the code blocks
 </details>
 
+### :date: Week 9/10
+- Created and finished [Milestone 8 - Putting the Sec in DevSecOps]
+
 ***
 
 ### :open_file_folder: Helpful references for SEC-480
