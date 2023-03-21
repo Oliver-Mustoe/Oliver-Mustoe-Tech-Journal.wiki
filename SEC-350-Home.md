@@ -80,5 +80,6 @@ Below are journal pages for technical processes ordered first to last in order o
 * .
 
 ***
-### :globe_with_meridians: Current network architecture (1/30/23)
-![image](https://user-images.githubusercontent.com/71083461/217070114-b5c92891-545d-43cc-af4e-a2f09a917e6a.png)
+### :globe_with_meridians: Current network architecture (3/20/23)
+![OliverMustoeNetworkDiagram_Assignment 9 1 - Technical Drawing Week 9-1](https://user-images.githubusercontent.com/71083461/226496849-af883b3a-a459-49b9-aa89-cc66e04f12d0.png)
+
