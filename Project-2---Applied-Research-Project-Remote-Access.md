@@ -5,9 +5,17 @@ This document is a guide to fully installing/setting up Wireguard to allow a rem
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-350/PROJ_2/.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
 
-
 **Table of contents:**
-
+1. [MGMT02 setup commands](#mgmt02-setup-commands)
+2. [Firewall setup commands](#firewall-setup-commands)
+   1. [edg01](#edge01)
+   2. [fw-mgmt](#fw-mgmt)
+3. [Jump setup](#jump-setup)
+   1. [Automatic](#automatic)
+   2. [Manual](#manual)
+4. [Traveler setup](#traveler-setup)
+5. [Pros vs Cons of Wireguard](#pros-vs-cons-of-wireguard)
+6. [Sources](#sources)
 ****
 
 ## MGMT02 setup commands
