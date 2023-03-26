@@ -69,7 +69,7 @@ save
 
 
 
-### **Fw-mgmt:**
+### **fw-mgmt:**
 
 ```
 configure
