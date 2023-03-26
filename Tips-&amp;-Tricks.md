@@ -50,3 +50,14 @@ Indicates comments (```<!---``` is start and ```--->``` is end):
 
 --->
 ```
+
+***
+Instead of `wget` in Powershell, use the following will increase the speed BY A LOT:
+```
+(New-Object Net.WebClient).DownloadFile("{LINK TO DOWNLOAD}", "{OUTFILE}")
+```
+
+Like for example, the following will download and install Wireguard:
+```
+(New-Object Net.WebClient).DownloadFile("https://download.wireguard.com/windows-client/wireguard-installer.exe", "$env:temp\wireguard-installer.exe") | Start-Process "$env:temp\wireguard-installer.exe"
+```
