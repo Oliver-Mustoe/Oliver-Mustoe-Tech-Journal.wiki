@@ -32,7 +32,7 @@ Below is a dropdown with chronological details about each week in SEC-350
 
 ### 📅 Week 4
 - Create a page dedicated to this weeks lab [[Lab 4.1 - Network Firewalls 1]]
-- Started planning for the [[Assessment]]
+- Started planning for the [Assessment](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/SEC-350/ASSESSMENT)
 
 ### 📆 Week 5
 - Worked with osquery with a partner, link to [group created documentation](https://paul-gleason.gitbook.io/sec-350-enterprise-and-network-security-controls-1/projects/osquery)
