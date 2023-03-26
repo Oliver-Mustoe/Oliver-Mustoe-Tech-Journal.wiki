@@ -43,6 +43,8 @@ Below is a dropdown with chronological details about each week in SEC-350
 - Updated my Network diagram
 - Created a dedicated listing for [[Lab 6.1 Port Forwarding and Jump Boxes]]
 
+### 📆 Week 10
+- Worked on and finished [[Project 2 - Applied Research Project Remote Access]]
 </details>
 
 ***
