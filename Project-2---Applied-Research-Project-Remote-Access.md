@@ -219,17 +219,17 @@ From the Wireguard GUI click "Add Tunnel" > Select the client.conf file > Open >
 
 Selecting the tunnel:
 
-<figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-350/PROJ_2/.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+![image](https://user-images.githubusercontent.com/71083461/228878279-5bc1aceb-54d8-41f1-be20-d525aaabd3e4.png)
 
 
 
 Activated tunnel:
 
-<figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-350/PROJ_2/.gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
+![image](https://user-images.githubusercontent.com/71083461/228878374-32076e1b-20df-456e-a363-a9ba8e5c5bb5.png)
 
 Then you can open an RDP session to 172.16.200.11 by setting the RDP client to the IP 192.168.0.1 (shown below is a RDP session into mgmt02 and pinging 192.168.0.1 to show successful VPN connectivity):
 
-<figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-350/PROJ_2/.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+![image](https://user-images.githubusercontent.com/71083461/228878569-e1bfc93a-dd78-4a79-92c8-12f17717c8ad.png)
 
 ## Pros vs Cons of Wireguard:
 
