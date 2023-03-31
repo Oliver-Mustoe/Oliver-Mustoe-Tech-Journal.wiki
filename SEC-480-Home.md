@@ -36,7 +36,7 @@ Below is a dropdown with chronological details about each week in SEC-480 (if co
 * Leveraging some [Python code](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/SEC-480/Misc/Image_fixer), I was able to revise M2-4 with the uploaded images, should be cross referenced with the corresponding Milestone incase of picture malfunction
   - [[Rev-Milestone 2- AD]]
   - [[Rev-Milestone 3 - vCenter]]
-  - [[Rev-Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones]]
+<!--  - [[Rev-Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones]] -->
 - Created and finished [[Milestone 5 - 480-utils.psm1]]
 
 ### :date: Week 5 & 6
@@ -72,7 +72,7 @@ Below are journal pages for technical processes ordered first to last in order o
 * [[Milestone Bare Metal 1 - ESXi Setup]]
 * [Rev-Milestone 2- AD](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Rev-Milestone-2--AD)
 * [Rev-Milestone 3 - vCenter](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Rev-Milestone-3---vCenter)
-* [Rev-Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Rev-Milestone-4---VCenter-AD-Integration%2C-PowerCLI-and-Linked-Clones)
+* [[Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones]] - needs revision fixed
 * [[Milestone 5 - 480-utils.psm1]]
 * [[Milestone 6 - Blue Network and vyos Provisioning with Ansible]]
 * [[Milestone 7 - Deploying and Post Provisioning of BlueX Linux Servers]]
