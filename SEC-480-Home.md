@@ -25,8 +25,7 @@ Below is a dropdown with chronological details about each week in SEC-480 (if co
 #### 1/22/23 - 1/23/23
 * Polished and filmed video for [[Milestone Bare Metal 1 - ESXi Setup]]
 ### :date: Week 2
-* Created and finished [[Milestone 2- AD]]
-* Created and finished [[Milestone 3 - vCenter]]
+
 ### :date: Week 3
 * Created and finished [[Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones]]
 ### :date: Week 4
@@ -36,7 +35,7 @@ Below is a dropdown with chronological details about each week in SEC-480 (if co
 * Leveraging some [Python code](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/SEC-480/Misc/Image_fixer), I was able to revise M2-4 with the uploaded images, should be cross referenced with the corresponding Milestone incase of picture malfunction
   - [[Rev-Milestone 2- AD]]
   - [[Rev-Milestone 3 - vCenter]]
-<!--  - [[Rev-Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones]] -->
+  - [[Rev-Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones]]
 - Created and finished [[Milestone 5 - 480-utils.psm1]]
 
 ### :date: Week 5 & 6
@@ -71,8 +70,11 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 Below are journal pages for technical processes ordered first to last in order of completion (non-revised versions for M2-4 can be found in the chronological journal):   
 * [[Milestone Bare Metal 1 - ESXi Setup]]
 * [Rev-Milestone 2- AD](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Rev-Milestone-2--AD)
+* * [[Milestone 2- AD]]
 * [Rev-Milestone 3 - vCenter](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Rev-Milestone-3---vCenter)
-* [[Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones]] - needs revision fixed
+* * [[Milestone 3 - vCenter]]
+* [[Rev-Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones]]
+* * [[Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones]] - needs revision fixed
 * [[Milestone 5 - 480-utils.psm1]]
 * [[Milestone 6 - Blue Network and vyos Provisioning with Ansible]]
 * [[Milestone 7 - Deploying and Post Provisioning of BlueX Linux Servers]]
