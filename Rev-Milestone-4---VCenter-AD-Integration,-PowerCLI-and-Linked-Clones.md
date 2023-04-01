@@ -218,7 +218,8 @@ Install-WindowsFeature ADCS-Cert-Authority -IncludeManagementTools
 Install-AdcsCertificationAuthority -CACommonName "oliver-DC1-CA" -CAType EnterpriseRootCa -CryptoProviderName "RSA#Microsoft Software Key Storage Provider" -KeyLength 2048 -credential (get-credential) -HashAlgorithmName SHA512
 ```
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image052.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image001.png?raw=true)
+
 
 Then rebooted computer AND IT WORKS WOOOOOOOOOOOOOOOOOOO. Above, I corrected the main documentation to reflect the correct process :).
 
@@ -264,7 +265,9 @@ sudo apt install ansible -y
 
 Double checking the installation was a success with `ansible –version`:
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image054.png?raw=true)
+
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image052.png?raw=true)
+
 
 The I installed powershell with the following command:
 
@@ -274,7 +277,7 @@ sudo snap install powershell --classic
 
 Ensuring that I can access powershell with `pwsh` and that my versioning is correct with `Write-Host $PSVersionTable`:
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image056.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image054.png?raw=true)
 
 Then I installed the needed dependencies/configured them for Powercli (answered “y” to all prompts):
 
@@ -294,7 +297,7 @@ $vcenter=”vcenter.oliver.local”
 Connect-VIServer -Server $vcenter
 ```
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image058.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image056.png?raw=true)
 
 I would then set:‘$vm’ to dc1 and set ‘$snapshot’ to the snapshot command for dc1, the ‘$vmhost’ variable to the host, ‘$ds’ to the designated datastore, $linkedClone to get the linked clone name for dc1:
 
@@ -312,7 +315,7 @@ $linkedClone = “{0}.linked” -f $vm.name
 
 See all set below:
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image060.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image058.png?raw=true)
 
 I would then setup my ‘$linkedvm’ variable to create a linked clone with the following:
 
@@ -328,7 +331,7 @@ $newvm = New-VM -Name “server.2019.gui.base” -VM $linkedvm -VMHost $vmhost -
 
 Results from above:
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image062.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image060.png?raw=true)
 
 I then created a new snapshot on my new VM:
 
@@ -346,19 +349,19 @@ $linkedvm | Remove-VM
 
 - “desktop.xubuntu.gui.base” from xubuntu-wan
 
-- “server.vyos.base” from 480-wan
+- “server.vyos.base” from 480-fw
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image064.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image062.png?raw=true)
 
 Test run:
 
 ```powershell
-./Oliver-Mustoe-Tech-Journal/SEC-480/Code/cloner.ps1 -VMName 480-wan -CloneVMName testforgithub
+./Oliver-Mustoe-Tech-Journal/SEC-480/Code/cloner.ps1 -VMName xubuntu-wan -CloneVMName testforgithub
 ```
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image066.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image064.png?raw=true)
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image068.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image066.png?raw=true)
 
 ### Github setup
 
@@ -393,15 +396,15 @@ This was a really fun milestone, as it was a really good introduction to Power
 
 In VSphere, I navigated to the VMs and templates area…
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image072.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image070.png?raw=true)
 
 Then I right clicked “480-Devops” > New Folder > New VM and Template Folder > entered and made the following folders (first folder shown made below, second folder made in the same way!):
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image074.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image072.png?raw=true)
 
 Result:
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image076.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image074.png?raw=true)
 
 I then moved each of the VMs into the corresponding folders:
 
@@ -425,13 +428,13 @@ PROD
 
 This results in the following after the are moved (drag and drop into the folder):
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image078.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image076.png?raw=true)
 
 I the used the process outlined in [Milestone 1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-Bare-Metal-1---ESXi-Setup#isos-and-networking) to download ubuntu-22.04 (the only change is that I enabled SSH through clicking on the host > Configure > System > Services:)
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image080.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image078.png?raw=true)
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image082.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image080.png?raw=true)
 
 ### Ubuntu server base installation
 
@@ -441,35 +444,35 @@ I then, in vCenter, right clicked the “BASEVM” folder > New Virtual Machine�
 
 2. Placed in BASEVM, with the name “ubuntu22.04.1.base”
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image084.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image082.png?raw=true)
 
 3. Default option (ESXi host)
 
 4. Selected datastore1
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image086.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image084.png?raw=true)
 
 5. Set compatibility to ESXi 8.0
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image088.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image086.png?raw=true)
 
 6. Setup the guest OS
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image090.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image088.png?raw=true)
 
 7. Set the following settings **(Thin provisioning the Hard disk, not shown in picture but set under the hard disk dropdown in “Disk Provisioning”. Also change the SCSI controller to “LSI Logic Parallel”. Picture below are in order and show all configured information)**
+
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image090.png?raw=true)
 
 ![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image092.png?raw=true)
 
 ![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image094.png?raw=true)
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image096.png?raw=true)
-
 8. Finishing:
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image098.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image096.png?raw=true)
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image100.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image098.png?raw=true)
 
 I then in vSphere right clicked the VM > Power > Power On > Launch it in a web console >  followed the default installation except for the following:
 
@@ -477,19 +480,19 @@ I then in vSphere right clicked the VM > Power > Power On > Launch it in a web c
 
 Updated to the new installer:
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image102.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image100.png?raw=true)
 
 Set up a rangeuser account like the following:
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image104.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image102.png?raw=true)
 
 Installed OpenSSH server:
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image106.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image104.png?raw=true)
 
 Then I rebooted the host:
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image108.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image106.png?raw=true)
 
 **(NOTE: BE CAREFUL ON WHICH BASE VM YOU ARE POWERING ON**, I accidentally powered on the xubuntu based image, in which I used my script made from 4.2 to redeploy the base image. Also, the instructor's guide mentions “No Snaps”, but I saw no prompt that asked for that so I assume it was something I had to opt-in to.)
 
@@ -503,7 +506,7 @@ sudo sysctl -w net.ipv6.conf.default.disable_ipv6=1
 sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1
 ```
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image110.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image108.png?raw=true)
 
 Then I downloaded and ran the following the [instructor provided script:](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-server.sh)
 
@@ -525,11 +528,11 @@ ln -s /etc/machine-id /var/lib/dbus/machine-id
 
 Then I shutdown the host, `shutdown -h now`, then right clicked the VM in vSphere > Edit settings > set CD/DVD to Client Device, OK:
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image112.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image110.png?raw=true)
 
 I would then right click the VM > Snapshots > Take Snapshots… > Name it “Base > Create:
 
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image114.png?raw=true)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image112.png?raw=true)
 
 ### Cloning
 
