@@ -45,10 +45,10 @@ Below is a dropdown with chronological details about each week in SEC-350
 
 ### 📆 Week 10
 - Worked on and finished [[Project 2 - Applied Research Project Remote Access]]
-</details>
 
 ### 📆 Week 12
 - Created a guide to Active Directory install and Wazuh setup on Windows [[AD and Wazuh agent on Windows]]
+</details>
 ***
 
 ### 📂 Helpful references for SEC-350
