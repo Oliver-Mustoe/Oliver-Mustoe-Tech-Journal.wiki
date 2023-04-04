@@ -20,7 +20,7 @@ Below is a dropdown with chronological details about each week in SEC-350
 * Added to my resources with [[Vyos reference]] and [[Syslog reference]]
 * Setup security routing and DMZ's in Lab 1.1 - Routing and DMZ
 
-### 📅 Week2
+### 📅 Week 2
 * Created a page about [[Time settings]]
 * Added to my [[Vyos reference]] and [[Syslog reference]]
 * Created a page dedicated to this weeks lab [[Lab 2.2 - Syslog Organization on log01]]
@@ -47,6 +47,8 @@ Below is a dropdown with chronological details about each week in SEC-350
 - Worked on and finished [[Project 2 - Applied Research Project Remote Access]]
 </details>
 
+### 📆 Week 12
+- Created a guide to Active Directory install and Wazuh setup on Windows [[AD and Wazuh agent on Windows]]
 ***
 
 ### 📂 Helpful references for SEC-350
