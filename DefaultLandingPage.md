@@ -1,8 +1,8 @@
-Below the default formatting for class landing pages, should be followed but no limitation should be felt to **CUSTOMIZE AS NEED BE!!!**   
+Below is the default formatting for class landing pages, should be followed but also **CUSTOMIZED AS NEED BE!!!**   
 **Replace "XXX" with class that this page is for!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!**   
 Also reference [[DefaultJournalPageStyleGuide]]
 
-For Emojis use them as they are seen here (`:calendar` for weeks and `:bookmark:` for reference headings)
+For Emojis use them as they are seen here (`:calendar:` for weeks and `:bookmark_tabs:` for reference headings)
 ***
 
 # Welcome to my XXX Tech Journal!!!
