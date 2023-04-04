@@ -76,6 +76,9 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 ## :bookmark_tabs: Netplan
 * [[Netplan reference]]
 
+## :bookmark_tabs: AD and Wazuh agent on Windows
+* [AD and Wazuh agent on Windows](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/AD-and-Wazuh-agent-on-Windows)
+
 </details>
 
 ***
