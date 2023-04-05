@@ -397,6 +397,7 @@ Screenshot of successful output of above:
 * For awhile my domain wasn't installing, and I had no idea why. The reason turned out to be that I wasn't rebooting before setting the hostname, and once I did that before installing the domain everything worked fine.
 * Originally created the OUs just using the ansible module, and while it worked effectively, I perfer the powershell script as I can also use it in other classes to quickly create an OU structure.
 * Learned that with the activedirectory powershell module, and view and access Active Directory like a drive, which was very interesting and nice for automation.
+* Outside of the milestone. made some general improvements to my 480 utils. I changed the Get-VMIP function to get IPs better (changed `$GenVmInfo.nics.IPAddress[0].ToString()` to `$GenVmInfo.IPAddress[0].ToString()`) and added a location flag at the end of my clones deployment section in `Deploy-Clone`(powercli interprets a "" value as dropping it in root, so the location works for my vCenter enviro well.)
 
 
 
