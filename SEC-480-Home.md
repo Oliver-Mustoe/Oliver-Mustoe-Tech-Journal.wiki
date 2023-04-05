@@ -47,6 +47,9 @@ Below is a dropdown with chronological details about each week in SEC-480 (if co
   - Moral of the story, check all of the code blocks
 ### :date: Week 9/10
 - Created and finished [[Milestone 8 - Putting the Sec in DevSecOps]]
+
+### :date: Week 12
+ - Created and finished [[Milestone 9 - Blue1.local]]
 </details>
 
 
