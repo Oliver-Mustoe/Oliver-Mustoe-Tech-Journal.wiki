@@ -47,6 +47,8 @@ And one for windows 10 ltsc "desktop.windows10.ltsc.base" in the BASEVM folder (
 
 ## Windows Core Sysprep
 
+For both Windows installs, see more of the Sysprep process in [Milestone 2](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Rev-Milestone-2--AD#sysprep)
+
 First in the setup I chose English and US keyboard:
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_9_pic/.gitbook/assets/image (6) (4).png" alt=""><figcaption></figcaption></figure>
