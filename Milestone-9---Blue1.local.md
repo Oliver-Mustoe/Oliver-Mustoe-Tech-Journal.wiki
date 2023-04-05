@@ -87,7 +87,7 @@ After changing the password I would use the `sconfig` utility to set the followi
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_9_pic/.gitbook/assets/image (14).png" alt=""><figcaption></figcaption></figure>
 
-* 5: Set the Windows Update Settins to Manual:
+* 5: Set the Windows Update Settings to Manual:
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_9_pic/.gitbook/assets/image (21) (1).png" alt=""><figcaption></figcaption></figure>
 
@@ -155,7 +155,7 @@ Afterwards I would go into the VM on vCenter > Actions > Edit Settings > CD/DVD 
 
 ## Windows 10 LTSC Sysprep
 
-This install was the same as the windows server core except I selected the following in the operating system menu:
+This install was the same as the Windows server core except I selected the following in the operating system menu:
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_9_pic/.gitbook/assets/image (16).png" alt=""><figcaption></figcaption></figure>
 
@@ -177,7 +177,7 @@ I would then open powershell > ran the following to set the timezone (see troubl
 Set-Timezone -name "Eastern Standard Time"
 ```
 
-Then I pressed the windows home button > selected Settings > searched for "updates":
+Then I pressed the Windows home button > selected Settings > searched for "updates":
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_9_pic/.gitbook/assets/image (24).png" alt=""><figcaption></figcaption></figure>
 
@@ -268,7 +268,7 @@ Deploying clone:
 
 
 
-Once on, I sett the VM's IP, gateway, nameserver with the following:
+Once on, I set the VM's IP, gateway, nameserver with the following:
 
 ```powershell
 Edit-WVMIP -vm dc-blue1 -ethernetname Ethernet0 -ip 10.0.5.5 -mask 255.255.255.0 -gateway 10.0.5.2 -nameserver 10.0.5.2 -defaultJSON ./480.json
