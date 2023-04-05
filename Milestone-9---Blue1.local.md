@@ -373,10 +373,8 @@ foreach ($ou_path in $ou_full){
 
 The powershell script will take each of the paths I provided and recursively create them starting from the first OU ('blue1' in this case.)
 
-Before I could run my playbook, I installed the needed prereqs with the following [install-windows-ansible.sh](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/install-windows-ansible.sh):
+Before I could run my playbook, I installed the needed prereqs with the following commands (could also use this script[install-windows-ansible.sh](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/install-windows-ansible.sh)):
 ```bash
-#!/bin/bash
-# script can be weird, run the commands individually if it is
 ansible-galaxy collection install ansible.windows
 ansible-galaxy collection install community.windows
 ```
