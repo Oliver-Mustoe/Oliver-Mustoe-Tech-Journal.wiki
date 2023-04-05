@@ -1,18 +1,20 @@
 This page journals content related to NET/SEC/SYS-480 milestone 8.
 
 **Table of contents**
-1. [Windows Core Sysprep](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#windows-core-sysprep)
-2. [Windows 10 LTSC Sysprep](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#windows-10-ltsc-sysprep)
-3. [9.1 Server Core Linked Clone](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#91-server-core-linked-clone)
-4. [9.2 ADDS](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#92-adds)
-5. [Milestone 9 troubleshooting/reflection](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#milestone-9-troubleshootingreflection)
-6. [Sources](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#sources)
+1. [Base creations](#base-creations)
+2. [Windows Core Sysprep](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#windows-core-sysprep)
+3. [Windows 10 LTSC Sysprep](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#windows-10-ltsc-sysprep)
+4. [9.1 Server Core Linked Clone](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#91-server-core-linked-clone)
+5. [9.2 ADDS](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#92-adds)
+6. [Milestone 9 troubleshooting/reflection](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#milestone-9-troubleshootingreflection)
+7. [Sources](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#sources)
 
 **VM Inventory**
 - [desktop.windows10.ltsc.base](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/VM-Inventory/desktop.windows10.ltsc.base.md)
 - [dc-blue1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/VM-Inventory/dc-blue1.md)
 - [server.2019.core.base](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/VM-Inventory/server.2019.core.base.md)
 
+# Base Creations
 First I used methods seen in previous milestone (especially [Milestone 1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-Bare-Metal-1---ESXi-Setup#isos-and-networking)) to download a base image of Server core 2019/Windows 10 ltsc.
 
 
