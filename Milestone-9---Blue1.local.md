@@ -1,6 +1,19 @@
-# Milestone 9
+This page journals content related to NET/SEC/SYS-480 milestone 8.
 
-First I used methods seen in previous milestone (especially milestone 1) to download a base image of Server core 2019/Windows 10 ltsc.
+**Table of contents**
+1. [Windows Core Sysprep](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#windows-core-sysprep)
+2. [Windows 10 LTSC Sysprep](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#windows-10-ltsc-sysprep)
+3. [9.1 Server Core Linked Clone](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#91-server-core-linked-clone)
+4. [9.2 ADDS](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#92-adds)
+5. [Milestone 9 troubleshooting/reflection](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#milestone-9-troubleshootingreflection)
+6. [Sources](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local#sources)
+
+**VM Inventory**
+- [desktop.windows10.ltsc.base](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/VM-Inventory/desktop.windows10.ltsc.base.md)
+- [dc-blue1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/VM-Inventory/dc-blue1.md)
+- [server.2019.core.base](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/VM-Inventory/server.2019.core.base.md)
+
+First I used methods seen in previous milestone (especially [Milestone 1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-Bare-Metal-1---ESXi-Setup#isos-and-networking)) to download a base image of Server core 2019/Windows 10 ltsc.
 
 
 
@@ -200,9 +213,9 @@ Set-ExecutionPolicy RemoteSigned -Scope Process
 
 Afterwards I would go into the VM on vCenter > Actions > Edit Settings > CD/DVD drive 1 change to Client Device > OK. Then I created a snapshot named "Base".
 
-## 9.1
+## 9.1 Server Core Linked Clone
 
-First I created the following function to allow the editing of a Windows VM's IP, gateway, and nameserver \<LINK IT IT>:
+First I created the following function to allow the editing of a Windows VM's IP, gateway, and nameserver [here](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/Modules/480-utils/480-utils.psm1#L377):
 
 ```powershell
 function Edit-WVMIP ([string]$vm="",[string]$ethernetname="",[string]$ip="",[string]$mask="",[string]$gateway="",[string]$nameserver="",[string]$defaultJSON="") {
@@ -269,9 +282,9 @@ SSH session in showing the result of `ipconfig /all`:
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_9_pic/.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
 
-## 9.2
+## 9.2 ADDS
 
-I then created an ansible script to do the following \<LINK HERE>:
+I then created an ansible script called [active-directory-setup.yml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/active-directory-setup.yml) to do the following:
 
 **REQUIREMENTS:**
 
@@ -287,7 +300,7 @@ I then created an ansible script to do the following \<LINK HERE>:
        * Servers
        * Workstations
 
-I also created a powershell file to recursively create an OU structure from a text file (first is code and the screenshot is the text file I used to create the OU structure:)
+I also created a powershell file called [ou-creation.ps1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/files/windows/ou-creation.ps1) to recursively create an OU structure from a text file (first is code and the screenshot is the text file I used to create the OU structure:)
 
 ```powershell
 import-module activedirectory
