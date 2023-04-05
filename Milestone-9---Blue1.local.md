@@ -288,7 +288,7 @@ SSH session in showing the result of `ipconfig /all`:
 
 ## 9.2 ADDS
 
-I then created an ansible script called [active-directory-setup.yml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/active-directory-setup.yml) to do the following:
+I then created an ansible script called [active-directory-setup.yml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/active-directory-setup.yml), with an inventory called [windows.yaml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/inventories/windows.yaml) to do the following:
 
 **REQUIREMENTS:**
 
