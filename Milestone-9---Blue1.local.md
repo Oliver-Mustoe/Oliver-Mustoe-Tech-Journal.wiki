@@ -192,7 +192,7 @@ After that, I would download/use the instructors script the exact same way I did
 
 The following will need to be run to allow the script:
 
-```
+```powershell
 Set-ExecutionPolicy RemoteSigned -Scope Process
 ```
 
