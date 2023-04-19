@@ -109,8 +109,8 @@ ansible-playbook windows-file-server.yml --ask-pass -K -i inventories/windows-m1
 
 Added the workstation (wks01-blue1) to the domain with the Ansible playbook named [windows-domain-add.yml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/windows-domain-add.yml) command:
 
-```powershell
-ansible-playbook windows-domain-add.yml --ask-pass -K -i inventories/windows-m10.yamlwer
+```bash
+ansible-playbook windows-domain-add.yml --ask-pass -K -i inventories/windows-m10.yaml
 ```
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
