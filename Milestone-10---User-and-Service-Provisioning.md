@@ -1,11 +1,11 @@
 This page journals content related to NET/SEC/SYS-480 milestone 10.
 
 #### Table of contents
-- 10.1 Users and Groups
-- 10.2 File Services
-- 10.3 Windows 10
-- Reflection
-- Troubleshooting
+- [10.1 Users and Groups](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-10---User-and-Service-Provisioning#101-users-and-groups)
+- [10.2 File Services](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-10---User-and-Service-Provisioning#102-file-services)
+- [10.3 Windows 10](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-10---User-and-Service-Provisioning#103-windows-10)
+- [Reflection]()
+- [Troubleshooting](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-10---User-and-Service-Provisioning#troubleshooting)
 
 #### VM Inventory
 - [dc-blue1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/VM-Inventory/dc-blue1.md)
@@ -120,6 +120,9 @@ ansible-playbook windows-domain-add.yml --ask-pass -K -i inventories/windows-m10
 Below shows a users login session where is is seen that the host was added to the domain and that it has access to it's groups network share:
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (36).png" alt=""><figcaption></figcaption></figure>
+
+# Reflection for Milestone 10
+I learned A LOT about how GPO's work in Active Directory. Particularly how the GPO contains information and the registry values associated with it. Another thing I learned was how to use Ansible loops, which were pretty simple as well. The 2 scripts that I made also will come in handy in the future. The python script to add a passwords column may be useful in later testing. The script to create the GPO may also be useful in a scenario in which I need to make mapped drives in a GPO for a few groups. I have wanted to dive deeper into GPOs for awhile, particularly for scripting, so this was a good introduction. This class overall has been really fun and informative for me about many topics, like vCenter and Powercli, and I am excited to see what I can do with my added knowledge!
 
 ## Troubleshooting
 * Dont know how to make the GPO automatically
