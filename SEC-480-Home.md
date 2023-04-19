@@ -56,6 +56,7 @@ Below is a dropdown with chronological details about each week in SEC-480 (if co
 ### :date: Week 14
 - Created and finished the last Milestone, [[Milestone 10 - User and Service Provisioning]]
 </details>
+
 ***
 
 ### :open_file_folder: Helpful references for SEC-480
