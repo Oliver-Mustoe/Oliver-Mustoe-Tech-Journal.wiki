@@ -4,7 +4,7 @@ This page journals content related to NET/SEC/SYS-480 milestone 10.
 - [10.1 Users and Groups](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-10---User-and-Service-Provisioning#101-users-and-groups)
 - [10.2 File Services](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-10---User-and-Service-Provisioning#102-file-services)
 - [10.3 Windows 10](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-10---User-and-Service-Provisioning#103-windows-10)
-- [Reflection]()
+- [Reflection](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-10---User-and-Service-Provisioning#reflection-for-milestone-10)
 - [Troubleshooting](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-10---User-and-Service-Provisioning#troubleshooting)
 
 #### VM Inventory
@@ -16,7 +16,7 @@ This page journals content related to NET/SEC/SYS-480 milestone 10.
 
 First I generated a list of \~150 named users and groups (used Game of Thrones characters and their respective houses.) I did this by asking ChatGPT to generate 50 or so at one time and combining the list. After it was finished I would make sure the 2 column headers were 'Name' and 'Group for names and respective houses.
 
-Installed I would then use my <LINK>install-windows-ansible.sh script to install the new dependencies I needed:
+Installed I would then use my [install-windows-ansible.sh](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/install-windows-ansible.sh) script to install the new dependencies I needed:
 
 ```bash
 bash install-windows-ansible.sh
@@ -29,32 +29,32 @@ Deploy-Clone -LinkedClone -VMName server.2019.core.base -CloneVMName fs-blue1 -d
 Deploy-Clone -LinkedClone -VMName desktop.windows10.ltsc.base -CloneVMName wks01-blue1 -defaultJSON ./480.json -Location BLUE1
 ```
 
-Then I made a new inventory file to include the domain, file server, and workstation named <LINK>windows-m10.yaml:
+Then I made a new inventory file to include the domain, file server, and workstation named [windows-m10.yaml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/inventories/windows-m10.yaml):
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (24) (2).png" alt=""><figcaption></figcaption></figure>
 
-Afterwards made a python script to add a extra column to the generated csv that contains user passwords <LINK>csv-password-generator.py:
+Afterwards made a python script to add a extra column to the generated csv that contains user passwords [csv-password-generator.py](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/files/windows/csv-password-generator.py):
 ```bash
 python3 csv-password-generator.py -i <PATH_OF_CSV> -o <WHERE_NEW_CSV_SHOULD_BE_PLACED>
 ```
 
 **NOTE:** Run you will see below is of example data, it was NOT used in my environment. This is done below for tech journaling purposes ONLY. I have explicitly marked each of the files to be used in the ansible script to end with ".vault" (as seen in the yaml inventory) which are the files actually used!
 
-Example run of the python script on a newly created (example) csv file in SEC-480/ansible/files/windows <LINK>. Command directly below:
+Example run of the python script on a newly created (example) csv file in SEC-480/ansible/files/windows. Command directly below:
 
 ```bash
 python3 csv-password-generator.py -i userandgroups.csv.example -o usersandgroupsandpasswords.csv.example
 ```
 
-CSV with no password:
+[CSV with no password](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/files/windows/userandgroups.csv.example):
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (30).png" alt=""><figcaption></figcaption></figure>
 
-Outputted CSV with a password column:
+[Outputted CSV with a password column](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/files/windows/usersandgroupsandpasswords.csv.example):
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (32).png" alt=""><figcaption></figcaption></figure>
 
-I would also make a separate file containing just the groups as to make group related actions (creation, file shares) faster <LINK>:
+I would also make a separate file containing just the groups as to make group related actions (creation, file shares) faster ([example](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/files/windows/groups.csv.example)):
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (13) (4).png" alt=""><figcaption></figcaption></figure>
 
@@ -66,7 +66,7 @@ My created inventory would reflect these 2 files inside a variable for easy defi
 
 
 
-Then I ran my ansible script named <LINK>windows-user-groups.yml to create the users and groups. Output is truncated due to length of the user/group creation output and is edited to hide highly sensitive information. Command directly below:
+Then I ran my ansible script named [windows-user-groups.yml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/windows-user-groups.yml) to create the users and groups. Output is truncated due to length of the user/group creation output and is edited to hide highly sensitive information. Command directly below:
 ```bash
 ansible-playbook windows-user-groups.yml --ask-pass -K -i inventories/windows-m10.yaml
 ```
@@ -91,7 +91,7 @@ Edit-WVMIP -vm fs-blue1 -ethernetname Ethernet0 -ip 10.0.5.6 -mask 255.255.255.0
 
 
 
-Then I ran an Ansible script named <LINK>windows-file-server.yml to deploy the <LINK>drive-maker.ps1 file which creates a mapped drive GPO (gives each group specified in the domain one mapped drive to a file share) on dc-blue1. The rest of the Ansible playbook sets up the file server (fs-blue1) itself (adds to domain, creates file shares) Overall output is truncated for length. Command directly below:
+Then I ran an Ansible script named [windows-file-server.yml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/windows-file-server.yml) to deploy the [drive-maker.ps1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/files/windows/drive-maker.ps1) file which creates a mapped drive GPO (gives each group specified in the domain one mapped drive to a file share) on dc-blue1. The rest of the Ansible playbook sets up the file server (fs-blue1) itself (adds to domain, creates file shares) Overall output is truncated for length. Command directly below:
 
 ```bash
 ansible-playbook windows-file-server.yml --ask-pass -K -i inventories/windows-m10.yaml
@@ -107,7 +107,7 @@ ansible-playbook windows-file-server.yml --ask-pass -K -i inventories/windows-m1
 
 ## 10.3 Windows 10
 
-Added the workstation (wks01-blue1) to the domain with the Ansible playbook named <LINK>windows-domain-add.yml command:
+Added the workstation (wks01-blue1) to the domain with the Ansible playbook named [windows-domain-add.yml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/windows-domain-add.yml) command:
 
 ```powershell
 ansible-playbook windows-domain-add.yml --ask-pass -K -i inventories/windows-m10.yamlwer
@@ -121,7 +121,7 @@ Below shows a users login session where is is seen that the host was added to th
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (36).png" alt=""><figcaption></figcaption></figure>
 
-# Reflection for Milestone 10
+## Reflection for Milestone 10
 I learned A LOT about how GPO's work in Active Directory. Particularly how the GPO contains information and the registry values associated with it. Another thing I learned was how to use Ansible loops, which were pretty simple as well. The 2 scripts that I made also will come in handy in the future. The python script to add a passwords column may be useful in later testing. The script to create the GPO may also be useful in a scenario in which I need to make mapped drives in a GPO for a few groups. I have wanted to dive deeper into GPOs for awhile, particularly for scripting, so this was a good introduction. This class overall has been really fun and informative for me about many topics, like vCenter and Powercli, and I am excited to see what I can do with my added knowledge!
 
 ## Troubleshooting
