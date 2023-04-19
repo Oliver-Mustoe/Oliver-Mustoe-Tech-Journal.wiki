@@ -51,11 +51,11 @@ Below is a dropdown with chronological details about each week in SEC-480 (if co
 ### :date: Week 12
 - Created and finished [[Milestone 9 - Blue1.local]]
 * Outside of the milestone. made some general improvements to my [480 utils](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/Modules/480-utils/480-utils.psm1). I changed the Get-VMIP function to get IPs better (changed `$GenVmInfo.nics.IPAddress[0].ToString()` to `$GenVmInfo.IPAddress[0].ToString()`) and added a location flag at the end of my clones deployment section in `Deploy-Clone`(powercli interprets a "" value as dropping it in root, so the location works for my vCenter enviro well.)
-</details>
+
 
 ### :date: Week 14
 - Created and finished the last Milestone, [[Milestone 10 - User and Service Provisioning]]
-
+</details>
 ***
 
 ### :open_file_folder: Helpful references for SEC-480
