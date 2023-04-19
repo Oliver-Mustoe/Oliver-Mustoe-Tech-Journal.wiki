@@ -128,33 +128,29 @@ Below shows a users login session where is is seen that the host was added to th
 * Inserting into the XML with a new entry works, the following is the formatting for the entire file (only things changing are uid, path, and filtergroup name and sid)
   * [https://learn.microsoft.com/en-us/openspecs/windows\_protocols/ms-gppref/1b0df77e-9f78-4be0-b55a-988ac916b425](https://learn.microsoft.com/en-us/openspecs/windows\_protocols/ms-gppref/1b0df77e-9f78-4be0-b55a-988ac916b425)
   * Snapshot of a testing xml file
-    *
 
-        <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 
-  * (clsid is always the same !!!)
+* (clsid is always the same !!!)
 * Made a powershell script to automatically make a OU, add the Drives folder and Drives.xml file, create the needed xml content, and add it to the xml file. Works but requires the workstation to be restarted (possibly not if it has not joined the domain at the time of running the script?)
 * Script wasnt working, but it did work if I updated the one of the drives
 * Generating a report using `Get-GPOReport`, seeing that the gpo isnt detecting the drives even though it does exist
-*
 
-    <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
+figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
 
 
 * Have found that the gPCUserExtensionNames that is on the object itself is apart of the problem (below shows me getting one of my GPO tests as an object, trying to get the extensions, and the final line is once I went into one of the drives and edited it)
-*
 
-    <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (18) (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (18) (3).png" alt=""><figcaption></figcaption></figure>
 
 
 * By adding the extension names allows the specified gpo to see the drive maps in the report now:
-*
 
-    <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
 
 
-* Also found that the GPT.ini file within the GPO path needs to increment the version number by 262144 (seems to do this when adding one drive so multiple in one = one version increment)
+* Also found that the GPT.ini file within the GPO path needs it's the version number incremented by 262144 (seems to do this when adding one drive so multiple in one = one version increment)
 * Working on a test enviro resetting...works on a snapshotted enviro LETS GOOOOOOOOOO
 
 
