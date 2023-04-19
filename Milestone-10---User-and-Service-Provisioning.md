@@ -33,7 +33,7 @@ Then I made a new inventory file to include the domain, file server, and worksta
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (24) (2).png" alt=""><figcaption></figcaption></figure>
 
-Afterwards made a python script to add a extra column to the generated csv that contains user passwords [csv-password-generator.py](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/files/windows/csv-password-generator.py):
+Afterwards made a python script to add a extra column to the generated csv that contains user passwords named [csv-password-generator.py](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/files/windows/csv-password-generator.py):
 ```bash
 python3 csv-password-generator.py -i <PATH_OF_CSV> -o <WHERE_NEW_CSV_SHOULD_BE_PLACED>
 ```
@@ -58,11 +58,11 @@ I would also make a separate file containing just the groups as to make group re
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (13) (4).png" alt=""><figcaption></figcaption></figure>
 
-My created inventory would reflect these 2 files inside a variable for easy defining. Would need to change the values for 'csv\_path' and 'group\_csv\_path' in the inventory to point towards the outputted file after running above python script on an example CSV/the separated group files:
+My created inventory would reflect these 2 files inside a variables for easy defining. Would need to change the values for 'csv\_path' and 'group\_csv\_path' in the inventory to point towards the outputted file after running above python script on an example CSV/the separated group file:
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 
-^ Above also is using the '.vault' syntax as that is what my used path for users and groups was. If I was using the example files outlined in this tech journal the 'vault' would be replaced by 'example'!
+^ Above also is using the '.vault' syntax as that is what I used in my enviro. If I was using the example files outlined in this tech journal the 'vault' would be replaced by 'example'!
 
 
 
@@ -75,7 +75,7 @@ Output:
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
 
-![image](https://user-images.githubusercontent.com/71083461/233138005-6d46d518-0b8c-46c1-96b9-9f5ceb32b153.png)
+![image](https://user-images.githubusercontent.com/71083461/233179519-c5d2581c-62dd-475a-9df2-965b2925563f.png)
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (35).png" alt=""><figcaption></figcaption></figure>
 
@@ -91,7 +91,7 @@ Edit-WVMIP -vm fs-blue1 -ethernetname Ethernet0 -ip 10.0.5.6 -mask 255.255.255.0
 
 
 
-Then I ran an Ansible script named [windows-file-server.yml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/windows-file-server.yml) to deploy the [drive-maker.ps1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/files/windows/drive-maker.ps1) file which creates a mapped drive GPO (gives each group specified in the domain one mapped drive to a file share) on dc-blue1. The rest of the Ansible playbook sets up the file server (fs-blue1) itself (adds to domain, creates file shares) Overall output is truncated for length. Command directly below:
+Then I ran an Ansible script named [windows-file-server.yml](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/windows-file-server.yml) to deploy the [drive-maker.ps1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/ansible/files/windows/drive-maker.ps1) file which creates a mapped drive GPO (gives each group specified in the domain one mapped drive to a file share) on dc-blue1. The rest of the Ansible playbook sets up the file server (fs-blue1) itself (adds to domain, creates file shares.) Overall output is truncated for length. Command directly below:
 
 ```bash
 ansible-playbook windows-file-server.yml --ask-pass -K -i inventories/windows-m10.yaml
@@ -115,14 +115,14 @@ ansible-playbook windows-domain-add.yml --ask-pass -K -i inventories/windows-m10
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
 
-**^ NOTE:** Above is the second time the workstation was added to the domain, first time the Ansible script not end as it did not get that the system had rebooted (a problem I have encountered working with Ansible on Windows a few times.)
+**^ NOTE:** Above is the second time the workstation was added to the domain, first time the Ansible script did not end as it did not get that the system had rebooted (a problem I have encountered working with Ansible on Windows a few times.)
 
-Below shows a users login session where is is seen that the host was added to the domain and that it has access to it's groups network share:
+Below shows a users login session where it is seen that the host was added to the domain and that it has access to it's groups network share:
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (36).png" alt=""><figcaption></figcaption></figure>
 
 ## Reflection for Milestone 10
-I learned A LOT about how GPO's work in Active Directory. Particularly how the GPO contains information and the registry values associated with it. Another thing I learned was how to use Ansible loops, which were pretty simple as well. The 2 scripts that I made also will come in handy in the future. The python script to add a passwords column may be useful in later testing. The script to create the GPO may also be useful in a scenario in which I need to make mapped drives in a GPO for a few groups. I have wanted to dive deeper into GPOs for awhile, particularly for scripting, so this was a good introduction. This class overall has been really fun and informative for me about many topics, like vCenter and Powercli, and I am excited to see what I can do with my added knowledge!
+I learned A LOT about how GPO's work in Active Directory, particularly how the GPO contains information and the registry values associated with it. Another thing I learned was how to use Ansible loops, which were pretty. The 2 scripts that I made also will come in handy in the future. The python script to add a passwords column may be useful in later testing. The script to create the GPO may also be useful in a scenario in which I need to make mapped drives in a GPO for a few groups. I have wanted to dive deeper into GPOs for awhile, particularly for scripting, so this was a good introduction. This class overall has been really fun and informative for me about many topics, like vCenter and Powercli, and I am excited to see what I can do with my added knowledge!
 
 ## Troubleshooting
 * Dont know how to make the GPO automatically
@@ -139,11 +139,11 @@ I learned A LOT about how GPO's work in Active Directory. Particularly how the G
 
 
 * (clsid is always the same !!!)
-* Made a powershell script to automatically make a OU, add the Drives folder and Drives.xml file, create the needed xml content, and add it to the xml file. Works but requires the workstation to be restarted (possibly not if it has not joined the domain at the time of running the script?)
+* Made a powershell script to automatically make a GPO, add the Drives folder and Drives.xml file, create the needed xml content, and add it to the xml file. Works but requires the workstation to be restarted (possibly not if it has not joined the domain at the time of running the script?)
 * Script wasnt working, but it did work if I updated the one of the drives
 * Generating a report using `Get-GPOReport`, seeing that the gpo isnt detecting the drives even though it does exist
 
-figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
 
 
 * Have found that the gPCUserExtensionNames that is on the object itself is apart of the problem (below shows me getting one of my GPO tests as an object, trying to get the extensions, and the final line is once I went into one of the drives and edited it)
