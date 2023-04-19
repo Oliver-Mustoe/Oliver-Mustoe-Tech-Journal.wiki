@@ -4,6 +4,9 @@ This page journals content related to NET/SEC/SYS-480 milestone 10.
 - 10.1 Users and Groups
 - 10.2 File Services
 - 10.3 Windows 10
+- Reflection
+- Troubleshooting
+
 #### VM Inventory
 - [dc-blue1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/VM-Inventory/dc-blue1.md)
 - [fs-blue1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/VM-Inventory/fs-blue1.md)
