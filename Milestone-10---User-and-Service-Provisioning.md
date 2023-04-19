@@ -1,48 +1,47 @@
-# Milestone 10 ADD SOME FLOW-CURRENTLY ROUGH DRAFTING
+This page journals content related to NET/SEC/SYS-480 milestone 10.
 
-## 10.1
+#### Table of contents
+- 10.1 Users and Groups
+- 10.2 File Services
+- 10.3 Windows 10
+#### VM Inventory
+- [dc-blue1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/VM-Inventory/dc-blue1.md)
+- [fs-blue1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/VM-Inventory/fs-blue1.md)
+- [wks01-blue1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/VM-Inventory/wks01-blue1.md)
 
-First I generated a list of \~150 named users and groups (used game of thrones characters and their respective houses.) I did this by asking Chatgpt to generate 50 or so at one time and combining the list. After it was finished I would make sure the 2 column headers were 'Name' and 'Group for names and respective houses.
+## 10.1 Users and Groups
 
+First I generated a list of \~150 named users and groups (used Game of Thrones characters and their respective houses.) I did this by asking ChatGPT to generate 50 or so at one time and combining the list. After it was finished I would make sure the 2 column headers were 'Name' and 'Group for names and respective houses.
 
-
-Installed the new I would need dependencies:
+Installed I would then use my <LINK>install-windows-ansible.sh script to install the new dependencies I needed:
 
 ```bash
 bash install-windows-ansible.sh
 ```
 
-Deploying the 2 new VMs I would need (file server and desktop):
-
+I then deployed the 2 new VMs I would need (fs-blue1 and wks01-blue1) into the 'BLUE1' folder. Command directly below:
 ```powershell
 # Changed network adapter to 'BLUE1', did not turn on
 Deploy-Clone -LinkedClone -VMName server.2019.core.base -CloneVMName fs-blue1 -defaultJSON ./480.json -Location BLUE1
 Deploy-Clone -LinkedClone -VMName desktop.windows10.ltsc.base -CloneVMName wks01-blue1 -defaultJSON ./480.json -Location BLUE1
 ```
 
-
-
-Made a new inventory file to include the domain, file server, and workstation (windows-m10.yaml)
+Then I made a new inventory file to include the domain, file server, and workstation named <LINK>windows-m10.yaml:
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (24) (2).png" alt=""><figcaption></figcaption></figure>
 
-Made a python script to add a extra column to the generated csv and vault the created file (usage below):
-
+Afterwards made a python script to add a extra column to the generated csv that contains user passwords <LINK>csv-password-generator.py:
 ```bash
 python3 csv-password-generator.py -i <PATH_OF_CSV> -o <WHERE_NEW_CSV_SHOULD_BE_PLACED>
 ```
 
+**NOTE:** Run you will see below is of example data, it was NOT used in my environment. This is done below for tech journaling purposes ONLY. I have explicitly marked each of the files to be used in the ansible script to end with ".vault" (as seen in the yaml inventory) which are the files actually used!
 
-
-**NOTE:** Run you will see below is of example data, it was NOT used in my environment. This is done below for tech journaling purposes ONLY. I have explicitly marked each of the files to be used in the ansible script to end with ".vault" (as seen in the yaml inventory)
-
-Example run of the python script on a newly created (example) csv file in SEC-480/ansible/files/windows:
+Example run of the python script on a newly created (example) csv file in SEC-480/ansible/files/windows <LINK>. Command directly below:
 
 ```bash
 python3 csv-password-generator.py -i userandgroups.csv.example -o usersandgroupsandpasswords.csv.example
 ```
-
-
 
 CSV with no password:
 
@@ -52,11 +51,11 @@ Outputted CSV with a password column:
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (32).png" alt=""><figcaption></figcaption></figure>
 
-I would also make a separate file containing just the groups as to make group related content running in the Ansible faster:
+I would also make a separate file containing just the groups as to make group related actions (creation, file shares) faster <LINK>:
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (13) (4).png" alt=""><figcaption></figcaption></figure>
 
-My inventory would reflect these 2 files inside a variable for easy defining. Would need to change the values for 'csv\_path' and 'group\_csv\_path' in the inventory to point towards the outputted file after running above python script on a example CSV/the seperated group files:
+My created inventory would reflect these 2 files inside a variable for easy defining. Would need to change the values for 'csv\_path' and 'group\_csv\_path' in the inventory to point towards the outputted file after running above python script on an example CSV/the separated group files:
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 
@@ -64,11 +63,12 @@ My inventory would reflect these 2 files inside a variable for easy defining. Wo
 
 
 
-Then I ran my ansible script to setup&#x20;
-
-```powershell
+Then I ran my ansible script named <LINK>windows-user-groups.yml to create the users and groups. Output is truncated due to length of the user/group creation output and is edited to hide highly sensitive information. Command directly below:
+```bash
 ansible-playbook windows-user-groups.yml --ask-pass -K -i inventories/windows-m10.yaml
 ```
+
+Output:
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
 
@@ -76,9 +76,9 @@ ansible-playbook windows-user-groups.yml --ask-pass -K -i inventories/windows-m1
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (35).png" alt=""><figcaption></figcaption></figure>
 
-## 10.2
+## 10.2 File Services
 
-I booted up the file server. Set the IP with the following command:
+I would first boot up the file server and set the IP with the following command:
 
 ```powershell
 Edit-WVMIP -vm fs-blue1 -ethernetname Ethernet0 -ip 10.0.5.6 -mask 255.255.255.0 -gateway 10.0.5.2 -nameserver 10.0.5.5 -defaultJSON ./480.json
@@ -88,9 +88,9 @@ Edit-WVMIP -vm fs-blue1 -ethernetname Ethernet0 -ip 10.0.5.6 -mask 255.255.255.0
 
 
 
-Then I ran an Ansible script to deploy the drive-maker.ps1 file which creates the mapped drive GPO, and sets up the file server (adds to domain, creates file shares) (trunucated for length):
+Then I ran an Ansible script named <LINK>windows-file-server.yml to deploy the <LINK>drive-maker.ps1 file which creates a mapped drive GPO (gives each group specified in the domain one mapped drive to a file share) on dc-blue1. The rest of the Ansible playbook sets up the file server (fs-blue1) itself (adds to domain, creates file shares) Overall output is truncated for length. Command directly below:
 
-```powershell
+```bash
 ansible-playbook windows-file-server.yml --ask-pass -K -i inventories/windows-m10.yaml
 ```
 
@@ -102,9 +102,9 @@ ansible-playbook windows-file-server.yml --ask-pass -K -i inventories/windows-m1
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
-## 10.3
+## 10.3 Windows 10
 
-Added the workstation to the domain with the following ansible command:
+Added the workstation (wks01-blue1) to the domain with the Ansible playbook named <LINK>windows-domain-add.yml command:
 
 ```powershell
 ansible-playbook windows-domain-add.yml --ask-pass -K -i inventories/windows-m10.yamlwer
@@ -112,14 +112,13 @@ ansible-playbook windows-domain-add.yml --ask-pass -K -i inventories/windows-m10
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
 
-**^ NOTE:** Above is the second time the workstation was added to the domain, first time the ansible script not end as it did not get that the system had rebooted (a problem I have encountered working with Ansible on Windows a few times.)
+**^ NOTE:** Above is the second time the workstation was added to the domain, first time the Ansible script not end as it did not get that the system had rebooted (a problem I have encountered working with Ansible on Windows a few times.)
 
 Below shows a users login session where is is seen that the host was added to the domain and that it has access to it's groups network share:
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/milestone_10_pic/.gitbook/assets/image (36).png" alt=""><figcaption></figcaption></figure>
 
-Troubleshooting
-
+## Troubleshooting
 * Dont know how to make the GPO automatically
 * Can create and link GPO with a powershell command, don't know how to then populate drive
 * There is a Drive.xml file in the GPO section that houses data for drives, going to try to automate that
@@ -158,11 +157,6 @@ Troubleshooting
 * Also found that the GPT.ini file within the GPO path needs to increment the version number by 262144 (seems to do this when adding one drive so multiple in one = one version increment)
 * Working on a test enviro resetting...works on a snapshotted enviro LETS GOOOOOOOOOO
 
-&#x20;Look below for the gpo creation process:
-
-[https://rakhesh.com/windows/export-and-import-group-policy-objects-gpos/](https://rakhesh.com/windows/export-and-import-group-policy-objects-gpos/)
-
-
 
 Sources:
 
@@ -180,4 +174,3 @@ Sources:
 * [https://evilgpo.blogspot.com/2012/11/guids-guids-guids.html?m=1](https://evilgpo.blogspot.com/2012/11/guids-guids-guids.html?m=1)
 * [https://technet440.rssing.com/chan-6827930/article14385.html?zx=814](https://technet440.rssing.com/chan-6827930/article14385.html?zx=814)
 * [https://stackoverflow.com/questions/71330098/ps1-create-custom-attribute-script-to-set-adobject-the-parameter-is-incorrect](https://stackoverflow.com/questions/71330098/ps1-create-custom-attribute-script-to-set-adobject-the-parameter-is-incorrect)
-*
