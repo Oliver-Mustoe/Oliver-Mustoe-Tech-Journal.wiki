@@ -107,6 +107,9 @@ All alerts presented use the following settings. These settings allow the search
 
 
 ### Detection 1: NET COMMANDS
+| Alert Name 	| Severity 	|
+|------------	|----------	|
+| 350NETALERT 	| HIGH 	|
 
 _TTP Description:_
 
@@ -118,10 +121,6 @@ net user Administrator
 net user <username> /domain
 net localgroup administrators
 ```
-
-#### Alert Name: 350NETALERT
-
-**SEVERITY:** HIGH
 
 **Alert Search**
 
@@ -137,6 +136,9 @@ stats count by host,SubjectUserSid,CommandLine,ParentProcessName
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/proj_3/assets/image (21).png" alt=""><figcaption></figcaption></figure>
 
 ### Detection 2: NTDS COMMANDS
+| Alert Name 	| Severity 	|
+|------------	|----------	|
+| 350NTDSACTIVITY | CRITICAL |
 
 _TTP Description:_
 
@@ -155,10 +157,6 @@ ntdsutil "ac i ntds" "ifm" "create full C:WindowsTemptmp" q q
 esentutl /p /o ntds.dit
 ```
 
-#### Alert Name: 350NTDSACTIVITY
-
-**SEVERITY:** CRITICAL
-
 **Alert Search**
 
 ```splunk-spl
@@ -175,6 +173,9 @@ stats count by host,SubjectUserSid,CommandLine,ParentProcessName
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/proj_3/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
 ### Detection 3: SCHEDULED TASK COMMANDS
+| Alert Name 	| Severity 	|
+|------------	|----------	|
+| 350SCHTASKS | HIGH |
 
 _TTP Description:_
 
@@ -183,10 +184,6 @@ In the execution stage of an attack, Chimera has been observed using scheduled t
 ```
 schtasks /create /ru "SYSTEM" /tn "update" /tr "cmd /c c:windowstempupdate.bat" /sc once /f /st 06:59:00
 ```
-
-#### Alert Name: 350SCHTASKS
-
-**SEVERITY:** HIGH
 
 **Alert Search**
 
