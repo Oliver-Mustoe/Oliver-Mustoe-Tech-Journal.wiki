@@ -48,6 +48,9 @@ Below is a dropdown with chronological details about each week in SEC-350
 
 ### 📆 Week 12
 - Created a guide to Active Directory install and Wazuh setup on Windows [[AD and Wazuh agent on Windows]]
+
+### 📆 Week 15
+- Created and finished [[Project 3 - Threat Hunting]]
 </details>
 
 ***
