@@ -111,7 +111,7 @@ All alerts presented use the following settings. These settings allow the search
 |------------	|----------	|
 | 350NETALERT 	| HIGH 	|
 
-_TTP Description:_
+**TTP Description:**
 
 In the discovery stage of an attack, Chimera has been observed using the following `net` commands to identify information about the host they are on.
 
@@ -122,7 +122,7 @@ net user <username> /domain
 net localgroup administrators
 ```
 
-**Alert Search**
+**Alert Search:**
 
 ```splunk-spl
 index="350" source="wineventlog:security" | rex field=_raw "Name='SubjectUserSid'>(?<SubjectUserSid>.*?)<\/Data.*'CommandLine'>(?<CommandLine>.*[nN][eE][tT].*?)<\/Data.*Name='ParentProcessName'>(?<ParentProcessName>.*?)<\/Data" |
@@ -140,7 +140,7 @@ stats count by host,SubjectUserSid,CommandLine,ParentProcessName
 |------------	|----------	|
 | 350NTDSACTIVITY | CRITICAL |
 
-_TTP Description:_
+**TTP Description:**
 
 In the Privilege escalation/discover phase Chimera has been observed running the tool [NtdsAudit](https://github.com/dionach/NtdsAudit) V2.0.5 to dump the hashes of domain users.
 
@@ -157,7 +157,7 @@ ntdsutil "ac i ntds" "ifm" "create full C:WindowsTemptmp" q q
 esentutl /p /o ntds.dit
 ```
 
-**Alert Search**
+**Alert Search:**
 
 ```splunk-spl
 index="350" source="wineventlog:security" | rex field=_raw "Name='SubjectUserSid'>(?<SubjectUserSid>.*?)<\/Data.*'CommandLine'>(?<CommandLine>.*[nN][tT][dD][sS].*?)<\/Data.*Name='ParentProcessName'>(?<ParentProcessName>.*?)<\/Data" |
@@ -177,7 +177,7 @@ stats count by host,SubjectUserSid,CommandLine,ParentProcessName
 |------------	|----------	|
 | 350SCHTASKS | HIGH |
 
-_TTP Description:_
+**TTP Description:**
 
 In the execution stage of an attack, Chimera has been observed using scheduled tasks to install Cobalt Strike and discovery commands. Example below.
 
@@ -185,7 +185,7 @@ In the execution stage of an attack, Chimera has been observed using scheduled t
 schtasks /create /ru "SYSTEM" /tn "update" /tr "cmd /c c:windowstempupdate.bat" /sc once /f /st 06:59:00
 ```
 
-**Alert Search**
+**Alert Search:**
 
 ```splunk-spl
 index="350" source="wineventlog:security" | rex field=_raw "Name='SubjectUserSid'>(?<SubjectUserSid>.*?)<\/Data.*'CommandLine'>(?<CommandLine>.*[sS][cC][hH][tT][aA][sS][kK][sS].*?)<\/Data.*Name='ParentProcessName'>(?<ParentProcessName>.*?)<\/Data" |
