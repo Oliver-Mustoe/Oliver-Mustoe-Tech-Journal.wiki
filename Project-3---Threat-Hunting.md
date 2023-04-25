@@ -4,14 +4,14 @@ This page covers content related to SEC-350 Project 3 - Threat Hunting, the head
 
 #### Table of contents
 
-* [Threat Actor: Chimera](threat-actor-chimera)
-* [Environment Setup](environment-setup)
-* [Agent Configuration](agent-configuration)
-* [Detections](detections)
-  * [Basic detection settings](basic-detection-settings)
-  * [Detection 1: NET COMMANDS](detection-1-net-commands)
-  * [Detection 2: NTDS COMMANDS](detection-2-ntds-commands)
-  * [Detection 3: SCHEDULED TASK COMMANDS](detection-3-scheduled-task-commands)
+* [Threat Actor: Chimera](#threat-actor-chimera)
+* [Environment Setup](#environment-setup)
+* [Agent Configuration](#agent-configuration)
+* [Detections](#detections)
+  * [Basic detection settings](#basic-detection-settings)
+  * [Detection 1: NET COMMANDS](#detection-1-net-commands)
+  * [Detection 2: NTDS COMMANDS](#detection-2-ntds-commands)
+  * [Detection 3: SCHEDULED TASK COMMANDS](#detection-3-scheduled-task-commands)
 
 ## Threat Actor: Chimera
 
