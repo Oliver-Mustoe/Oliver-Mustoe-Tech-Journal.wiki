@@ -22,11 +22,11 @@ With the success of the Taiwan superconductor industry in 2019, hackers are boun
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/proj_3/assets/image (9).png" alt=""><figcaption></figcaption></figure>
 
-Environment was made on my [480](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/SEC-480-Home) class environment in vCenter. Particularly [Milestone 8](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-8---Putting-the-Sec-in-DevSecOps) and [Milestone 9](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local). In my environment a domain called "sec.local" was also created and it contained AD1-350 as the domain controller and WKS1-350 as a domain joined host.
+Environment was made on my [480](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/SEC-480-Home) class environment in vCenter. Particularly content from [Milestone 8](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-8---Putting-the-Sec-in-DevSecOps) and [Milestone 9](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-9---Blue1.local) was used. In my environment a domain called "sec.local" was also created and it contained AD1-350 as the domain controller and WKS1-350 as a domain joined host.
 
 
 
-**NOTE** that the following files must be downloaded separately from Splunk and placed [Oliver-Mustoe-Tech-Journal/SEC-350/PROJ\_3/files/splunk/](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/SEC-350/PROJ\_3/files/splunk):
+**NOTE** that the following files must be downloaded separately from Splunk and placed in [Oliver-Mustoe-Tech-Journal/SEC-350/PROJ\_3/files/splunk/](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/SEC-350/PROJ\_3/files/splunk):
 
 * [Splunk enterprise deb](https://www.splunk.com/en\_us/download/splunk-enterprise.html)
 * [Splunk universal forwarder msi](https://www.splunk.com/en\_us/download/universal-forwarder.html)
@@ -61,6 +61,8 @@ Edit-WVMIP -vm ad1-350 -ethernetname Ethernet0 -ip 192.168.0.5 -mask 255.255.255
 Commands run to setup environment (Not including PowerShell (above) or VM deployment):
 
 ```bash
+ansible-playbook --ask-pass gateway-config.yml -i inventories/350-inventory.yml
+
 ansible-playbook -i inventories/350-inventory.yml active-directory-setup.yml --ask-pass -K
 ansible-playbook -i inventories/350-inventory.yml windows-domain-add-350.yml --ask-pass -K
 ansible-playbook -i inventories/350-inventory.yml splunk-enterprise-setup-350.yaml --ask-pass -K
@@ -169,7 +171,7 @@ stats count by host,SubjectUserSid,CommandLine,ParentProcessName
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/proj_3/assets/image (6).png" alt=""><figcaption></figcaption></figure>
 
-**NOTE:** Commands used by the actor have been modified to properly reflect the pathing needed for the commands to be executed in a single bat file. The threat actor likely did something similar to switch directories/pull files to run certain commands above. Even if the actor was to do so, the commands would still be caught using the search as seen above on the third line.
+**NOTE:** Commands used by the actor have been modified in the "Alert in Action" section to properly reflect the pathing needed for the commands to be executed in a single bat file. The threat actor likely did something similar to switch directories/pull files to run certain commands above. Even if the actor was to do so differently from the example, the commands would still be caught using the search as seen above on the third line.
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/proj_3/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
@@ -180,7 +182,7 @@ stats count by host,SubjectUserSid,CommandLine,ParentProcessName
 
 **TTP Description:**
 
-In the execution stage of an attack, Chimera has been observed using scheduled tasks to install Cobalt Strike and discovery commands. Example below.
+During the execution of an attack, Chimera has been observed using scheduled tasks to install Cobalt Strike and perform discovery commands through a .bat file. Example below.
 
 ```
 schtasks /create /ru "SYSTEM" /tn "update" /tr "cmd /c c:windowstempupdate.bat" /sc once /f /st 06:59:00
