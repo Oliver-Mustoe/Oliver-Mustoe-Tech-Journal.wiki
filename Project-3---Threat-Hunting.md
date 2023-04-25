@@ -10,6 +10,7 @@ This page covers content related to SEC-350 Project 3 - Threat Hunting, the head
   * [Detection 1: NET COMMANDS](#detection-1-net-commands)
   * [Detection 2: NTDS COMMANDS](#detection-2-ntds-commands)
   * [Detection 3: SCHEDULED TASK COMMANDS](#detection-3-scheduled-task-commands)
+* [Source List](#source-list)
 
 ## Threat Actor: Chimera
 
@@ -193,3 +194,9 @@ stats count by host,SubjectUserSid,CommandLine,ParentProcessName
 **Alert in Action:**
 
 <figure><img src="https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/proj_3/assets/image (37).png" alt=""><figcaption></figcaption></figure>
+
+## Source list
+- https://research.nccgroup.com/2021/01/12/abusing-cloud-services-to-fly-under-the-radar/
+* https://medium.com/cycraft/taiwan-high-tech-ecosystem-targeted-by-foreign-apt-group-5473d2ad8730
+* https://cycraft.com/download/CyCraft-Whitepaper-Chimera_V4.1.pdf
+* https://cycrafttechnology.medium.com/threat-attribution-chimera-under-the-radar-7c4cce390efd
