@@ -108,7 +108,7 @@ All alerts presented use the following settings. These settings allow the search
 
 ### Detection 1: NET COMMANDS
 
-TTP Description:
+_TTP Description:_
 
 In the discovery stage of an attack, Chimera has been observed using the following `net` commands to identify information about the host they are on.
 
@@ -138,7 +138,7 @@ stats count by host,SubjectUserSid,CommandLine,ParentProcessName
 
 ### Detection 2: NTDS COMMANDS
 
-TTP Description:
+_TTP Description:_
 
 In the Privilege escalation/discover phase Chimera has been observed running the tool [NtdsAudit](https://github.com/dionach/NtdsAudit) V2.0.5 to dump the hashes of domain users.
 
@@ -176,7 +176,7 @@ stats count by host,SubjectUserSid,CommandLine,ParentProcessName
 
 ### Detection 3: SCHEDULED TASK COMMANDS
 
-TTP Description:
+_TTP Description:_
 
 In the execution stage of an attack, Chimera has been observed using scheduled tasks to install Cobalt Strike and discovery commands. Example below.
 
