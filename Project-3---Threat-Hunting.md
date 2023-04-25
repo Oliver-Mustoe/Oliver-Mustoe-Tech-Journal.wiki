@@ -66,7 +66,7 @@ ansible-playbook -i inventories/350-inventory.yml splunk-enterprise-setup-350.ya
 ansible-playbook -i inventories/350-inventory.yml win-splunk-forwarder-setup.yaml --ask-pass -K
 ```
 
-
+**NOTE:** I would also correctly set SPLUNK-350's timezone to "America/New York"
 
 ## Agent Configuration
 
