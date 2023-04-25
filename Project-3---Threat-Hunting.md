@@ -1,5 +1,3 @@
-# Project 3 - Threat Hunting
-
 This page covers content related to SEC-350 Project 3 - Threat Hunting, the head of all of my linked scripts in GitHub is located [Oliver-Mustoe-Tech-Journal/SEC-350/PROJ\_3/](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/SEC-350/PROJ\_3). When  running any commands it is expected that you are in that directory.
 
 #### Table of contents
