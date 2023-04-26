@@ -62,7 +62,7 @@ Commands run to setup environment (Not including PowerShell (above) or VM deploy
 
 ```bash
 ansible-playbook --ask-pass gateway-config.yml -i inventories/350-inventory.yml
-
+ansible-playbook --ask-pass gateway-config-dhcp.yml -i inventories/350-inventory.yml
 ansible-playbook -i inventories/350-inventory.yml active-directory-setup.yml --ask-pass -K
 ansible-playbook -i inventories/350-inventory.yml windows-domain-add-350.yml --ask-pass -K
 ansible-playbook -i inventories/350-inventory.yml splunk-enterprise-setup-350.yaml --ask-pass -K
