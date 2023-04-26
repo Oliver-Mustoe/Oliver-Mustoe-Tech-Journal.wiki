@@ -16,7 +16,7 @@ The head of all of my linked scripts in GitHub is located [Oliver-Mustoe-Tech-Jo
 
 ## Threat Actor: Chimera
 
-With the success of the Taiwan superconductor industry in 2019, hackers are bound to notice. That is where my threat actor, Chimera, comes into play. Throughout 2019-2021 multiple companies have been impacted from this ATP. They started in 2019 specifically on the Taiwan high-tech superconductor industry and have continued to expand into the airline industry. Of particular interest to this group is sensitive/patented information stored with this companies that might give competitors or nation states a one up in their own production.
+With the success of the Taiwan superconductor industry in 2019, hackers were bound to notice. That is where my threat actor, Chimera, comes into play. Observed throughout 2019-2021, multiple companies from varied industries have been impacted from this ATP. They started in 2019 specifically on the Taiwan high-tech superconductor industry and have continued to expand into the airline industry. Of particular interest to this group is sensitive/patented information that might give competitors or nation states a one up in their own production.
 
 ## Environment Setup
 
