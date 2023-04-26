@@ -148,7 +148,7 @@ stats count by host,SubjectUserSid,CommandLine,ParentProcessName
 In the Privilege escalation/discover phase Chimera has been observed running the tool [NtdsAudit](https://github.com/dionach/NtdsAudit) V2.0.5 to dump the hashes of domain users.
 
 ```
-msadcs.exe "NTDS.dit" -s "SYSTEM" -p RecordedTV_pdmp.txt --users-csv RecordedTV_users.csvcmd
+msadcs.exe "NTDS.dit" -s "SYSTEM" -p RecordedTV_pdmp.txt --users-csv RecordedTV_users.csv
 ```
 
 **NOTE:** renamed ntdsaudit.exe to msadcs.exe.
