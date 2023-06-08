@@ -85,3 +85,5 @@ Below are journal pages for technical processes ordered first to last in order o
 * [[Milestone 6 - Blue Network and vyos Provisioning with Ansible]]
 * [[Milestone 7 - Deploying and Post Provisioning of BlueX Linux Servers]]
 * [[Milestone 8 - Putting the Sec in DevSecOps]]
+* [[Milestone 9 - Blue1.local]]
+* [[Milestone 10 - User and Service Provisioning]]
