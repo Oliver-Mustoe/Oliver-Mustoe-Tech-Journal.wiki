@@ -121,9 +121,9 @@ This part of the milestone was way more convoluted than it needed to be on my en
 I used the following command to setup my ansible.cfg:
 
 ```bash
-cat >> ~/.ansible.cfg << EOF
+cat >> ~/.ansible.cfg << EOF
 [defaults]
-host_key_checking = false
+host_key_checking = false
 EOF
 ```
 
