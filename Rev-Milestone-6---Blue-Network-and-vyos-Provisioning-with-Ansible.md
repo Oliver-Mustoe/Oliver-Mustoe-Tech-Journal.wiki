@@ -84,10 +84,10 @@ I then logged in with the reset password and ran the following to prep the VM (f
 
 ```
 configure
-delete interfaces ethernet eth0 hw-id
-delete iterfaces ethernet eth1 hw-id
-set interfaces ethernet eth0 address dhcp
-set service ssh listen-address 0.0.0.0
+delete interfaces ethernet eth0 hw-id
+delete iterfaces ethernet eth1 hw-id
+set interfaces ethernet eth0 address dhcp
+set service ssh listen-address 0.0.0.0
 commit
 save
 ```
@@ -133,7 +133,7 @@ Then I filled in a inventory file ([fw-blue1-vars.txt](https://github.com/Oliv
 
 ```
 [vyos]
-10.0.17.102 hostname=fw-blue1 mac=00:50:56:81:3f:b2 wan_ip=10.0.17.200 lan_ip=10.0.5.2 network=10.0.5.0/24 nameserver=10.0.17.4 gateway=10.0.17.2
+10.0.17.102 hostname=fw-blue1 mac=00:50:56:81:3f:b2 wan_ip=10.0.17.200 lan_ip=10.0.5.2 network=10.0.5.0/24 nameserver=10.0.17.4 gateway=10.0.17.2
 
 [vyos:vars]
 ansible_python_interpreter=/usr/bin/python3
@@ -156,7 +156,7 @@ Then I powered it on and ran the following commands while SSH’d into fw-blue
 ```
 configure
 # Interface setup for eth0
-delete interfaces ethernet eth0 address dhcp
+delete interfaces ethernet eth0 address dhcp
 set interfaces ethernet eth0 address 10.0.17.200/24
 # Interface setup for eth1
 set interfaces ethernet eth1 address 10.0.5.2/24
@@ -164,15 +164,15 @@ set interfaces ethernet eth1 address 10.0.5.2/24
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 set system name-server 10.0.17.4
 # DNS forwarding setup
-set service dns forwarding listen-address 10.0.5.2
-set service dns forwarding allow-from 10.0.5.0/24
-set service dns forwarding system
+set service dns forwarding listen-address 10.0.5.2
+set service dns forwarding allow-from 10.0.5.0/24
+set service dns forwarding system
 # NAT forwarding setup
-set nat source rule 10 outbound-interface eth0
-set nat source rule 10 source address 10.0.5.0/24
-set nat source rule 10 translation address masquerade
+set nat source rule 10 outbound-interface eth0
+set nat source rule 10 source address 10.0.5.0/24
+set nat source rule 10 translation address masquerade
 # Setting system hostname
-set system host-name fw-blue1
+set system host-name fw-blue1
 commit
 save
 ```
