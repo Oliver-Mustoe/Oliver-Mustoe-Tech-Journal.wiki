@@ -73,7 +73,7 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 ***
 
 ### :receipt: Ordered Technical journals
-Below are journal pages for technical processes ordered first to last in order of completion (revised versions include higher quality images, and in some cases, corrected commands if need be - if in doubt be sure to cross reference with non-revised):   
+Below are journal pages for technical processes ordered first to last in order of completion (revised versions include higher quality images, and in some cases, corrected commands if need be - if in doubt be sure to cross reference with non-revised and **IF COMMANDS ARENT WORKING, RETYPE THE SPACES IN THE TERMINAL**):   
 * [[Milestone Bare Metal 1 - ESXi Setup]]
 * [Rev-Milestone 2- AD](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Rev-Milestone-2--AD)
 * * [[Milestone 2- AD]]
