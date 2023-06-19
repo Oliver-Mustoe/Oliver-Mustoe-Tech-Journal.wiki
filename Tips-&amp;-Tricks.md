@@ -61,3 +61,11 @@ Like for example, the following will download and install Wireguard:
 ```
 (New-Object Net.WebClient).DownloadFile("https://download.wireguard.com/windows-client/wireguard-installer.exe", "$env:temp\wireguard-installer.exe") | Start-Process "$env:temp\wireguard-installer.exe"
 ```
+***
+Install open-vm-tools with the following (rhel is used below, for deb change `dnf` with `apt`)
+```
+sudo dnf install open-vm-tools -y
+sudo dnf install open-vm-tools-desktop -y
+# And if using i3 add the following to "~/.config/i3/config" and restart the vm:
+exec --no-startup-id vmware-user-suid-wrapper
+``` 
