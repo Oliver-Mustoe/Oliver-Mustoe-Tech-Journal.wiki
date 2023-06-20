@@ -66,6 +66,9 @@ Install open-vm-tools with the following (rhel is used below, for deb change `dn
 ```
 sudo dnf install open-vm-tools -y
 sudo dnf install open-vm-tools-desktop -y
-# And if using i3 add the following to "~/.config/i3/config" and restart the vm:
+# And if using i3 add the following to "~/.config/i3/config" and restart the vm if copy paste isnt working:
 exec --no-startup-id vmware-user-suid-wrapper
 ``` 
+***
+A computer fix that I used to fix a Windows laptop that was malfunctioning  
+https://www.easeus.com/computer-instruction/windows-stop-code-0xc000021a.html
