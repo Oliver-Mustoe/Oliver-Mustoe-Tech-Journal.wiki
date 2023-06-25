@@ -258,7 +258,7 @@ I installed Ansible on my xubuntu-wan VM by running the following commands:
 ```bash
 sudo apt update
 sudo apt install sshpass python3-paramiko git -y
-sudo apt-add-repository ppa:ansible/ansible
+sudo apt-add-repository ppa:ansible/ansible
 sudo apt update
 sudo apt install ansible -y
 ```
@@ -502,8 +502,8 @@ When the host was powered on, I signed in as the rangeuser (had to press Enter t
 
 ```bash
 sudo sysctl -w net.ipv6.conf.all.disable_ipv6=1
-sudo sysctl -w net.ipv6.conf.default.disable_ipv6=1
-sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1
+sudo sysctl -w net.ipv6.conf.default.disable_ipv6=1
+sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1
 ```
 
 ![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image108.png?raw=true)
@@ -511,7 +511,7 @@ sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1
 Then I downloaded and ran the following the [instructor provided script:](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-server.sh)
 
 ```bash
-wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-server.sh && sudo bash ubuntu-server.sh
+wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-server.sh && sudo bash ubuntu-server.sh
 ```
 
 **NOTE:** Did once try to run the bash command as a non-root user, which resulted in a bunch of issues with permissions. Just stopped the command and added sudo to the command! Also, a screen pop-up came asking for restarting services, I just pressed enter and it worked fine.
