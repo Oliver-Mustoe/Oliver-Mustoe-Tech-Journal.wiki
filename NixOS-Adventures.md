@@ -24,7 +24,7 @@ After settings up a config (which I have mostly done through google) you can set
 sudo nixos-rebuild switch
 ```
 
-Which will immediatly apply your results AND make it the boot. `sudo nixos-rebuild test` should apply it but not make it boot - it still seems to make it boot for me but I havent really tested it much.
+Which will immediately apply your results AND make it the boot. `sudo nixos-rebuild test` should apply it but not make it boot - it still seems to make it boot for me but I haven't really tested it much. I SHOULD ALSO NOTE THAT WHEN TRANSFERING CONFIGS REMEMBER TO EDIT THE USERS PROPERLY - IN SIMPLE TERMS HAVE THE USERNAME OF THE USER ON THE MACHINE IN THE CONFIG WHEN SWAPPING CONFIGS BETWEEN SYSTEMS FOR IT NOT TO BREAK!!! < Explore user management more in nix.
 
 Apparently `nixos-rebuild` can be used to set configs to remote systems, to quote [nixos.wiki](https://nixos.wiki/wiki/Nixos-rebuild):
 > nixos-rebuild can also be used to build and deploy system configurations on remote hosts via SSH. To use a remote host to build your system and deploy it on the current host, use:
@@ -58,6 +58,10 @@ You can even add the `--run` flag to run a flag in the enviro!
 
 Then you can cleanup with `nix-collect-garbage`
 
+# Wanted TODOS
+- Explore how to make dev enviros
+- Explore user management in NixOS
+- Explore remote application of the config file
 
 # Info
 Following is specifications/syntax for various Nix things I think to be important in a fast and readable way.
