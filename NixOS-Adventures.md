@@ -1,6 +1,6 @@
 ![upload_505fa8caf500683c8a5953377a3af15a](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/assets/71083461/54245887-2e39-40d1-ab97-d6944a73536c)
 
-Recently I have been enjoying [NixOS](https://https://nixos.org/) and I below details my chronicles with using it
+Recently I have been enjoying [NixOS](https://https://nixos.org/) and below details my chronicles with using it
 
 # Why am I testing with it?
 I always love having fun with random distros - but NixOS has a really cool twist. NixOS makes "reproducible, declarative and reliable systems" according to it's sales pitch, and while the idea to be able to make systems that are all these things seem like a pipe dream - I was intrigued. So far my usage has lived up to the hype!
