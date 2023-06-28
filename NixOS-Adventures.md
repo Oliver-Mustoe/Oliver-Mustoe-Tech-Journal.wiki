@@ -63,7 +63,7 @@ Then you can cleanup with `nix-collect-garbage`
 Following is specifications/syntax for various Nix things I think to be important in a fast and readable way.
 ## configuration.nix
 **LOCATION:**  
-`/etc/nixos/configuration.nix`
+- `/etc/nixos/configuration.nix`
 
 **COMMON CONFIGURATION FUNCTIONS:**
 - `enviroment.systemPackages` - specifies an array of packages to install onto the system
@@ -73,12 +73,28 @@ Following is specifications/syntax for various Nix things I think to be importan
 
 ## nix-shell
 **SYNTAX:**  
-`nix-shell <FLAGS>`
+- `nix-shell <FLAGS>`
 
 **FLAGS:**
 - `-p <PACKAGES>` - specifies what packages you want in the shell
 - `--run '<COMMANDS>'` - specifies what commands you what to run in the enviro
 
+## nixos-rebuild
+**SYNTAX:**  
+- `sudo nixos-rebuild <OPTION>`
+
+**FLAGS/OPTIONS:**
+- `switch` - apply the current `configuration.nix` file AND make it boot default
+- `test` - apply the current `configuration.nix` file AND DON'T make it boot default
+<!---
+// Syntax for command entries in info
+## <COMMAND>
+**SYNTAX:**  
+- `<SYNTAX>`
+
+**FLAGS:**
+- `<FLAG>`
+-->
 
 # Important links
 - [My current config files I am messing around with in VMs](https://github.com/Oliver-Mustoe/oliver-dotfiles)
