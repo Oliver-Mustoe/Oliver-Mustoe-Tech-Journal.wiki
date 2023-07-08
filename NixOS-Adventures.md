@@ -11,6 +11,7 @@ I always love having fun with random distros - but NixOS has a really cool twist
 3. [[Nix language: Basics]] (as I understand it!)
 
 ## TODOS
+- Finish https://nixos-and-flakes.thiscute.world/introduction/ (great book on flakes that I am reading through atm that I hope to finish and update these docs!)
 - Explore how to make dev enviros (Flakes)
 - How to setup nixOS
 - Explore user management in NixOS
