@@ -14,8 +14,9 @@ I always love having fun with random distros - but NixOS has a really cool twist
 - Finish https://nixos-and-flakes.thiscute.world/introduction/ (great book on flakes that I am reading through atm that I hope to finish and update these docs!)
 - Explore how to make dev enviros (Flakes)
 - How to setup nixOS
-- Explore user management in NixOS
+- Explore user management in NixOS (Home-manager aswell)
 - Explore remote application of the config file
+- Add to docs how to update the system ([link to doc](https://nixos.org/manual/nixos/stable/index.html#sec-upgrading), include [cleaning up the nix store](https://nixos.wiki/wiki/Cleaning_the_nix_store))
 
 # Important links
 - [My current config files I am messing around with in VMs](https://github.com/Oliver-Mustoe/oliver-dotfiles)
