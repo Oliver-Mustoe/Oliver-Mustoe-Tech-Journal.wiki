@@ -34,4 +34,4 @@ AND the specification that will prob be needed:
 > 
 > `# nixos-rebuild switch -I nixos-config=path/to/configuration.nix`
 
-I have not tested this option in NixOS **BUT** I hope to soon as this could **REALLY** give a reason to use NixOS as a server. It would be super sick to build a NixOS config > deploy it onto a remote machine > $profit. The other way around **ALSO** seems interesting where you could have a central NixOS server that you can pull configs from almost like a FOG server with images????? This REQUIRES some testing!
+I have not tested this option in NixOS **BUT** I hope to soon as this could **REALLY** give a reason to use NixOS as a server. It would be super sick to build a NixOS config > deploy it onto a remote machine > $profit. The other way around **ALSO** seems interesting where you could have a central NixOS server that you can pull configs from almost like a FOG server with images????? This REQUIRES some testing! Also their are a few projects like [NixOps](https://github.com/NixOS/nixops) that may already have the deployment functionality all set!
