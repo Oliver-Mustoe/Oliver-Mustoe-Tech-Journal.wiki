@@ -1,0 +1,17 @@
+Taken from <https://askubuntu.com/questions/116351/increase-partition-size-on-which-ubuntu-is-installed>
+
+The following describes in short detail how to resize a VM in VMware:
+
+1.  Resize the VM in the VM options
+
+2.  Inside the system, use `cfdisk` to resize the root partition (type should be `Linux filesystem`) to the size desired
+
+    1.  The command `df -h` can be used to find the root aka `/` partition
+
+3.  Then run the command
+
+    ``` Bash
+    resize2fs <ROOT PARTITION DEVICE NAME>
+    ```
+
+To resize the partition!
