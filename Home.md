@@ -73,6 +73,7 @@ Below is curated technical journals that cover tools related to password guessin
 * [[Sources for Network Rebuild (Practical Assessment 2)]]
 * [[Tips & Tricks]]
 * [How to make ssh-keys for github](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
+* [[How to resize a VM hard drive]]
 
 ## :clipboard: Default formatting
 * [[DefaultLandingPage]]
