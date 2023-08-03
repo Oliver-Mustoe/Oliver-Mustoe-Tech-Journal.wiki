@@ -1,4 +1,6 @@
-Taken from <https://askubuntu.com/questions/116351/increase-partition-size-on-which-ubuntu-is-installed>
+Taken from:
+1. <https://askubuntu.com/questions/116351/increase-partition-size-on-which-ubuntu-is-installed>
+1. https://ostechnix.com/resize-lvm-partitions-linux/
 
 The following describes in short detail how to resize a VM in VMware:
 
