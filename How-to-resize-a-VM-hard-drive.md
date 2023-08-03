@@ -22,7 +22,7 @@ To resize the partition!
 
 ***
 
-To resize a lvm parition, make sure the pool has enough space (using `cfdisk like above) and resize the lvm partition with:
+To resize a lvm parition, make sure the pool has enough space (using `cfdisk` like above) and resize the lvm partition with:
 ```bash
 sudo lvextend -L +<AMOUNT>G /dev/<lvm_partition_path>
 ```
