@@ -15,3 +15,12 @@ The following describes in short detail how to resize a VM in VMware:
     ```
 
 To resize the partition!
+
+***
+
+To resize a lvm parition, make sure the pool has enough space (using `cfdisk like above) and resize the lvm partition with:
+```bash
+sudo lvextend -L +<AMOUNT>G /dev/<lvm_partition_path>
+```
+
+And then use `resize2fs` to use the space!
