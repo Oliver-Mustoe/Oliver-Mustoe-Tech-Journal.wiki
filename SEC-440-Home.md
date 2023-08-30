@@ -1,9 +1,9 @@
 # Welcome to my SEC-440 Tech Journal!!!
 This is my landing page for SEC-440, where you will find the following:
 ### <img src="https://raw.githubusercontent.com/Oliver-Mustoe/Oliver-Mustoe/main/git_images/Champlain_College_seal.png" width="15"> Class description
-Taken from course [Canvas]():   
+Taken from course [Canvas](https://champlain.instructure.com/courses/2088184):   
 ```
-PUT DESCRIPTION OF CLASS FROM SYLLABUS/LINK THE CANVAS LINK ABOVE TO CANVAS PAGE
+Students in this course will integrate concepts from the previous courses in the security  sequence into a comprehensive perspective of security for an information system. The security topics will include hardware, software, malware, protocols, threat models, services, analysis,  social engineering, employee responsibility, recovery, incident response, and prevention. Students will gain practical experience in securing an operational network while maintaining  necessary services.
 ```
 ***
 
