@@ -1,7 +1,7 @@
 # Welcome to my SYS-350 Tech Journal!!!
 This is my landing page for SYS-350, where you will find the following:
 ### <img src="https://raw.githubusercontent.com/Oliver-Mustoe/Oliver-Mustoe/main/git_images/Champlain_College_seal.png" width="15"> Class description
-Taken from course [Canvas]():   
+Taken from course [Canvas](https://champlain.instructure.com/courses/2088252):   
 ```
 This advanced course will concentrate on current server based virtualization solutions used in the modern enterprise. This investigation will include VMWare's vSphere and how these technologies can be leveraged for server consolidation and automation.
 ```
