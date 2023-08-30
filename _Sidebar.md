@@ -149,6 +149,7 @@
 * [[Milestone 10 - User and Service Provisioning]]
 </details>
 
+<details>
 <summary>[[SEC-440 Home]]</summary>    
 <br>   
 
@@ -156,6 +157,7 @@
 
 </details>
 
+<details>
 <summary>[[SYS-350 Home]]</summary>    
 <br>   
 
