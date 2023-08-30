@@ -52,18 +52,39 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 <summary>Tool references</summary>
 <br>   
 
-## Packet Tracer
+## :bookmark_tabs: VyOS
+* [[Vyos reference]]
+
+## :bookmark_tabs: Syslog
+* [[Syslog reference]]
+
+## :bookmark_tabs: [Network diagrams](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/tech_journal_backups/SEC-350/Network_diag)
+* [1/24/23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Network_diag/diagram_1-24-23.md)
+
+## :bookmark_tabs: Wazuh
+* [[Wazuh reference]]
+
+## :bookmark_tabs: SSH keys
+* [[SSH keys reference]]
+
+## :bookmark_tabs: Netplan
+* [[Netplan reference]]
+
+## :bookmark_tabs: AD and Wazuh agent on Windows
+* [AD and Wazuh agent on Windows](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/AD-and-Wazuh-agent-on-Windows)
+
+## :bookmark_tabs: Packet Tracer
 * [[Dedicated page for Packet Tracer]]
-## NMAP
+## :bookmark_tabs: NMAP
 * [[Dedicated NMAP commands and techniques page]]
 
-## Passwords guessing & cracking (cewl, rsmangler, hydra, JtR, hashcat, content on /etc/shadow and passwd)
+## :bookmark_tabs: Passwords guessing & cracking (cewl, rsmangler, hydra, JtR, hashcat, content on /etc/shadow and passwd)
 Below is curated technical journals that cover tools related to password guessing and cracking (shows workflow aswell):
 * [[Lab 5.1: Password-Guessing]]
 * [[Lab 6.1 Password Cracking - Linux]]
 * Later half of [Lab 7.1 - Exploiting Pippin](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-7.1---Exploiting-Pippin)
 
-## Weevely
+## :bookmark_tabs: Weevely
 * [Lab 8.1 - Weevely](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-8.1---Weevely)
 ***
 </details>
