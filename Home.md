@@ -45,6 +45,8 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 * [[SYS-300 - Linux From Scratch]]
 * [[SEC-350 Home]]
 * [[SEC-480 Home]]
+* [[SYS-350 Home]]
+* [[SEC-440 Home]]
 
 
 ## :toolbox: Extras
