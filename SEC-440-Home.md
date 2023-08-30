@@ -25,8 +25,8 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 
 <summary></summary>  
  
-## :bookmark_tabs: .
-* .
+## :bookmark_tabs: VyOS
+* [[Vyos reference]]
    
 </details>
 
