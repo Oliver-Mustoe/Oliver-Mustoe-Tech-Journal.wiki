@@ -13,7 +13,7 @@ Below is a dropdown with chronological details about each week in SYS-350
 <summary></summary>   
 
 ### :date: Week 1
-* .
+* Created and finished [[Milestone 1 - ESXi and Basic Networking]]
    
 </details>
 
