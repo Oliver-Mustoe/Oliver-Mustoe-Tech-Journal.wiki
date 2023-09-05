@@ -40,13 +40,14 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 ***
 
 ### :receipt: Ordered Technical journals
-Below are journal pages for technical processes ordered first to last in order of completion:   
+Below are journal pages for technical assignments ordered first to last in order of completion:   
 * .
 
 
 ***
-| Version | Comments                                              | Date   |
-|---------|-------------------------------------------------------|--------|
-| v2      | Emoji                                                 | 2/22/22 |
-| v1.1    | Expanding tools                                       | 1/16/22 |
-| v1.0    | Initial default formatting for landing pages          | 9/2/22 |
+| Version | Comments                                                      | Date    |
+|---------|---------------------------------------------------------------|---------|
+| v2.1    | Changed some of the verbage under "Ordered Technical journals | 2/22/22 |
+| v2      | Emoji                                                         | 2/22/22 |
+| v1.1    | Expanding tools                                               | 1/16/22 |
+| v1.0    | Initial default formatting for landing pages                  | 9/2/22  |
