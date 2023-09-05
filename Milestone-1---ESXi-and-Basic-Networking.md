@@ -10,8 +10,8 @@ This page journals content related to SYS-350 milestone 1.
     1.  [GW01 reflection](#gw01-reflection)
 4.  [Xubuntu setup](#xubuntu-setup)
     1.  [Xubuntu reflection](#xubuntu-reflection)
-5.  [xbase/firewall setup](#xbasefirewall-setup)
-    1.  [xbase and firewall reflection](#xbase-and-firewall-reflection)
+5.  [mgmt1/firewall setup](#mgmt1firewall-setup)
+    1.  [mgmt1 and firewall reflection](#mgmt1-and-firewall-reflection)
 6.  [Base images](#base-images)
     1.  [pfSense base image setup](#pfSense-base-image-setup)
     2.  [Xubuntu base image setup](#xubuntu-base-image-setup)
@@ -364,9 +364,14 @@ Finally I would go back into the ESXI host managment and reset the ESXI hostname
 
 Then I pressed Esc, applied the changed and restarted the management network with a "Y" to the prompt.
 
+And then I set my "xbase" management VM's hostname with the following:
+```bash
+sudo hostnamectl set-hostname mgmt1
+```
+
 ## xbase and firewall reflection 
 
-The pfSense setup and the Xubuntu finishing steps were pretty easy as I have done them in previous classes. Here also shows that I did not sysprep my Xubuntu and would later have to go back and make a Xubuntu base image. I may go back later and destroy the Xubuntu management VM \> create a linked clone from base to save space but as I have 900GB on the datastore2 I should be fine. I did also install google remote desktop/google chrome on "xbase" but did not include it in this tech journal as it is a personal preference and not a lab requirement (but I do plan on making a guide for it as it seems to be a process I do a lot.) When I originally setup ESXI I also gave the ESXI a weird hostname that I corrected as the last thing by changing it to "super10" - doesn't change anything technical but I though it looked nicer :). Overall I liked the lab and it feels like a nice refresher of topics I covered last semester. I see on the horizon that vcenter installation will be next week which I am excited for as it means I will be able to more quickly manage my VMs.
+The pfSense setup and the Xubuntu finishing steps were pretty easy as I have done them in previous classes. Here also shows that I did not sysprep my Xubuntu and would later have to go back and make a Xubuntu base image. I may go back later and destroy the Xubuntu management VM \> create a linked clone from base to save space but as I have 900GB on the datastore2 I should be fine. I did also install google remote desktop/google chrome on "mgmt1" but did not include it in this tech journal as it is a personal preference and not a lab requirement (but I do plan on making a guide for it as it seems to be a process I do a lot.) When I originally setup ESXI I also gave the ESXI a weird hostname that I corrected as the last thing by changing it to "super10" - doesn't change anything technical but I though it looked nicer. I also forgot to change "xbase" to "mgmt1" until the end of the section. Overall I liked the lab and it feels like a nice refresher of topics I covered last semester. I see on the horizon that vcenter installation will be next week which I am excited for as it means I will be able to more quickly manage my VMs.
 
 # Base images 
 
