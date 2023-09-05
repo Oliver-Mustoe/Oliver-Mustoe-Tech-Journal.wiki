@@ -383,11 +383,11 @@ While going through this lab I did not make base images for pfSense and Xubuntu 
 
 **NOTE:** This creation took place originally while "xubuntu2204.base" was going through its installer created.
 
-At this point I created another vm called "pf.base" in which I created an exact replica of "GW01-WAN" in its VM settings \> installed pfSense BUT SHUTDOWN INSTEAD OF REBOOT \> disconnected its cd by changing it to "Host Device":
+At this point I created another vm called "pf.base" in which I created an exact replica of "GW01-WAN" in its VM settings (see [GW01-WAN Setup](#gw01-wan-setup)) \> installed pfSense BUT SHUTDOWN INSTEAD OF REBOOT \> disconnected its cd by changing it to "Host Device":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/image1.png)
 
-And too a screenshot by going to the "Actions" tab on the VM \> Snapshots \> Take Snapshot:
+And created a snapshot by going to the "Actions" tab on the VM \> Snapshots \> Take Snapshot:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/image46.png)
 
@@ -405,7 +405,7 @@ I then went through the Xubuntu installer, making the same user/setting the same
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media2/101946.png)
 
-(NOTE: Did require unchecking the "Enable Networking" checkbox and re-checking it as I incorrectly set the DNS. Doing this allows networking to rest itself)
+(NOTE: Did require unchecking the "Enable Networking" checkbox and re-checking it as I incorrectly set the DNS. Doing this allows networking to reset itself)
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media2/103119.png)
 
