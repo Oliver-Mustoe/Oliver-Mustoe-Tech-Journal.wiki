@@ -319,7 +319,7 @@ With this finished the install would begin!
 
 This step was pretty uneventful overall, as I have setup Xubuntu numerous times know especially in a minimal installation. What mistake I did make was like pfSense I forgot to make a base snapshot before it rebooted, which I could have fixed by sysprepping the VM before installing other stuff on it but as we see later that did not happen :).
 
-# xbase/firewall setup 
+# mgmt1/firewall setup 
 
 Once the Xubuntu installation was complete, I restarted the VM (at the prompt inside the VM, did need to press Enter once at the blackscreen) and was met with this screen:
 
@@ -369,7 +369,7 @@ And then I set my "xbase" management VM's hostname with the following:
 sudo hostnamectl set-hostname mgmt1
 ```
 
-## xbase and firewall reflection 
+## mgmt1 and firewall reflection 
 
 The pfSense setup and the Xubuntu finishing steps were pretty easy as I have done them in previous classes. Here also shows that I did not sysprep my Xubuntu and would later have to go back and make a Xubuntu base image. I may go back later and destroy the Xubuntu management VM \> create a linked clone from base to save space but as I have 900GB on the datastore2 I should be fine. I did also install google remote desktop/google chrome on "mgmt1" but did not include it in this tech journal as it is a personal preference and not a lab requirement (but I do plan on making a guide for it as it seems to be a process I do a lot.) When I originally setup ESXI I also gave the ESXI a weird hostname that I corrected as the last thing by changing it to "super10" - doesn't change anything technical but I though it looked nicer. I also forgot to change "xbase" to "mgmt1" until the end of the section. Overall I liked the lab and it feels like a nice refresher of topics I covered last semester. I see on the horizon that vcenter installation will be next week which I am excited for as it means I will be able to more quickly manage my VMs.
 
