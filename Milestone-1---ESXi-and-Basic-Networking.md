@@ -359,9 +359,10 @@ I then continued on with the steps as default values \> reloaded pfSense (was pr
 
 Example below showing that from my xbase management VM I can access the internet: ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/155842.png)
 
-Finally I would go back into the ESXI host managment I reset the hostname to "super10":
+Finally I would go back into the ESXI host managment I reset the hostname to "super10" (see [here](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Milestone-1---ESXi-and-Basic-Networking#xbase-and-firewall-reflection:~:text=Then%20in%20%22DNS%20Configuration%22%20I%20set%3A) to see how to get to this screen as it is the same one I accessed for "DNS Configuration" during the [ESXI Configuration](#esxi-configuration)):
 ![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/assets/71083461/7b304a25-3164-429a-8eff-189ebcb049fb)
 
+Then I pressed Esc, applied the changed and restarted the management network with a "Y" to the prompt.
 
 ## xbase and firewall reflection 
 
