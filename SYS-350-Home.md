@@ -26,7 +26,7 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 <summary></summary>  
  
 ## :bookmark_tabs: .
-* [[Milestone 1 - ESXi and Basic Networking]]
+* .
    
 </details>
 
@@ -34,4 +34,4 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 
 ### :receipt: Ordered Technical journals
 Below are journal pages for technical processes ordered first to last in order of completion:   
-* .
+* [[Milestone 1 - ESXi and Basic Networking]]
