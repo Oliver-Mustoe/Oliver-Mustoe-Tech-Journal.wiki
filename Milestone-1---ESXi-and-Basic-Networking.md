@@ -17,7 +17,7 @@ This page journals content related to SYS-350 milestone 1.
     2.  [Xubuntu base image setup](#xubuntu-base-image-setup)
     3.  [Base images reflection](#base-images-reflection)
 
-# ESXI Configuration {#esxi-configuration}
+# ESXI Configuration 
 
 NOTE: IP during setup was changed from 192.168.7.21 to 192.168.7.20 after ESXI had been setup!
 
@@ -111,11 +111,11 @@ And then I could go to my set IP and I get the login to my ESXI web interface:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/image7.png)
 
-## ESXI Reflection {#esxi-reflection}
+## ESXI Reflection 
 
 This step was very familiar to me as I had done the exact same steps in my NET/SEC/SYS 480 class. Where I had most of the trouble was in setting my IP address from .21 to .20. When I initially set it I could no longer access my ESXI web interface. After troubleshooting this seemed to be a DNS issue in the lab and it is working as expected. I also had to reboot the box a couple of times when trying to access the ESXI host configuration since for some reason the Micron drive wasn't set as the boot default? I am not sure why this occurred but as I don't plan on restarting my server it is fine for now.
 
-# Datastore/Virtual switch setup {#datastore-setup}
+# Datastore/Virtual switch setup 
 
 First I didn't accept the program:
 
@@ -159,11 +159,11 @@ The virtual switch created:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/image80.png)
 
-## Datastore/Virtual switch reflection {#datastorevirtual-switch-reflection}
+## Datastore/Virtual switch reflection 
 
 This step was very familiar as it was almost the same as my NET/SEC/SYS 480 class. One major deviation was that I had to find out how to clear the partition table, as when I originally went to make a new datastore I ran into the issue of not having the ability to make it on my second drive. After investigating I deduced that since the drive had been used previously and was partitioned that was why ESXi couldn't make it a datastore. By clearing the partitions off it, I could then add it as a datastore.
 
-# GW01-WAN Setup {#gw01-wan-setup}
+# GW01-WAN Setup 
 
 I right clicked "Virtual Machines" \> "Create/Register VM" \> set the following settings to make "GW01-WAN" (screenshots show non-default info):
 
@@ -269,11 +269,11 @@ Setup complete below:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/image22.png)
 
-## GW01 reflection {#gw01-reflection}
+## GW01 reflection 
 
 This step went fairly smoothly as I have worked with pfSense before and have personally set it up from scratch, even the setup of the IP's was smooth. I did forget to take a snapshot of the VM, resulting in the necessity to make a [pfSense base image](#pfSense-base-image-setup), a mistake I do repeat for Xubuntu. Overall I do enjoy pfSense for it's simplicity but I have gained a lot of experience in Vyos and I have a lot of automation already built/know how to build so I would still call it my favorite.
 
-# Xubuntu setup {#xubuntu-setup}
+# Xubuntu setup 
 
 Then I created a VM for Xubuntu called "xubuntu2204.base" with the following specifications:
 
@@ -315,11 +315,11 @@ With this finished the install would begin!
 
 **NOTE:** Here I would make the [pfSense base image](#pfSense-base-image-setup) as I had forgot to setup my GW01-WAN as a base image and needed to make a dedicated VM for it.
 
-## Xubuntu reflection {#xubuntu-reflection}
+## Xubuntu reflection 
 
 This step was pretty uneventful overall, as I have setup Xubuntu numerous times know especially in a minimal installation. What mistake I did make was like pfSense I forgot to make a base snapshot before it rebooted, which I could have fixed by sysprepping the VM before installing other stuff on it but as we see later that did not happen :).
 
-# xbase/firewall setup {#xbasefirewall-setup}
+# xbase/firewall setup 
 
 Once the Xubuntu installation was complete, I restarted the VM (at the prompt inside the VM, did need to press Enter once at the blackscreen) and was met with this screen:
 
@@ -359,15 +359,15 @@ I then continued on with the steps as default values \> reloaded pfSense (was pr
 
 Example below showing that from my xbase management VM I can access the internet: ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/155842.png)
 
-## xbase and firewall reflection {#xbase-and-firewall-reflection}
+## xbase and firewall reflection 
 
 The pfSense setup and the Xubuntu finishing steps were pretty easy as I have done them in previous classes. Here also shows that I did not sysprep my Xubuntu and would later have to go back and make a Xubuntu base image. I may go back later and destroy the Xubuntu management VM \> create a linked clone from base to save space but as I have 900GB on the datastore2 I should be fine. I did also install google remote desktop/google chrome on "xbase" but did not include it in this tech journal as it is a personal preference and not a lab requirement (but I do plan on making a guide for it as it seems to be a process I do a lot.) Overall I liked the lab and it feels like a nice refresher of topics I covered last semester. I see on the horizon that vcenter installation will be next week which I am excited for as it means I will be able to more quickly manage my VMs.
 
-# Base images {#base-images}
+# Base images 
 
 While going through this lab I did not make base images for pfSense and Xubuntu from GW01-WAN and xubuntu2204.base. Below details the creation of each base VMs.
 
-## pfSense base image setup {#pfSense-base-image-setup}
+## pfSense base image setup 
 
 **NOTE:** This creation took place originally while "xubuntu2204.base" was going through its installer created.
 
@@ -383,7 +383,7 @@ And I named the snapshot "Base":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/image39.png)
 
-## Xubuntu base image setup {#xubuntu-base-image-setup}
+## Xubuntu base image setup 
 
 I created a vm called "xubuntu2204.base2" with the following VM specifications (ISO file was set to the same Xubuntu ISO used for "xubuntu2204.base"):
 
@@ -414,6 +414,6 @@ And then I went to the "Actions" tab on the VM \> Snapshots \> Take Snapshot \> 
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media2/105326.png)
 
-## Base images reflection {#base-images-reflection}
+## Base images reflection 
 
 Both of these were a good reminder that I have to take a second when going through the lab to read instruction/think about what I am doing. Something I mentioned before that I will probably end up doing it replacing my management VM with a linked clone of the base. My management clone also doesn't have openvm-tools so I will probably install that aswell.
