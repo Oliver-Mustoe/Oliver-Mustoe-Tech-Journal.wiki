@@ -321,7 +321,9 @@ This step was pretty uneventful overall, as I have setup Xubuntu numerous times 
 
 # mgmt1/firewall setup 
 
-Once the Xubuntu installation was complete, I restarted the VM (at the prompt inside the VM, did need to press Enter once at the blackscreen) and was met with this screen:
+**NOTE:** "xbase" is renamed to "mgmt1" at the end of the section
+
+Once the Xubuntu installation was complete, I restarted the ""xubuntu2204.base"" VM (at the prompt inside the VM, did need to press Enter once at the blackscreen) and was met with this screen:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/image49.png)
 
@@ -364,7 +366,7 @@ Finally I would go back into the ESXI host managment and reset the ESXI hostname
 
 Then I pressed Esc, applied the changed and restarted the management network with a "Y" to the prompt.
 
-And then I set my "xbase" management VM's hostname with the following:
+And then I set my "xubuntu2204.base" management VM's hostname from "xbase" to "mgmt1" with the following:
 ```bash
 sudo hostnamectl set-hostname mgmt1
 ```
