@@ -72,7 +72,7 @@ Below are resources for tools that I found helpful while completing assignments 
 ***
 
 ### Ordered Technical journals
-Below are journal pages for technical processes ordered first to last in order of completion:   
+Below are journal pages for technical assignments ordered first to last in order of completion:   
 * [[Lab 2-1: Subnet Design]]
 * [Lab 3 2 and 3 3 DHCP Server in Packet Tracer](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Lab-3-2-and-3-3-DHCP-Server-in-Packet-Tracer)
 * [Class Lab 4-1: Console to Cisco Multi-Layer Switch](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Class-Lab-4-1%3A-Console-to-Cisco-Multi-Layer-Switch)
