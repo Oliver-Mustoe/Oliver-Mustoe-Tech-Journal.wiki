@@ -366,7 +366,7 @@ Finally I would go back into the ESXI host managment and reset the ESXI hostname
 
 Then I pressed Esc, applied the changed and restarted the management network with a "Y" to the prompt.
 
-And then I set my "xubuntu2204.base" management VM's hostname from "xbase" to "mgmt1" with the following:
+And then I went back to my "xubuntu2204.base" VM > changed it's hostname from "xbase" to "mgmt1" with the following:
 ```bash
 sudo hostnamectl set-hostname mgmt1
 ```
