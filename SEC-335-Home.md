@@ -98,7 +98,7 @@ Below is curated technical journals that cover tools related to password guessin
 ***
 
 ### Ordered Technical journals
-Below are journal pages for technical processes ordered first to last in order of completion:   
+Below are journal pages for technical assignments ordered first to last in order of completion:   
 * [[Assignment 1.2 - Kali VM]]
 * [[Activity 2.1 - Host Discovery]]
 * [[Lab 2.1 - Port Scanning 1]]
