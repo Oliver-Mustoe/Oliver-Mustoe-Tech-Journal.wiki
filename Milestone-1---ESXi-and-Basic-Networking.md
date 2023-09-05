@@ -29,7 +29,7 @@ Then I went over to "Remote Control" \> then accessed the server using the "iKVM
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/image23.png)
 
-This popped up a screen \> I powercycled the server with the "Power Control" \> Then while the Supermico was booting I pressed F11 until I got the boot menu:
+This popped up a screen \> I powercycled the server with the "Power Control" \> then while the Supermico was booting I pressed F11 until I got the boot menu:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/image65.png)
 
@@ -75,9 +75,7 @@ I then removed the USB and rebooted the box \> and pressed F11\> selected the Mi
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/image30.png)
 
-I was then met with the ESXI host configuration login screen:
-
-![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/image48.png)
+I was then met with the ESXI host configuration login screen after startup:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/image42.png)
 
@@ -327,7 +325,7 @@ Once the Xubuntu installation was complete, I restarted the ""xubuntu2204.base""
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/image49.png)
 
-Once logged in I clicked the upper right spinning wheel next to the bell \> "Edit Connections..." \> Selected "Wired connection 1" and then the gear wheel \> Set the following IPv4 settings:
+Once logged in I clicked the upper right spinning wheel next to the bell \> "Edit Connections..." \> selected "Wired connection 1" and then the gear wheel \> set the following IPv4 settings:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/image10.png)
 
@@ -383,11 +381,11 @@ While going through this lab I did not make base images for pfSense and Xubuntu 
 
 **NOTE:** This creation took place originally while "xubuntu2204.base" was going through its installer created.
 
-At this point I created another vm called "pf.base" in which I created an exact replica of "GW01-WAN" BUT INSTEAD OF REBOOTING AFTER INSTALLATION I SHUTDOWN ((see [GW01-WAN Setup](#gw01-wan-setup))) \> disconnected its cd by changing it to "Host Device":
+At this point I created another vm called "pf.base" in which I created an exact replica of GW01-WAN's VM settings and installed pfSense BUT SHUTDOWN INSTEAD OF REBOOTING (see [GW01-WAN Setup](#gw01-wan-setup)) \> disconnected its cd by changing it to "Host Device":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/image1.png)
 
-And created a snapshot by going to the "Actions" tab on the VM \> Snapshots \> Take Snapshot:
+And created a snapshot by going to the "Actions" tab on the VM \> "Snapshots" \> "Take Snapshot":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/image46.png)
 
@@ -401,7 +399,7 @@ I created a vm called "xubuntu2204.base2" with the following VM specifications (
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media2/101420.png)
 
-I then went through the Xubuntu installer, making the same user/setting the same hostname as seen in [Xubuntu setup](#xubuntu-setup). I then powered off and on "xubuntu2204.base2" and once logged in I clicked the upper right spinning wheel next to the bell \> Edit Connections... \> Selected "Wired connection 1" and then the gear wheel \> Set the following IPv4 settings:
+I then went through the Xubuntu installer, making the same user/setting the same hostname as seen in [Xubuntu setup](#xubuntu-setup). I then powered off and on "xubuntu2204.base2" and once logged in I clicked the upper right spinning wheel next to the bell \> "Edit Connections..." \> selected "Wired connection 1" and then the gear wheel \> set the following IPv4 settings:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media2/101946.png)
 
@@ -422,7 +420,7 @@ Then once the VM shutdown I edited its settings \> removed the ISO file (set to 
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media2/104921.png)
 
-And then I went to the "Actions" tab on the VM \> Snapshots \> Take Snapshot \> took a snapshot named "Base":
+And then I went to the "Actions" tab on the VM \> "Snapshots" \> "Take Snapshot" \> took a snapshot named "Base":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media2/105326.png)
 
