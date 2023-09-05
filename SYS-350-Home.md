@@ -34,5 +34,5 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 ***
 
 ### :receipt: Ordered Technical journals
-Below are journal pages for technical assignment journals ordered first to last in order of completion:   
+Below are journal pages for technical assignments ordered first to last in order of completion:   
 * [[Milestone 1 - ESXi and Basic Networking]]
