@@ -26,7 +26,7 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 <summary></summary>  
  
 ## :bookmark_tabs: .
-* .
+* [[Milestone 1 - ESXi and Basic Networking]]
    
 </details>
 
