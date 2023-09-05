@@ -383,7 +383,7 @@ While going through this lab I did not make base images for pfSense and Xubuntu 
 
 **NOTE:** This creation took place originally while "xubuntu2204.base" was going through its installer created.
 
-At this point I created another vm called "pf.base" in which I created an exact replica of "GW01-WAN" in its VM settings (see [GW01-WAN Setup](#gw01-wan-setup)) \> installed pfSense BUT SHUTDOWN INSTEAD OF REBOOT \> disconnected its cd by changing it to "Host Device":
+At this point I created another vm called "pf.base" in which I created an exact replica of "GW01-WAN" BUT INSTEAD OF REBOOTING AFTER INSTALLATION I SHUTDOWN ((see [GW01-WAN Setup](#gw01-wan-setup))) \> disconnected its cd by changing it to "Host Device":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m1/media/image1.png)
 
