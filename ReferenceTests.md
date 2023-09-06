@@ -1,4 +1,4 @@
-"...the **go to** statement should be abolished..." [[1]](#1)[[2]](#2).
+"...the **go to** statement should be abolished..." [[1]](#1)[[2]](#3).
 
 ## References
 <a id="1">[1]</a> 
