@@ -13,7 +13,7 @@ Below is a dropdown with chronological details about each week in SEC-440
 <summary></summary>   
 
 ### :date: Week 1
-* .
+* Created and finished [[Project 1 - Network Redundancy]]
    
 </details>
 
