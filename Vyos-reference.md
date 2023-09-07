@@ -10,18 +10,11 @@ This page contains configurations/tips on working with the VyOS.
    1. [Firewalls](#firewalls)
 
 ## Vyos configs:
+- Current SEC-440 Vyos config (All VyOS hosts): W2 -- 
 
-Current SEC-350 VyOS config (All VyOS hosts): W10 -- [3/26/23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/3-26-23.md)
+- Current SEC-350 VyOS config (All VyOS hosts): W10 -- [3/26/23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/3-26-23.md)
 
-Old VyOS configs:
-
-- W6 -- [2-23-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/2-8-23.md)
-- W4 -- [2-8-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/2-8-23.md)
-- W3 -- [1-31-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/1-31-23.md)
-- W2 -- [1-25-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/1-25-23.md)
-- W1 -- [1-16-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/1-16-23.md)
-
-Configuration acquired by running the following on a VyOS system or running [my script](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-350/FirewallExporter.sh) with `./FirewallExporter.sh 172.16.150.2 172.16.150.3`:
+Configurations acquired by running the following on a VyOS system or running [my script](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-350/FirewallExporter.sh) with `./FirewallExporter.sh 172.16.150.2 172.16.150.3`:
 
 ```
 show configuration commands | grep -v "syslog\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
@@ -154,6 +147,20 @@ save
 ```
 
 **^ NOTE FOR ABOVE:** First set command enables RIP on the interface AND sets the network configured for the interface to be advertised, second sets what additional network to advertise
+
+### Configure VRRP:
+
+```
+configure
+set high-availability vrrp group {GROUP} vrid {ID_NUMBER}
+set high-availability vrrp group {GROUP} interface eth{NUM}
+set high-availability vrrp group {GROUP} address {IP_ADDRESS}/{SUBNET}
+set high-availability vrrp group {GROUP} priority {NUM}
+commit
+save
+```
+**^ NOTE FOR ABOVE:** The `{GROUP}` is the VRRP groups name, the `{ID_NUMBER}` is the number that each VRRP host will use to communicate with one another, and the `{NUM}` is a 1-255 number with the higher number taking priority of the group information. In a standard redundancy situation, ALL VRRP HOSTS MUST HAVE THE SAME COMMANDS ABOVE RUN ON THEM (ESPECIALLY THE ID AS IT SAYS WHO THEIR PEERS ARE!!!)
+
 
 ### Create Firewall Zones:
 
