@@ -203,7 +203,7 @@ Which would ensure that vyos1 would always have priority over vyo2 and would tak
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj1/media2/160203.png)
 
-I would also save my Vyos configs for [9-6-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/vyos_configs/9-6-23.md) according to my [Vyos page](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Vyos-reference/_edit).
+I would also save my Vyos configs for [9-6-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/vyos_configs/9-6-23.md) according to my [Vyos page](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Vyos-reference).
 
 ## Vyos setup reflection 
 
