@@ -23,7 +23,7 @@ First I reset my password on xubuntu-wan with `passwd` in the terminal as the `c
 
 Then I made a "oliver.mustoe" user with the following commands and re-logged in as that user:
 
-```         
+```bash
 adduser olivermustoe
 usermod -aG sudo olivermustoe
 ```
@@ -74,7 +74,7 @@ After this is signed out of my olivermustoe account \> opened up a remote deskto
 
 Here I would also set the hostname to "xubuntuwan-oliver":
 
-```         
+```bash         
 sudo hostnamectl set-hostname "xubuntuwan-oliver"
 ```
 
@@ -221,7 +221,7 @@ On xubuntu-lan I took the same steps as xubuntu-wan:
 
 3.  Set the hostname to "xubuntulan-oliver" in the same way I set it for xubuntu-wan
 
-Then on each vyo's I setup NAT and DNS forwarding:
+Then on each vyos I setup NAT and DNS forwarding:
 
 ```         
 configure
@@ -247,13 +247,13 @@ I logged into web01 and using the `nmtui` command to setup my networking like th
 
 And I set the hostname the same way I did for xubuntu machines:
 
-```         
+```bash         
 sudo hostnamectl set-hostname "xubuntuwan-oliver"
 ```
 
 Then I made a user on web01 called olivermustoe:
 
-```         
+```bash
 adduser olivermustoe
 usermod -aG wheel olivermustoe
 ```
@@ -262,7 +262,7 @@ usermod -aG wheel olivermustoe
 
 And reset/disabled the root users password AS ROOT:
 
-```         
+```bash
 passwd
 usermod -L root
 ```
@@ -273,7 +273,7 @@ As well in `/etc/ssh/sshd_config` I disabled root login by setting "PermitRootLo
 
 Then I installed Apache web server and opened the firewall to port 80:
 
-```         
+```bash
 sudo yum update -y
 sudo yum install httpd -y
 sudo firewall-cmd –permanent –zone=public –add-port=80/tcp
@@ -290,7 +290,7 @@ And as root, I configured `/var/www/html/index.html` like the following:
 
 Then I started the Apache on web01 with the following command:
 
-```         
+```bash
 sudo systemctl start httpd
 sudo systemctl status httpd
 sudo systemctl enable httpd
@@ -338,14 +338,14 @@ commit
 
 Then to enable 2MFA I used Google authentication. On web01 I first added the EPEL repo and installed Google's Pluggable Authentication Module (PAM):
 
-```         
+```bash
 sudo yum install epel-release -y
 sudo yum install google-authenticator -y
 ```
 
 Then, after installing the Google authenticator app on my phone I used the following command to start the initialization process (NOTE: This will be enabling MFA for the "olivermustoe" user):
 
-```         
+```bash
 google-authenticator
 ```
 
@@ -385,7 +385,7 @@ ChallengeResponseAuthentication yes
 
 And then I restarted ssh with:
 
-```         
+```bash
 sudo systemctl restart sshd
 sudo systemctl status sshd
 ```
@@ -402,7 +402,7 @@ AuthenticationMethods keyboard-interactive
 
 And then I restarted ssh with:
 
-```         
+```bash
 sudo systemctl restart sshd
 sudo systemctl status sshd
 ```
