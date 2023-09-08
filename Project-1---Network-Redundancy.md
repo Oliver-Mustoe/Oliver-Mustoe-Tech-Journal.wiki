@@ -17,6 +17,7 @@ This page journals content related to SEC-440 project 1.
         -   [Vyos2 testing](#vyos2-testing)
 -   [Sources](#sources)
 
+I would also save my Vyos configs for [this project](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/vyos_configs/9-6-23.md) according to my [Vyos page](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Vyos-reference).
 # Basic xubuntu-wan and Vyos1 setup 
 
 First I reset my password on xubuntu-wan with `passwd` in the terminal as the `champuser` user.
