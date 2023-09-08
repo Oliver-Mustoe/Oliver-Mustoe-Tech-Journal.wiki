@@ -421,7 +421,7 @@ The LAN setup was not too bad in this lab. The xubuntu-lan didn't take much time
 
 ## Vyos1 testing 
 
-Following show xubuntu-wan accessing web01 via the VRRP address and showing its arp of "10.0.17.116" while vyo2 is down11:
+Following show xubuntu-wan accessing web01 via the VRRP address and showing its arp of "10.0.17.116" while vyo2 is down:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj1/media/image12.png)
 
@@ -431,7 +431,7 @@ Following show xubuntu-lan accessing the internet via a traceroute while vyo2 is
 
 ## Vyos2 testing 
 
-Following show xubuntu-wan accessing web01 via the VRRP and showing its arp of "10.0.17.116" while vyo1 is down/not master:
+Following show xubuntu-wan accessing web01 via the VRRP and showing its arp of "10.0.17.116" while vyo1 is down:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj1/media/image9.png)
 
