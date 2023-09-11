@@ -277,11 +277,11 @@ Then I installed Apache web server and opened the firewall to port 80:
 ```bash
 sudo yum update -y
 sudo yum install httpd -y
-sudo firewall-cmd –permanent –zone=public –add-port=80/tcp
+sudo firewall-cmd -–permanent -–zone=public -–add-port=80/tcp
 sudo firewall-cmd --reload
 ```
 
-Checked it with `sudo firewall-cmd –list-all`:
+Checked it with `sudo firewall-cmd -–list-all`:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj1/media/image1.png)
 
