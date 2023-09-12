@@ -161,6 +161,19 @@ save
 ```
 **^ NOTE FOR ABOVE:** The `{GROUP}` is the VRRP groups name, the `{ID_NUMBER}` is the number that each VRRP host will use to communicate with one another, and the `{NUM}` is a 1-255 number with the higher number taking priority of the group information. In a standard redundancy situation, ALL VRRP HOSTS MUST HAVE THE SAME COMMANDS ABOVE RUN ON THEM (ESPECIALLY THE ID AS IT SAYS WHO THEIR PEERS ARE!!!)
 
+### Configure DHCP for a single shared network
+```
+set service dhcp-server global-parameters 'local-address {{ LAN_IP }};'
+set service dhcp-server shared-network-name {NAME} authoritative
+set service dhcp-server shared-network-name {NAME} subnet {LAN} default-router '{{LAN_IP}}'
+set service dhcp-server shared-network-name {NAME} subnet {LAN} name-server '{{DHCP_NAME_SERVER}}'
+set service dhcp-server shared-network-name {NAME} subnet {LAN} domain-name '{{DHCP_DOMAIN}}'
+set service dhcp-server shared-network-name {NAME} subnet {LAN} lease '86400'
+set service dhcp-server shared-network-name {NAME} subnet {LAN} range {NAME}-POOL start '{START_IP}'
+set service dhcp-server shared-network-name {NAME} subnet {LAN} range {NAME}-POOL stop '{END_IP}'
+```
+**^ NOTE FOR ABOVE:** `{NAME}` will be the name of the shared network, `{LAN}` is the CIDR notation of a subnet of the shared network (like "10.0.5.0/24"), "{NAME}-POOL start '{START_IP}'" and the corresponding end are the range of the shared networks subnet.
+
 
 ### Create Firewall Zones:
 
