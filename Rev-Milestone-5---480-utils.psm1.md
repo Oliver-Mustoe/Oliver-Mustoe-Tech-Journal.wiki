@@ -341,7 +341,7 @@ Test run below:
 
 
 
-I would commit this code to my Github (had to use the `git config –global` command to set user.email and user.name.)
+I would commit this code to my Github (had to use the `git config --global` command to set user.email and user.name.)
 
 With this done, I would create functions to do the following in my [480-utils.psm1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-480/Modules/480-utils/480-utils.psm1), gathering data only from prompts/a json config file:
 
