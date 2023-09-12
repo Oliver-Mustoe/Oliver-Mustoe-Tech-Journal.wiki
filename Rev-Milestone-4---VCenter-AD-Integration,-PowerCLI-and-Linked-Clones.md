@@ -263,7 +263,7 @@ sudo apt update
 sudo apt install ansible -y
 ```
 
-Double checking the installation was a success with `ansible –version`:
+Double checking the installation was a success with `ansible --version`:
 
 
 ![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-480/Image_reference/Milestone%204%20images/image052.png?raw=true)
