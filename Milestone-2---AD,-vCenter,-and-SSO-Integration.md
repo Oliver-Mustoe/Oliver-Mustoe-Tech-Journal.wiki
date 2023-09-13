@@ -26,19 +26,19 @@ This page journals content related to SYS-350 milestone 2.
 
 First I enabled SSH in the "Actions" menu on my ESXI host:
 
-![](./m2/media/image53.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image53.png)
 
 Then I SSH'd in in my ESXI box from my main PC, navigated to `vmfs/volumes/datastore2-super10` and used `wget` to get the windows server ISO:
 
-![](./m2/media/image41.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image41.png)
 
 And the vCenter server ISO:
 
-![](./m2/media/image73.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image73.png)
 
 All of the isos loaded:
 
-![](./m2/media/image88.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image88.png)
 
 I would THEN DISABLE SSH.
 
@@ -46,64 +46,64 @@ I would THEN DISABLE SSH.
 
 I made the following VM for windows server:
 
-![](./m2/media/image49.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image49.png)
 
-![](./m2/media/image81.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image81.png)
 
 I would then power the VM on and access its console, in the boot manager selected to "boot normally" \> when prompted pressed a button to get into the windows setup (as prompted):
 
-![](./m2/media/image60.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image60.png)
 
 I would press "Next" \> selected the desktop experience of the standard evaluation:
 
-![](./m2/media/image48.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image48.png)
 
 Then I accepted the license agreement and then did a windows install only:
 
-![](./m2/media/image27.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image27.png)
 
 Pressed next on the unallocated space:
 
-![](./m2/media/image61.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image61.png)
 
 This would start the windows installation:
 
-![](./m2/media/image33.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image33.png)
 
 After awhile the VM restarted and I was asked for a password:
 
-![](./m2/media/image14.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image14.png)
 
 On this screen I would press the keyboard combo of CTRL+SHIFT+F3 to bypass the screen which would load me as the administrator:\
-![](./m2/media/image31.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image31.png)
 
 I would exit out of the System Preparation Tool \> open powershell and enter Server Configuration with the `sconfig` command in an administrative powershell session:
 
-![](./m2/media/image50.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image50.png)
 
 (**NOTE:** When I say "option" below I am referring to the options on the above screen (1-15))
 
 Then in option 9 I set the timezone to eastern standard:
 
-![](./m2/media/image19.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image19.png)
 
 Then in option 6 I installed the updates \> A for all of the updates:
 
-![](./m2/media/image25.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image25.png)
 
 Then A again for all updates:
 
-![](./m2/media/image17.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image17.png)
 
 This process would install the updates and I would then have to restart the box. After restarting I would check for updates again where there would be more I would need to do (NOTE: I needed to press Enter button in the cmd session for downloading updates as it occasionally did not prompt to restart itself).
 
 This process of restart \> opening powershell then `sconfig` \> 6 for updates and A for all updates (and A again if need be) would continue until I got this screen:
 
-![](./m2/media/image26.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image26.png)
 
 Then in 5th option I set updates to manual:
 
-![](m2/media2/131213.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media2/131213.png)
 
 (**NOTE:** Image was taken on ad350 after setup, but it was set originally before sysprepping)
 
@@ -115,11 +115,11 @@ wget https://raw.githubusercontent.com/gmcyber/480share/master/ssh-prep.ps1 -Out
 
 Edited script slightly as seen below:
 
-![](./m2/media/image90.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image90.png)
 
 Then back in ESXi I loaded vmware tools:
 
-![](./m2/media/image80.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image80.png)
 
 And inside the VM in its powershell I ran the following commands to start the installer:
 
@@ -127,45 +127,45 @@ And inside the VM in its powershell I ran the following commands to start the in
 D:\setup64.exe
 ```
 
-![](./m2/media/image89.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image89.png)
 
 Then I followed through the installation with default settings:
 
-![](./m2/media/image84.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image84.png)
 
 (**NOTE:** SET TO RESTART LATER)
 
 Then I ran my prep.ps1 script (WHERE I MADE A DEPLOYER USER WHICH PASSWORD I SAVED). After running the script the first time I did have to restart the box once, and below shows the second run after reboot:
 
-![](./m2/media/image45.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image45.png)
 
 Once the VM shutoff, I changed Network Adapter and CD/DVD:
 
-![](./m2/media/image92.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image92.png)
 
 And I took a snapshot named "Base":
 
-![](./m2/media/image29.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image29.png)
 
 ## ad350-oliver setup {#ad350-oliver-setup}
 
 Then I rebooted the box \> set a new admin password \> setup the following IP settings:
 
-![](./m2/media/image40.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image40.png)
 
 And this hostname:
 
-![](./m2/media/image20.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image20.png)
 
 Then once it rebooted and I logged in I made sure to make the computer discoverable.
 
 (NOTE: Did make pc discoverable and did have to go into pfsense \> "System" \> "DNS Server Settings" and I unchecked "Allow DNS server list to be overridden by DHCP/PPP on WAN or remote OpenVPN server":)
 
-![](./m2/media/image78.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image78.png)
 
 Checking everything is working:
 
-![](./m2/media/image8.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image8.png)
 
 Then I SSH'd into the ad350 box from my xubuntu-lan as the deployer user and ran the following powershell commands:
 
@@ -201,9 +201,9 @@ Add-DnsServerResourceRecordA -Name "super10" -ZoneName "oliver.local" -AllowUpda
 
 And I updated my network settings on mgmt1 after running the above commands:
 
-![](./m2/media/image94.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image94.png)
 
-![](./m2/media/image2.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image2.png)
 
 ## Windows 2019 reflection {#windows-2019-reflection}
 
@@ -213,11 +213,11 @@ This process was overall quite familiar and not to difficult. I have previously 
 
 I edited mgmt1's settings to have the vCenter installer in the CD/DVD Drive:
 
-![](./m2/media/image65.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image65.png)
 
 This would mount it inside of my VM:
 
-![](./m2/media/image58.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image58.png)
 
 I would then start the install with:
 
@@ -225,69 +225,69 @@ I would then start the install with:
 /media/genuser/VMware\ VCSA/vcsa-ui-installer/lin64/installer
 ```
 
-![](./m2/media/image91.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image91.png)
 
 I would then press "Install" \> "Next" to deploy vCenter \> accepted license agreement \> entered the following deployment target and I trusted the certificate when prompted by pressing "Next":
 
-![](./m2/media/image43.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image43.png)
 
 I named the vcenter and set the root password:
 
-![](./m2/media/image13.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image13.png)
 
 I then selected a "Tiny" deployment:
 
-![](./m2/media/image34.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image34.png)
 
 Selected to store it on datastore2 THIN PROVISIONED:
 
-![](./m2/media/image52.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image52.png)
 
 Setup vCenters network settings:
 
-![](./m2/media/image76.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image76.png)
 
 Overall:
 
-![](./m2/media/image1.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image1.png)
 
 After finishing the installer (using button where "Next" was) would run:
 
-![](./m2/media/image10.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image10.png)
 
 Stage 1 Installation finished:
 
-![](./m2/media/image68.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image68.png)
 
 I then continued the installation with "CONTINUE" \> reviewed the overview and pressed "Next" \> setup the NTP settings with "pool.ntp.org":
 
-![](./m2/media/image56.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image56.png)
 
 Then I setup my SSO settings:
 
-![](./m2/media/image55.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image55.png)
 
 Didn't join the program:
 
-![](./m2/media/image82.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image82.png)
 
 Ready to install:
 
-![](./m2/media/image70.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image70.png)
 
 I would then press "Finish" and let stage 2 of the installer run:
 
-![](./m2/media/image69.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image69.png)
 
 After awhile the vCenter Server Setup would complete and I could access my vcenter:
 
-![](./m2/media/image93.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image93.png)
 
-![](./m2/media/image30.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image30.png)
 
 Then I logged in:
 
-![](./m2/media/image37.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image37.png)
 
 ## vCenter updates {#vcenter-updates}
 
@@ -295,119 +295,119 @@ Then I logged in:
 
 In vCenter I selected my "vcenter.oliver.local" \> went to the "Updates" tab:
 
-![](./m2/media/image79.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image79.png)
 
 In step 1 I chose to select a version with "SELECT VERSION" and chose the newest target version:
 
-![](./m2/media/image77.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image77.png)
 
 Passed pre-checks, after I pressed "NEXT":
 
-![](./m2/media/image16.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image16.png)
 
 I then agreed that I have backed up the vCenter (I havent but since nothing is on it yet a reinstall would be fairly painless) and pressed "NEXT":
 
-![](./m2/media/image5.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image5.png)
 
 vCenter then told me for this target version I needed to use the "vCenter Server Management Interface" for this update so I logged into my vcenter management interface at "<https://vcenter.oliver.local:5480>":
 
-![](./m2/media/image6.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image6.png)
 
 And on the sidebar I went to "Update" \> waited for the Available updates to show up \> selected my wanted version:
 
-![](./m2/media/image83.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image83.png)
 
 Then I pressed "STAGE AND INSTALL":
 
-![](./m2/media/image62.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image62.png)
 
 In the first step I would agree to the terms of the license agreement \> in the second step I would not join the CEIP \> and in the third step I would agree that I have done a backup (even though I had not):
 
-![](./m2/media/image35.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image35.png)
 
 And I pressed "FINISH" and started the update:
 
-![](./m2/media/image22.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image22.png)
 
 Partway through the upgrade I was logged out of the management interface and was met with the following when trying to log back in:
 
-![](./m2/media/image63.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image63.png)
 
 I was told by [this guide](https://virtualg.uk/how-to-upgrade-to-vmware-vcenter-server-vcsa-7-0-update-2/) this was normal expected behavior during the update.
 
 Then after awhile I logged back in and the update was finished:
 
-![](./m2/media/image96.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image96.png)
 
 ## vCenter setup {#vcenter-setup}
 
 After logging back into normal vCenter ("<https://vcenter.oliver.local>"), I right clicked my vCenter instance \> "New Datacenter...":
 
-![](./m2/media/image38.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image38.png)
 
 Created a datacenter called "SYS350":
 
-![](./m2/media/image72.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image72.png)
 
 Then I right clicked my new datacenter \> "Add Host...":
 
-![](./m2/media/image24.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image24.png)
 
 First I added the host IP:
 
-![](./m2/media/image85.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image85.png)
 
 (**NOTE:** Did re-add my ESXi host later using the DNS name "super10" instead of the IP using the exact same process lined out below and I assigned it the vSphere license as I had it.)
 
 Then I gave its login on step 2 \> accepted the certificate \> got the host summary:
 
-![](./m2/media/image47.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image47.png)
 
 Left the Host lifecycle and image with default settings and clicked next \> assigned the temporary license (here is where I assigned the vSphere license when re-adding the host with DNS):
 
-![](./m2/media/image46.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image46.png)
 
 Left lockdown mode, VM location screen on default settings and continued:
 
-![](./m2/media/image74.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image74.png)
 
 When it was finished I could access all of my VMs in vcenter:
 
-![](./m2/media/image39.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image39.png)
 
 Organized the VMs:
 
-![](./m2/media/image18.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image18.png)
 
 Then I used the popout sidebar (3 horizontal lines on the right) and went to "Administration" \> then I looked for the section called "Licenses" on the left:
 
-![](./m2/media/image71.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image71.png)
 
 Then I clicked on the "ADD" and entered my License keys in step 1 \> in step 2 named them appropriately \> added the licenses:
 
-![](./m2/media/image11.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image11.png)
 
 Then for vCenter I assigned its license using the "ASSIGN LICENSE" button in the "Assets" tab:
 
-![](./m2/media/image3.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image3.png)
 
-![](./m2/media/image36.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image36.png)
 
 And I would do the same with ESXI:
 
-![](./m2/media/image95.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image95.png)
 
-![](./m2/media/image12.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image12.png)
 
 (**NOTE:** Again I re-add my ESXi host later using the DNS name "super10" using the exact same process I mention before EXCEPT I assigned it the vSphere license:)
 
-![](./m2/media/image66.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image66.png)
 
 Licenses assigned to vCenter and ESXI:
 
-![](./m2/media/image98.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image98.png)
 
-![](./m2/media/image57.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image57.png)
 
 # vCenter and AD SSO setup {#vcenter-and-ad-sso-setup}
 
@@ -421,7 +421,7 @@ net start w32time
 w32tm /query /configuration
 ```
 
-![](./m2/media/image9.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image9.png)
 
 (**NOTE:** Did take a second to sync)
 
@@ -437,7 +437,7 @@ Provider" -KeyLength 2048 -credential (get-credential)
 
 (**NOTE:** Credential I had to use was my named domain admin user)
 
-![](./m2/media/image23.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image23.png)
 
 **After that I would reboot ad350 to finish the CA setup!!!**
 
@@ -447,35 +447,35 @@ I would then test to see if the CA was up on mgmt1:
 openssl s_client -connect ad350-oliver:636 -showcerts
 ```
 
-![](./m2/media/image64.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image64.png)
 
 And I would save its certificate inside a file on mgmt1 named "ldap.cert":
 
-![](./m2/media/image97.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image97.png)
 
 Then from my vcenter instance at "vcenter.oliver.local", I used the dropdown on the left (3 horizontal bars) \> "Administration" \> "Single Sign on" area \> "Configuration":
 
-![](./m2/media/image28.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image28.png)
 
 Then I went to "Active Directory Domain" section and pressed "JOIN AD":
 
-![](./m2/media/image86.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image86.png)
 
 Filled out the required fields (domain name and a domain admin to join vCenter to AD):
 
-![](./m2/media/image54.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image54.png)
 
 I would then press "JOIN":
 
-![](./m2/media/image4.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image4.png)
 
 Then I navigated to the "Deployment" section \> "System Configuration" \> selected my vCenter and pressed "REBOOT NODE" while accepting the reboot popup:
 
-![](./m2/media/image15.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image15.png)
 
 Gave "SSOS" as the reason for the restart (a reason is needed):
 
-![](./m2/media/image51.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image51.png)
 
 Once vcenter had rebooted I from my ad350 SSH session ran the following to create a OU structure/ldap user:
 
@@ -501,35 +501,35 @@ Add-ADGroupMember -Identity "vcenter-admins" -Members olivermustoe.adm
 
 Overall result of commands:
 
-![](./m2/media/image44.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image44.png)
 
-![](./m2/media/image42.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image42.png)
 
 Back on vCenter, I navigated back to the "Administration" area \> "Single Sign On" section \> "Configuration" \> "Identity Sources" where I chose to "ADD" an identity source (following shows the pop-up form filled out) then pressed "ADD":
 
-![](./m2/media/image75.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image75.png)
 
 (**NOTE:** "ldap.cert" is the file previously made with `openssl s_client -connect ad350-oliver:636 -showcerts`)
 
 Identity source being set:
 
-![](./m2/media/image87.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image87.png)
 
 Then I navigated to "Users and Groups" in "Single Sign On" \> "Groups tab" (left of Users tab, under heading):
 
-![](./m2/media/image59.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image59.png)
 
 And selected "Administrators" \> "ADD MEMBER" \> filled in the following (enter "vcenter-admins" in the search and click it, then it will be added to the other groups) and pressed "SAVE":
 
-![](./m2/media/image21.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image21.png)
 
 I would also go back into the dropdown \> "Administration" \> "Single Sign On" \> "Configuration" \> "Identity Sources" and set my AD as the default one with "SET AS DEFAULT" (screenshot taken after setting as default):
 
-![](./m2/media/image67.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image67.png)
 
 Then I restarted the vCenter node like I did before and once this was completed I could login as my AD admin user:
 
-![](./m2/media/image32.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image32.png)
 
 ## vCenter reflection {#vcenter-reflection}
 
