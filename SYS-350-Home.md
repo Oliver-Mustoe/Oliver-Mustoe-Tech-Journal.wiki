@@ -16,7 +16,7 @@ Below is a dropdown with chronological details about each week in SYS-350
 * Created and finished [[Milestone 1 - ESXi and Basic Networking]]
 * NOTE TO SELF: Remember to take base snapshots/sysprep before setting up VMs unless you will have to go back and make base VMs from scratch 😄 
 
-## :date: Week 2
+### :date: Week 2
 * Created and finished [[Milestone 2 - AD, vCenter, and SSO Integration]]   
 </details>
 
