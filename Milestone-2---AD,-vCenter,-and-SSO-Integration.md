@@ -22,7 +22,7 @@ This page journals content related to SYS-350 milestone 2.
 
 -   [Sources](#sources)
 
-# Getting ISOs {#getting-isos}
+# Getting ISOs
 
 First I enabled SSH in the "Actions" menu on my ESXI host:
 
@@ -42,7 +42,7 @@ All of the isos loaded:
 
 I would THEN DISABLE SSH.
 
-# Windows Server 2019 setup {#windows-server-2019-setup}
+# Windows Server 2019 setup
 
 I made the following VM for windows server:
 
@@ -147,7 +147,7 @@ And I took a snapshot named "Base":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image29.png)
 
-## ad350-oliver setup {#ad350-oliver-setup}
+## ad350-oliver setup
 
 Then I rebooted the box \> set a new admin password \> setup the following IP settings:
 
@@ -205,11 +205,11 @@ And I updated my network settings on mgmt1 after running the above commands:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image2.png)
 
-## Windows 2019 reflection {#windows-2019-reflection}
+## Windows 2019 reflection
 
 This process was overall quite familiar and not to difficult. I have previously done this process in 480 which meant I could generously use my previous documentation to help with the install. The biggest problem I had was with my pfSense gateway for some reason not properly handling DNS. Until I switched off "Allow DNS server list to be overridden by DHCP/PPP on WAN or remote OpenVPN server" my ad350 was unable to reach the internet via DNS. This was a weird issue but I am glad I solved it.
 
-# vCenter installation {#vcenter-installation}
+# vCenter installation
 
 I edited mgmt1's settings to have the vCenter installer in the CD/DVD Drive:
 
@@ -289,7 +289,7 @@ Then I logged in:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image37.png)
 
-## vCenter updates {#vcenter-updates}
+## vCenter updates
 
 (**NOTE:** Believe you can skip to the management interface section as I tried to update in vCenter but needed to go to the management interface.)
 
@@ -339,7 +339,7 @@ Then after awhile I logged back in and the update was finished:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image96.png)
 
-## vCenter setup {#vcenter-setup}
+## vCenter setup
 
 After logging back into normal vCenter ("<https://vcenter.oliver.local>"), I right clicked my vCenter instance \> "New Datacenter...":
 
@@ -409,7 +409,7 @@ Licenses assigned to vCenter and ESXI:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image57.png)
 
-# vCenter and AD SSO setup {#vcenter-and-ad-sso-setup}
+# vCenter and AD SSO setup
 
 Back on ad350, I setup my time to sync with pool.ntp.org:
 
@@ -531,11 +531,11 @@ Then I restarted the vCenter node like I did before and once this was completed 
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image32.png)
 
-## vCenter reflection {#vcenter-reflection}
+## vCenter reflection
 
 All of the vCenter steps were similar to the Windows setup in that I had documentation already in place for how to go about installing vCenter. The only things that I had to do during this differently was I updated my vCenter and learned about the maintence console (something I had not used before.) It wasn't hard to use but it was something different I needed to use. I also re-add my ESXI host from using IP to using DNS which required me to put it into maintenance mode and then remove it from the vCenter. Ultimately that was painless. Overall my documentation I already had in place served me well during this and this new documentation provides even more detail for future vCenter shenanigans.
 
-# Sources {#sources}
+# Sources
 
 <https://www.ntppool.org/en/use.html>
 
