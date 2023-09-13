@@ -109,7 +109,7 @@ Then in 5th option I set updates to manual:
 
 Then I would use powershell to wget the [instructors script](https://raw.githubusercontent.com/gmcyber/480share/master/ssh-prep.ps1) and edited it accordingly (**NOTE:** Closed the opened System Preparation tool):
 
-```         
+```powershell         
 wget https://raw.githubusercontent.com/gmcyber/480share/master/ssh-prep.ps1 -Outfile prep.ps1
 ```
 
@@ -123,7 +123,7 @@ Then back in ESXi I loaded vmware tools:
 
 And inside the VM in its powershell I ran the following commands to start the installer:
 
-```         
+```powershell         
 D:\setup64.exe
 ```
 
@@ -159,7 +159,7 @@ And this hostname:
 
 Then once it rebooted and I logged in I made sure to make the computer discoverable.
 
-(NOTE: Did make pc discoverable and did have to go into pfsense \> "System" \> "DNS Server Settings" and I unchecked "Allow DNS server list to be overridden by DHCP/PPP on WAN or remote OpenVPN server":)
+(NOTE: Did make pc discoverable and did have to go into GW-01 online management portal \> "System" \> "DNS Server Settings" and I unchecked "Allow DNS server list to be overridden by DHCP/PPP on WAN or remote OpenVPN server":)
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image78.png)
 
@@ -187,7 +187,7 @@ Add-ADGroupMember -Identity "Enterprise Admins" -Members olivermustoe.adm
 
 Then I setup DNS:
 
-```         
+```powershell         
 Install-WindowsFeature DNS -IncludeManagementTools
 Add-DnsServerPrimaryZone -NetworkID 10.0.17.0/24 -ReplicationScope "Domain"
 Get-DnsServerZone
@@ -221,7 +221,7 @@ This would mount it inside of my VM:
 
 I would then start the install with:
 
-```         
+```bash         
 /media/genuser/VMware\ VCSA/vcsa-ui-installer/lin64/installer
 ```
 
@@ -387,7 +387,7 @@ Then I clicked on the "ADD" and entered my License keys in step 1 \> in step 2 n
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image11.png)
 
-Then for vCenter I assigned its license using the "ASSIGN LICENSE" button in the "Assets" tab:
+Then for vCenter I assigned its license using the "ASSIGN LICENSE" button while in the "Assets" tab:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image3.png)
 
@@ -413,7 +413,7 @@ Licenses assigned to vCenter and ESXI:
 
 Back on ad350, I setup my time to sync with pool.ntp.org:
 
-```         
+```powershell         
 net stop w32time
 w32tm /config /syncfromflags:manual /manualpeerlist:"0.pool.ntp.org 1.pool.ntp.org 2.pool.ntp.org 3.pool.ntp.org"
 w32tm /config /reliable:yes
@@ -427,12 +427,9 @@ w32tm /query /configuration
 
 Then I installed Certification Authority features and configured the Active Directory Certificate Services with an Enterprise Root CA (added a root CA) using the following commands:
 
-```         
+```powershell         
 Install-WindowsFeature ADCS-Cert-Authority -IncludeManagementTools
-Install-AdcsCertificationAuthority -CACommonName "ad350-CA" -CAType
-EnterpriseRootCa -CryptoProviderName "RSA#Microsoft Software Key Storage
-Provider" -KeyLength 2048 -credential (get-credential)
--HashAlgorithmName SHA512
+Install-AdcsCertificationAuthority -CACommonName "ad350-CA" -CAType EnterpriseRootCa -CryptoProviderName "RSA#Microsoft Software Key Storage Provider" -KeyLength 2048 -credential (get-credential) -HashAlgorithmName SHA512
 ```
 
 (**NOTE:** Credential I had to use was my named domain admin user)
@@ -443,7 +440,7 @@ Provider" -KeyLength 2048 -credential (get-credential)
 
 I would then test to see if the CA was up on mgmt1:
 
-```         
+```bash         
 openssl s_client -connect ad350-oliver:636 -showcerts
 ```
 
@@ -479,7 +476,7 @@ Gave "SSOS" as the reason for the restart (a reason is needed):
 
 Once vcenter had rebooted I from my ad350 SSH session ran the following to create a OU structure/ldap user:
 
-```         
+```powershell         
 New-ADOrganizationalUnit -Name "350" -Path "DC=oliver,DC=local"
 New-ADOrganizationalUnit -Name "Accounts" -Path "OU=350,DC=oliver,DC=local"
 New-ADOrganizationalUnit -Name "ServiceAccounts" -Path "OU=Accounts,OU=350,DC=oliver,DC=local"
@@ -489,13 +486,9 @@ New-ADUser -Name vcenterldap -GivenName vcenterldap -AccountPassword $password -
 
 And then I moved my admin user into the Accounts OU, created a security group named "vcenter-admins", and added my admin user to the security group:
 
-```         
-Get-ADUser -Identity olivermustoe.adm | Move-ADObject -TargetPath
-"OU=Accounts,OU=350,DC=oliver,DC=local"
-New-ADGroup -Name "vcenter-admins" -SamAccountName vcenter-admins
--GroupCategory Security -GroupScope Global -DisplayName "vcenter-admins"
--Path "OU=Accounts,OU=350,DC=oliver,DC=local" -Description "Members of
-this group are vcenter admins"
+```powershell         
+Get-ADUser -Identity olivermustoe.adm | Move-ADObject -TargetPath "OU=Accounts,OU=350,DC=oliver,DC=local"
+New-ADGroup -Name "vcenter-admins" -SamAccountName vcenter-admins -GroupCategory Security -GroupScope Global -DisplayName "vcenter-admins" -Path "OU=Accounts,OU=350,DC=oliver,DC=local" -Description "Members of this group are vcenter admins"
 Add-ADGroupMember -Identity "vcenter-admins" -Members olivermustoe.adm
 ```
 
