@@ -34,4 +34,4 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 
 ### :receipt: Ordered Technical journals
 Below are journal pages for technical assignments ordered first to last in order of completion:   
-* .
+* [[Project 1 - Network Redundancy]]
