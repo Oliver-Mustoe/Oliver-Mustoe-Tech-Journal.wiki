@@ -57,6 +57,12 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 ## :bookmark_tabs: VyOS
 * [[Vyos reference]]
 
+## :bookmark_tabs: HAProxy and Keepalived
+* [[HAProxy and Keepalived reference]]
+
+## :bookmark_tabs: Powershell
+* [[Powershell reference]]
+
 ## :bookmark_tabs: Syslog
 * [[Syslog reference]]
 
