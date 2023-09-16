@@ -319,27 +319,6 @@ vrrp_instance ha {
 
 I would save my keepalived.conf under [keepalived.conf.ha2](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/ha-configs/ha2/keepalived.conf.ha2) (file must be renamed to "keepalived.conf"/moved to `/etc/keepalived` if it was to work on a system.)
 
-Then on both vyos boxes (vyos1,vyos2) I set the following to change rule 10 to point to the HA VRRP address (10.0.6.10):
-
-```         
-config
-delete nat destination rule 10
-set nat destination rule 10 description 'Allow HTTP from WAN to ha'
-set nat destination rule 10 destination address '10.0.17.116'
-set nat destination rule 10 destination port '80'
-set nat destination rule 10 inbound-interface 'eth0'
-set nat destination rule 10 protocol 'tcp'
-set nat destination rule 10 translation address '10.0.6.10'
-set nat destination rule 10 translation port '80'
-commit
-```
-
-Checking that the destination rule was working with `curl 10.0.17.116/?[1-5]`:
-
-![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media2/164945.png)
-
-I would then save my [firewall configs](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/vyos_configs/9-14-23.md) for this lab according to my [Vyos reference](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Vyos-reference).
-
 # HA enabling
 
 On both vyos boxes (vyos1,vyos2) I set the following to change rule 10 to point to the HA VRRP address (10.0.6.10):
