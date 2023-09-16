@@ -14,17 +14,17 @@ This page journals content related to SEC-440 project 2. See [network diagram](h
 
     -   [HA2 base setup](#ha2-base-setup)
 
--   [HAProxy](#haproxy)
+-   [HAProxy](#haproxy-setup)
 
-    -   [HA1 HAProxy](#ha1-haproxy)
+    -   [HA1 HAProxy](#ha1-haproxy-setup)
 
-    -   [HA2 HAProxy](#ha2-haproxy)
+    -   [HA2 HAProxy](#ha2-haproxy-setup)
 
--   [Keepalived](#keepalived)
+-   [Keepalived](#keepalived-setup)
 
-    -   [HA1 Keepalived](#ha1-keepalived)
+    -   [HA1 Keepalived](#ha1-keepalived-setup)
 
-    -   [HA2 Keepalived](#ha2-keepalived)
+    -   [HA2 Keepalived](#ha2-keepalived-setup)
 
 -   [HA enabling](#ha-enabling)
 
@@ -190,9 +190,9 @@ I would repeat the same setup process of the [HA1 base setup](#ha1-base-setup) o
 
 ![](./sys440-proj2/media/image4.png)
 
-## HAProxy
+## HAProxy setup
 
-### HA1 HAProxy
+### HA1 HAProxy setup
 
 On ha1 I installed haproxy:
 
@@ -235,9 +235,9 @@ Testing HAProxy with `curl 10.0.6.11` from xubuntulan:
 
 I would save my [haproxy.cfg](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/ha-configs/ha1/haproxy.cfg) for ha1 in Github.
 
-### HA2 HAProxy
+### HA2 HAProxy setup
 
-I would repeat the [HA1 HAProxy](#ha1-haproxy) setup for ha2 (installing haproxy \> creating backup \> creating configuration exactly the same as ha1 \> restart and check status \> check with curl):
+I would repeat the [HA1 HAProxy](#ha1-haproxy-setup) setup for ha2 (installing haproxy \> creating backup \> creating configuration exactly the same as ha1 \> restart and check status \> check with curl):
 
 ![](./sys440-proj2/media/image6.png)
 
@@ -245,9 +245,9 @@ I would repeat the [HA1 HAProxy](#ha1-haproxy) setup for ha2 (installing haproxy
 
 I would save my [haproxy.cfg](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/ha-configs/ha2/haproxy.cfg) for ha2 in Github.
 
-## Keepalived
+## Keepalived setup
 
-### HA1 Keepalived
+### HA1 Keepalived setup
 
 First I installed keepalived on ha1:
 
@@ -294,9 +294,9 @@ Used `curl 10.0.6.10` to test:
 
 I would save my keepalived.conf under [keepalived.conf.ha1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/ha-configs/ha1/keepalived.conf.ha1) (file must be renamed to "keepalived.conf"/moved to `/etc/keepalived` if it was to work on a system.)
 
-### HA2 Keepalived
+### HA2 Keepalived setup
 
-I would repeat the [HA1 Keepalived](#ha1-keepalived) setup on ha2 with the following differences:
+I would repeat the [HA1 Keepalived](#ha1-keepalived-setup) setup on ha2 with the following differences:
 
 1.  Used the following keepalived configuration:
 
