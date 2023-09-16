@@ -14,17 +14,17 @@ This page journals content related to SEC-440 project 2. See [network diagram](h
 
     -   [HA2 base setup](#ha2-base-setup)
 
--   [HAProxy](#haproxy-setup)
+-   [HAProxy setup](#haproxy-setup)
 
-    -   [HA1 HAProxy](#ha1-haproxy-setup)
+    -   [HA1 HAProxy setup](#ha1-haproxy-setup)
 
-    -   [HA2 HAProxy](#ha2-haproxy-setup)
+    -   [HA2 HAProxy setup](#ha2-haproxy-setup)
 
--   [Keepalived](#keepalived-setup)
+-   [Keepalived setup](#keepalived-setup)
 
-    -   [HA1 Keepalived](#ha1-keepalived-setup)
+    -   [HA1 Keepalived setup](#ha1-keepalived-setup)
 
-    -   [HA2 Keepalived](#ha2-keepalived-setup)
+    -   [HA2 Keepalived setup](#ha2-keepalived-setup)
 
 -   [HA enabling](#ha-enabling)
 
