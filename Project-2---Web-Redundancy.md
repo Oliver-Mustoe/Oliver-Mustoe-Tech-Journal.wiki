@@ -81,9 +81,9 @@ commit
 
 Below shows the vyos settings set up correctly:
 
-![](./sys440-proj2/media/image16.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image16.png)
 
-![](./sys440-proj2/media/image17.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image17.png)
 
 # Web02 setup
 
@@ -110,15 +110,15 @@ sudo usermod -L root
 
 (Below shows disabling root login in `/etc/ssh/sshd_config`)
 
-![](./sys440-proj2/media/image3.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image3.png)
 
 Then using the `nmtui` command I setup my networking like the following under "Edit a connection" \> the first and only connection available "ens192":
 
-![](./sys440-proj2/media/image10.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image10.png)
 
 Below shows connectivity working on web02:
 
-![](./sys440-proj2/media/image13.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image13.png)
 
 Then on web02 I install Apache web server and opened firewall port 80:
 
@@ -131,7 +131,7 @@ sudo firewall-cmd --reload
 
 And created a index.html like the following (in `/var/www/html/index.html`):
 
-![](./sys440-proj2/media/image14.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image14.png)
 
 Finally I started httpd (with status check):
 
@@ -141,11 +141,11 @@ sudo systemctl status httpd
 sudo systemctl enable httpd
 ```
 
-![](./sys440-proj2/media/image15.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image15.png)
 
 I would as well update my web01 index.html like the following:
 
-![](./sys440-proj2/media/image7.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image7.png)
 
 # HA setup
 
@@ -170,15 +170,15 @@ sudo usermod -L champuser
 
 (Below shows disabling root login in `/etc/ssh/sshd_config`)
 
-![](./sys440-proj2/media/image8.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image8.png)
 
 Then I setup the following netplan in `/etc/netplan/00-installer-config.yaml`:
 
-![](./sys440-proj2/media/image1.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image1.png)
 
 And applied it with `sudo netplan apply`, with this could successfully ping google.com:
 
-![](./sys440-proj2/media/image18.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image18.png)
 
 ### HA2 base setup
 
@@ -188,7 +188,7 @@ I would repeat the same setup process of the [HA1 base setup](#ha1-base-setup) o
 
 2.  Used the following netplan:
 
-![](./sys440-proj2/media/image4.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image4.png)
 
 ## HAProxy setup
 
@@ -218,7 +218,7 @@ backend webpool
     server web02 10.0.5.101:80 check
 ```
 
-![](./sys440-proj2/media/image19.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image19.png)
 
 And then I restarted and checked HAProxy's status:
 
@@ -227,11 +227,11 @@ sudo systemctl restart haproxy
 sudo systemctl status haproxy
 ```
 
-![](./sys440-proj2/media/image11.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image11.png)
 
 Testing HAProxy with `curl 10.0.6.11` from xubuntulan:
 
-![](./sys440-proj2/media/image12.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image12.png)
 
 I would save my [haproxy.cfg](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/ha-configs/ha1/haproxy.cfg) for ha1 in Github.
 
@@ -239,7 +239,7 @@ I would save my [haproxy.cfg](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tec
 
 I would repeat the [HA1 HAProxy](#ha1-haproxy-setup) setup for ha2 (installing haproxy \> creating backup \> creating configuration exactly the same as ha1 \> restart and check status \> check with curl):
 
-![](./sys440-proj2/media/image6.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image6.png)
 
 (**NOTE:** Used scp to copy the config file from ha1 into the olivermustoe home directory on ha2, then used `sudo cp` to copy it to HAProxy directory.)
 
@@ -282,15 +282,15 @@ sudo systemctl restart keepalived
 sudo systemctl status keepalived
 ```
 
-![](./sys440-proj2/media/image9.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image9.png)
 
 With `ip a` I could check and see the 10.0.6.10 address is now on the ens160 interface:
 
-![](./sys440-proj2/media/image2.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image2.png)
 
 Used `curl 10.0.6.10` to test:
 
-![](./sys440-proj2/media/image5.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image5.png)
 
 I would save my keepalived.conf under [keepalived.conf.ha1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/ha-configs/ha1/keepalived.conf.ha1) (file must be renamed to "keepalived.conf"/moved to `/etc/keepalived` if it was to work on a system.)
 
@@ -336,7 +336,7 @@ commit
 
 Checking that the destination rule was working with `curl 10.0.17.116/?[1-5]`:
 
-![](sys440-proj2/media2/164945.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media2/164945.png)
 
 I would then save my [firewall configs](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/vyos_configs/9-14-23.md) for this lab according to my [Vyos reference](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Vyos-reference).
 
@@ -359,7 +359,7 @@ commit
 
 Checked that the destination rule was working with `curl 10.0.17.116/?[1-5]`:
 
-![](sys440-proj2/media2/164945.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media2/164945.png)
 
 I would then save my [firewall configs](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/vyos_configs/9-14-23.md) for this lab according to my [Vyos reference](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Vyos-reference).
 
