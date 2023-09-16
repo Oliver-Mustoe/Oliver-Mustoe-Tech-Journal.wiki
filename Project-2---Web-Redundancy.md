@@ -30,7 +30,7 @@ This page journals content related to SEC-440 project 2. See [network diagram](h
 
 -   [Sources](#sources)
 
-# My General Plan {#my-general-plan}
+# My General Plan
 
 General plan for tackling the assignment:
 
@@ -62,7 +62,7 @@ General plan for tackling the assignment:
 
 5.  Update destination NAT to point to HAProxy (10.0.6.10)
 
-# OPT network setup {#opt-network-setup}
+# OPT network setup
 
 First I set the ha1,ha2 VMs to use the OPT network adapter and set web02 to the LAN adapter, made sure vyos1/vyos2 3rd adapters were on OPT aswell.
 
@@ -85,7 +85,7 @@ Below shows the vyos settings set up correctly:
 
 ![](./sys440-proj2/media/image17.png)
 
-# Web02 setup {#web02-setup}
+# Web02 setup
 
 On web02 I logged in as root and set the hostname/added a user:
 
@@ -147,9 +147,9 @@ I would as well update my web01 index.html like the following:
 
 ![](./sys440-proj2/media/image7.png)
 
-# HA setup {#ha-setup}
+# HA setup
 
-### HA1 base setup {#ha1-base-setup}
+### HA1 base setup
 
 First I setup a user on ha1, logged in as user, disabled champuser account, disabled ssh root login (using the following):
 
@@ -180,7 +180,7 @@ And applied it with `sudo netplan apply`, with this could successfully ping goog
 
 ![](./sys440-proj2/media/image18.png)
 
-### HA2 base setup {#ha2-base-setup}
+### HA2 base setup
 
 I would repeat the same setup process of the [HA1 base setup](#ha1-base-setup) on ha2 with the following changes:
 
@@ -190,9 +190,9 @@ I would repeat the same setup process of the [HA1 base setup](#ha1-base-setup) o
 
 ![](./sys440-proj2/media/image4.png)
 
-## HAProxy {#haproxy}
+## HAProxy
 
-### HA1 HAProxy {#ha1-haproxy}
+### HA1 HAProxy
 
 On ha1 I installed haproxy:
 
@@ -235,7 +235,7 @@ Testing HAProxy with `curl 10.0.6.11` from xubuntulan:
 
 I would save my [haproxy.cfg](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/ha-configs/ha1/haproxy.cfg) for ha1 in Github.
 
-### HA2 HAProxy {#ha2-haproxy}
+### HA2 HAProxy
 
 I would repeat the [HA1 HAProxy](#ha1-haproxy) setup for ha2 (installing haproxy \> creating backup \> creating configuration exactly the same as ha1 \> restart and check status \> check with curl):
 
@@ -245,9 +245,9 @@ I would repeat the [HA1 HAProxy](#ha1-haproxy) setup for ha2 (installing haproxy
 
 I would save my [haproxy.cfg](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/ha-configs/ha2/haproxy.cfg) for ha2 in Github.
 
-## Keepalived {#keepalived}
+## Keepalived
 
-### HA1 Keepalived {#ha1-keepalived}
+### HA1 Keepalived
 
 First I installed keepalived on ha1:
 
@@ -294,7 +294,7 @@ Used `curl 10.0.6.10` to test:
 
 I would save my keepalived.conf under [keepalived.conf.ha1](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/ha-configs/ha1/keepalived.conf.ha1) (file must be renamed to "keepalived.conf"/moved to `/etc/keepalived` if it was to work on a system.)
 
-### HA2 Keepalived {#ha2-keepalived}
+### HA2 Keepalived
 
 I would repeat the [HA1 Keepalived](#ha1-keepalived) setup on ha2 with the following differences:
 
@@ -340,7 +340,7 @@ Checking that the destination rule was working with `curl 10.0.17.116/?[1-5]`:
 
 I would then save my [firewall configs](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/vyos_configs/9-14-23.md) for this lab according to my [Vyos reference](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Vyos-reference).
 
-# HA enabling {#ha-enabling}
+# HA enabling
 
 On both vyos boxes (vyos1,vyos2) I set the following to change rule 10 to point to the HA VRRP address (10.0.6.10):
 
@@ -370,7 +370,7 @@ sudo systemctl enable haproxy
 sudo systemctl enable keepalived
 ```
 
-# Sources {#sources}
+# Sources
 
 -   <https://idroot.us/install-haproxy-ubuntu-22-04/>
 -   <https://www.questioncomputer.com/how-to-install-and-lab-keepalived-on-ubuntu-20-04-and-rocky-linux-8-5/>
