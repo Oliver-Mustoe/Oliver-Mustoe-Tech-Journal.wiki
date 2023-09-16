@@ -176,7 +176,7 @@ Then I setup the following netplan in `/etc/netplan/00-installer-config.yaml`:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image1.png)
 
-And applied it with `sudo netplan apply`, with this could successfully ping google.com:
+And applied it with `sudo netplan apply`, with this I could successfully ping google.com:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image18.png)
 
