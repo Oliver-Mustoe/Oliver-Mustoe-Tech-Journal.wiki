@@ -151,7 +151,7 @@ I would as well update my web01 index.html like the following:
 
 ### HA1 base setup
 
-First I setup a user on ha1, logged in as user, disabled champuser account, disabled ssh root login (using the following):
+First I logged into ha1 with `champuser`, then I setup ha1's hostname and an admin user on ha1 (using the following):
 
 ``` bash
 sudo hostnamectl set-hostname "ha01-oliver"
@@ -172,7 +172,7 @@ sudo usermod -L champuser
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image8.png)
 
-Then I setup the following netplan in `/etc/netplan/00-installer-config.yaml`:
+Then I setup the following netplan in `/etc/netplan/00-installer-config.yaml` AS `root`:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image1.png)
 
@@ -206,7 +206,7 @@ Then on ha1 I created a copy of the original HAProxy config:
 sudo cp /etc/haproxy/haproxy.cfg ./habroxy.cfg.backup
 ```
 
-Then I added the following to `/etc/haproxy/haproxy.cfg`:
+Then I added the following to `/etc/haproxy/haproxy.cfg` AS `root`:
 
 ```         
 frontend ha
@@ -256,7 +256,7 @@ sudo apt update
 sudo apt install keepalived -y
 ```
 
-Then I setup its configuration (in `/etc/keepalived/keepalived.conf`):
+Then I setup its configuration (in `/etc/keepalived/keepalived.conf`, should be owned by `root`):
 
 ```         
 vrrp_instance ha {
@@ -336,7 +336,7 @@ set nat destination rule 10 translation port '80'
 commit
 ```
 
-Checked that the destination rule was working with `curl 10.0.17.116/?[1-5]`:
+Checked that the destination rule was working with `curl 10.0.17.116/?[1-5]` on xubuntuwan:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media2/164945.png)
 
