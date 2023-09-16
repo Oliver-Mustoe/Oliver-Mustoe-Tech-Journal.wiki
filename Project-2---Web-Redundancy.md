@@ -172,7 +172,7 @@ sudo usermod -L champuser
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image8.png)
 
-Then I setup the following netplan in `/etc/netplan/00-installer-config.yaml` AS `root`:
+Then I setup the following netplan in `/etc/netplan/00-installer-config.yaml` WITH `sudo vi`:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj2/media/image1.png)
 
@@ -206,7 +206,7 @@ Then on ha1 I created a copy of the original HAProxy config:
 sudo cp /etc/haproxy/haproxy.cfg ./habroxy.cfg.backup
 ```
 
-Then I added the following to `/etc/haproxy/haproxy.cfg` AS `root`:
+Then I added the following to `/etc/haproxy/haproxy.cfg` WITH `sudo vi`:
 
 ```         
 frontend ha
