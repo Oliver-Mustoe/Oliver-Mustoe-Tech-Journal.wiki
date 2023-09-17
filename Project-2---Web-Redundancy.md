@@ -197,7 +197,7 @@ I would repeat the same setup process of the [HA1 base setup](#ha1-base-setup) o
 On ha1 I installed haproxy:
 
 ``` bash
-sudp apt install haproxy -y
+sudo apt install haproxy -y
 ```
 
 Then on ha1 I created a copy of the original HAProxy config:
