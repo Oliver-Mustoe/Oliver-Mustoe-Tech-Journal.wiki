@@ -334,9 +334,9 @@ Then back in "Hosts and Clusters" \> right clicked my rocky template \> "New VM 
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m3/media/image5.png)
 
-(**NOTE:** The test VM has an IP of "10.0.17.51", subnet mask of "255.255.255.0" and a gateway of "10.0.17.2")
+(**NOTE:** The VM has an IP of "10.0.17.51", subnet mask of "255.255.255.0" and a gateway of "10.0.17.2")
 
-VM turned on/tested:
+rocky VM created above turned on/tested:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m3/media/image4.png)
 
