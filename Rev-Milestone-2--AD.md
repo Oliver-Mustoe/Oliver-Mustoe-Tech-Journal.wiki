@@ -299,7 +299,7 @@ Restart-Service dhcpserver
 Add-DHCPServerv4Scope -Name “oliver-scope” -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active
 # In theory, lease-time flag could be added to the above command, but I did not set it first time. To ensure future running, just added below
 Set-DHCPServerv4Scope -ScopeID 10.0.17.0 -Name “oliver-scope” -State Active -LeaseDuration 1.00:00:00
-Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain dc1.oliver.local -DnsServer 10.0.17.4 -Router 10.0.17.2
+Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain dc1.oliver.local -DnsServer 10.0.17.4 -Router 10.0.17.2 # Rev edit: believe that -DnsDomain should be "oliver.local" instead of "dc1.oliver.local"!
 # Following must be run as the new adm user
 Add-DhcpServerInDC -DnsName "dc1.oliver.local" -IpAddress 10.0.17.4
 Restart-service dhcpserver
