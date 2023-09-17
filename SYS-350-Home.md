@@ -18,6 +18,9 @@ Below is a dropdown with chronological details about each week in SYS-350
 
 ### :date: Week 2
 * Created and finished [[Milestone 2 - AD, vCenter, and SSO Integration]]   
+
+### :date: Week 3
+* Created and finished [[Milestone 3 - Nested Virtualization and Templates]] 
 </details>
 
 ***
