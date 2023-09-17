@@ -23,3 +23,6 @@ Left the Host lifecycle and image with default settings and clicked next \> assi
 Left lockdown mode, VM location screen on default settings and continued:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/m2/media/image74.png)
+
+Below shows the host added (after having been re-added with its DNS hostname and being licensed):
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/assets/71083461/51864c39-5e66-40ac-95da-b11448f035f5)
