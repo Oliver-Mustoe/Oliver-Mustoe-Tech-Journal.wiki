@@ -46,6 +46,9 @@ I would do this for mgmt1, ad and vcenter IN THAT ORDER, following shows this:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m3/media/image40.png)
 
+## Housecleaning reflection
+This step was nice introduction to using the ESXI autostart feature, as I have never used it before. I originally thought I would have to manually set the time different but ESXI auto selects the order/you can set it. Good stuff to know but nothing that burned me.
+
 # Nested ESXI Setup
 
 I went into vCenter \> clicked on my Datacenter "SYS350" \> "Deploy OVF Template..." to make nested1:
@@ -119,6 +122,9 @@ nested1 settings:
 I would do the same setup with nested2 with hostname "nested2" and nested3 with hostname "nested3":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m3/media/image2.png)
+
+## Nested ESXI Setup
+This step for me was the most time consuming of the whole experience. I kept messing up settings on my nested ESXI instances (like missing one setting or mistyping an IP) but that could be solved with just taking my time. My nested3 also had to be re-made once for some reason, as it was using a IPv6 address instead of an IPv4, but when re-made with the same settings it worked fine. Overall a good introduction to nested ESXI and a reminder to take ones time.
 
 # Setting up templates
 
@@ -333,3 +339,6 @@ Then back in "Hosts and Clusters" \> right clicked my rocky template \> "New VM 
 VM turned on/tested:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m3/media/image4.png)
+
+## Template reflection
+This step was not too bad, but was a nice introduction to templates. I am more used to using linked clones so templates offer a similar but different experience. Biggest problem I faced was not thinking out the DHCP options and that I had the wrong DNS domain option set. In the future, I plan to make a network map or at least a table of network IPs for this class so that I can not run into networking issues in the future!
