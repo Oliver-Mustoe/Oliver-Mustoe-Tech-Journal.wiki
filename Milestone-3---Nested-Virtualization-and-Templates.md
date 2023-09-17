@@ -16,7 +16,7 @@ This page journals content related to SYS-350 milestone 3.
 
     -   [Rocky Template Setup](#rocky-template-setup)
 
-# Housecleaning {#housecleaning}
+# Housecleaning
 
 First I ssh'd into ad350 from mgmt1 and I added DNS records for the following:
 
@@ -36,7 +36,7 @@ Add-DnsServerResourceRecordA -CreatePtr -Name "nested3" -ZoneName "oliver.local"
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m3/media/image28.png)
 
-## Auto starting VMs {#auto-starting-vms}
+## Auto starting VMs
 
 Then I logged into my ESXi server \> "Virtual Machines" tab \> selected "GW01-WAN" \> "Actions" \> "Autostart" \> "Enable":
 
@@ -46,7 +46,7 @@ I would do this for mgmt1, ad and vcenter IN THAT ORDER, following shows this:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m3/media/image40.png)
 
-# Nested ESXI Setup {#nested-esxi-setup}
+# Nested ESXI Setup
 
 I went into vCenter \> clicked on my Datacenter "SYS350" \> "Deploy OVF Template..." to make nested1:
 
@@ -120,9 +120,9 @@ I would do the same setup with nested2 with hostname "nested2" and nested3 with 
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m3/media/image2.png)
 
-# Setting up templates {#setting-up-templates}
+# Setting up templates
 
-## Windows DHCP {#windows-dhcp}
+## Windows DHCP
 
 I SSH'd into ad350 and setup DHCP with the following commands:
 
@@ -138,7 +138,7 @@ Restart-service dhcpserver
 
 (**NOTE:** Originally set startrange wrong, changed later with `Set-DHCPServerv4Scope -ScopeID 10.0.17.0 -Name "oliver-scope" -State Active -StartRange 10.0.17.101 -EndRange 10.0.17.150`, also later had to change the "DnsDomain" from ad350-oliver.oliver.local to oliver.local with `Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain oliver.local -DnsServer 10.0.17.4 -Router 10.0.17.2`. The correct commands are used above.)
 
-## Ubuntu Template Setup {#ubuntu-template-setup}
+## Ubuntu Template Setup
 
 Back in vCenter, I went to super10.oliver.local \> "Configure" \> "System" \> "Services" \> enabled SSH:
 
@@ -255,7 +255,7 @@ VM tested:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m3/media/image20.png)
 
-## Rocky Template Setup {#rocky-template-setup}
+## Rocky Template Setup
 
 I then used wget to get a rock linux VM ISO onto my super10 box using the following:
 
