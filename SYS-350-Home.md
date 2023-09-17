@@ -28,8 +28,8 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 
 <summary></summary>  
  
-## :bookmark_tabs: .
-* .
+## :bookmark_tabs: Adding host to vCenter
+* [[Adding host to vCenter reference]]
    
 </details>
 
