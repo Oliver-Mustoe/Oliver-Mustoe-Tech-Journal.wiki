@@ -156,9 +156,9 @@
 **Technical Journals**
 
 </details>
-<summary>[[SEC-440 Home]]</summary>
+
 <details>
-    
+<summary>[[SEC-440 Home]]</summary>
 <br>   
 
 **Technical Journals**
