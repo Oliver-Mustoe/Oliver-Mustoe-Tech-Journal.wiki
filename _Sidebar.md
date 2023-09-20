@@ -150,15 +150,15 @@
 </details>
 
 <details>
-<summary>[[SEC-440 Home]]</summary>    
+<summary>[[SYS-350 Home]]</summary>    
 <br>   
 
 **Technical Journals**
 
 </details>
-
+<summary>[[SEC-440 Home]]</summary>
 <details>
-<summary>[[SYS-350 Home]]</summary>    
+    
 <br>   
 
 **Technical Journals**
