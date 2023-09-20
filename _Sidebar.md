@@ -162,5 +162,6 @@
 <br>   
 
 **Technical Journals**
-
+* [[Project 1 - Network Redundancy]]
+* [[Project 2 - Web Redundancy]]
 </details>
