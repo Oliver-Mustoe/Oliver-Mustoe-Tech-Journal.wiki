@@ -154,7 +154,9 @@
 <br>   
 
 **Technical Journals**
-
+* [[Milestone 1 - ESXi and Basic Networking]]
+* [[Milestone 2 - AD, vCenter, and SSO Integration]]
+* [[Milestone 3 - Nested Virtualization and Templates]]
 </details>
 
 <details>
