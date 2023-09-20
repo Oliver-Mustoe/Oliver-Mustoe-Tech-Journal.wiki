@@ -38,7 +38,7 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
 ### :receipt: Ordered Technical journals
 Below are journal pages for technical assignments ordered first to last in order of completion:   
 * [[Project 1 - Network Redundancy]]
-
+* [[Project 2 - Web Redundancy]]
 
 ### 🌐 Current network architecture (9/14/23)
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/network%20diagrams/440_current_diagram.png)
