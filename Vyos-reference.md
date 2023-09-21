@@ -159,7 +159,7 @@ set high-availability vrrp group {GROUP} priority {NUM}
 commit
 save
 ```
-**^ NOTE FOR ABOVE:** The `{GROUP}` is the VRRP groups name, the `{ID_NUMBER}` is the number that each VRRP host will use to communicate with one another, and the `{NUM}` is a 1-255 number with the higher number taking priority of the group information. In a standard redundancy situation, ALL VRRP HOSTS MUST HAVE THE SAME COMMANDS ABOVE RUN ON THEM **EXCEPT** THE PRIORITY `{NUM}` SHOULD BE DIFFERENT TO INDICATE WHICH HOST IS MAIN AND WHICH IS BACKUP!
+**^ NOTE FOR ABOVE:** The `{GROUP}` is the VRRP groups name, the `{ID_NUMBER}` is the number that each VRRP host will use to communicate with one another, and the `{NUM}` is a 1-255 number with the higher number taking priority of the group information. In a standard redundancy situation, ALL VRRP HOSTS MUST HAVE THE SAME COMMANDS ABOVE RUN ON THEM **EXCEPT** THE PRIORITY `{NUM}` SHOULD BE DIFFERENT TO INDICATE WHICH HOST ARE MAIN AND WHICH ARE BACKUP!
 
 ### Configure DHCP for a single shared network
 ```
