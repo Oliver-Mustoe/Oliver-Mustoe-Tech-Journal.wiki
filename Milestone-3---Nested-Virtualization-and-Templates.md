@@ -60,7 +60,7 @@ Following shows autostart being enabled:
 
 
 ## Housecleaning reflection
-This step was nice introduction to using the ESXI autostart feature, as I have never used it before. I originally thought I would have to manually set the time different but ESXI auto selects the order/you can set it. Good stuff to know but nothing that burned me.
+This step was nice introduction to using the ESXI autostart feature, as I have never used it before. I originally thought I would have to manually set the time different for each VM to have it boot in a certain order but ESXI auto selects the order/you can set it. Good stuff to know but nothing that burned me there. What did burn me was that I forgot to set the system itself to autostart, but I was able to fix that.
 
 # Nested ESXI Setup
 
