@@ -46,6 +46,18 @@ I would do this for mgmt1, ad and vcenter IN THAT ORDER, following shows this:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m3/media/image40.png)
 
+(**NOTE:** Following was done after lab completion BUT shouldn't influence the rest of the lab!)
+
+Then I went to the ESXI sidebar > "Manage" > then "Autostart" where I was met with the following:
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/assets/71083461/0c029795-78d7-4a4a-942e-3bf88115981c)
+
+I would then press "Edit settings" > enabled autostart:  
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/assets/71083461/0084c4b1-f962-4213-ade2-dee7effbe06b)
+
+Following shows autostart being enabled:  
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/assets/71083461/bd3158dc-c765-4fa8-ae7a-8d0be9e07606)
+
+
 ## Housecleaning reflection
 This step was nice introduction to using the ESXI autostart feature, as I have never used it before. I originally thought I would have to manually set the time different but ESXI auto selects the order/you can set it. Good stuff to know but nothing that burned me.
 
