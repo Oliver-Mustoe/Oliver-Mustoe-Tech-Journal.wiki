@@ -49,13 +49,14 @@ I would do this for mgmt1, ad and vcenter IN THAT ORDER, following shows this:
 (**NOTE:** Following was done after lab completion BUT shouldn't influence the rest of the lab!)
 
 Then I went to the ESXI sidebar > "Manage" > then "Autostart" where I was met with the following:
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/assets/71083461/0c029795-78d7-4a4a-942e-3bf88115981c)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/assets/71083461/584e37b7-8d22-424d-83be-0588ae1c511f)
 
 I would then press "Edit settings" > enabled autostart:  
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/assets/71083461/0084c4b1-f962-4213-ade2-dee7effbe06b)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/assets/71083461/44f61502-e287-48c3-b611-100240d50fdc)
+
 
 Following shows autostart being enabled:  
-![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/assets/71083461/bd3158dc-c765-4fa8-ae7a-8d0be9e07606)
+![image](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/assets/71083461/fb20b74b-a019-40c0-b944-e3723f6c93af)
 
 
 ## Housecleaning reflection
