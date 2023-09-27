@@ -343,7 +343,7 @@ After the reboot, I shutdown the system \> created a snapshot called "Base" \> f
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m3/media/image18.png)
 
-Then back in "Hosts and Clusters" \> right clicked my rocky template \> "New VM from This Template..." I created the following VM (used the customization talked about above):
+Then back in "Hosts and Clusters" \> right clicked my rocky template \> "New VM from This Template..." I created the following VM (used the "Rocky-8-Specification" customization):
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m3/media/image5.png)
 
