@@ -1,9 +1,20 @@
-# DB servers setup
+This page journals content related to SEC-440 project 3. See [network diagram](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/network%20diagrams/440_current_diagram_proj3.png) for visual representation.
 
-On each "u" server I SET THE NETWORK TO LAN, and setup a hostname (db0X-oliver where X is what u number it is), and a user:
+Table of contents:
+-   [DB server setup](#db-server-setup)
+-   [Mariadb setup](#mariadb-setup)
+    -   [DB01 - initial node in Galera cluster](#db01-initial-node-in-galera-cluster)
+    -   [DB02/03 - joining to Galera cluster](#db02/03-joining-to-galera-cluster)
+    -   [Further Galera cluster setup](#further-galera-cluster-setup)
+-   [Haproxy to DBs](#haproxy-to-dbs)
+-   [Testing from a client](#testing-from-a-client)
+
+# DB server setup
+
+On each "u" server I SET THE NETWORK TO LAN, and setup a hostname, and a user:
 
 ``` bash
-sudo hostnamectl set-hostname "db01-oliver" # LOOK AT NOTE BELOW
+sudo hostnamectl set-hostname "db01-oliver"
 sudo adduser olivermustoe
 sudo usermod -aG sudo olivermustoe
 ```
