@@ -3,8 +3,8 @@ This page journals content related to SEC-440 project 3. See [network diagram](h
 Table of contents:
 -   [DB server setup](#db-server-setup)
 -   [Mariadb setup](#mariadb-setup)
-    -   [DB01 - initial node in Galera cluster](#db01-initial-node-in-galera-cluster)
-    -   [DB02/03 - joining to Galera cluster](#db02/03-joining-to-galera-cluster)
+    -   [DB01 - initial node in Galera cluster](#db01---initial-node-in-galera-cluster)
+    -   [DB02/03 - joining to Galera cluster](#db02/03---joining-to-galera-cluster)
     -   [Further Galera cluster setup](#further-galera-cluster-setup)
 -   [Haproxy to DBs](#haproxy-to-dbs)
 -   [Testing from a client](#testing-from-a-client)
