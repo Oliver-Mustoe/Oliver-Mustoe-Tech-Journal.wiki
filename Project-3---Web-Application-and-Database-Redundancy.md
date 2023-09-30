@@ -29,21 +29,21 @@ sudo usermod -L champuser
 
 (Below shows disabling root login in /etc/ssh/sshd_config)
 
-![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sec440-proj3/media/image17.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image17.png)
 
 Then I setup the following netplans in `/etc/netplan/00-installer-config.yaml` with `sudo vi` on each server:
 
 -   U1's netplan
 
-    ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sec440-proj3/media/image1.png)
+    ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image1.png)
 
 -   U2's netplan
 
-    ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sec440-proj3/media/image10.png)
+    ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image10.png)
 
 -   U3's netplan
 
-    ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sec440-proj3/media/image14.png)
+    ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image14.png)
 
 # Mariadb setup
 
@@ -58,7 +58,7 @@ sudo apt install mariadb-server -y
 
 Commented out the bind address in `/etc/mysql/mariadb.conf.d/50-server.cnf`:
 
-![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sec440-proj3/media/image3.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image3.png)
 
 Then I added the following to the end of `/etc/mysql/mariadb.conf.d/50-server.cnf`:
 
@@ -99,7 +99,7 @@ Then I checked it:
 sudo systemctl status mariadb.service
 ```
 
-![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sec440-proj3/media/image5.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image5.png)
 
 Also checked with:
 
@@ -107,7 +107,7 @@ Also checked with:
 sudo mysql -u root -p -e "SHOW STATUS LIKE 'wsrep_cluster_size'"
 ```
 
-![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sec440-proj3/media/image15.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image15.png)
 
 ## DB02/03 - joining to Galera cluster
 
@@ -152,11 +152,11 @@ sudo systemctl restart mariadb.service
 sudo systemctl status mariadb.service
 ```
 
-![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sec440-proj3/media/image6.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image6.png)
 
 And on db01 I checked that the cluster size had increased:
 
-![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sec440-proj3/media/image12.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image12.png)
 
 I would repeat the same process for u3 (db03) (installing mariadb \> commenting out the bind address in the 50-server.cnf file \> adding a galera config to the end of the 50-server.cnf file \> restarting mariadb) with the following galera config added to the end of `/etc/mysql/mariadb.conf.d/50-server.cnf`:
 
@@ -187,13 +187,13 @@ wsrep_sst_method=rsync
 
 Checking that db03 was added to the cluster:
 
-![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sec440-proj3/media/image11.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image11.png)
 
-![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sec440-proj3/media/image7.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image7.png)
 
 More testing done later:
 
-![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sec440-proj3/media/image13.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image13.png)
 
 ## Further Galera cluster setup
 
@@ -205,11 +205,11 @@ Then I would on db01 run the following command to secure the database:
 sudo mysql_secure_installation
 ```
 
-![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sec440-proj3/media/image4.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image4.png)
 
 I tested that my db servers were syncing by logging in as root and checking the cluster size:
 
-![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sec440-proj3/media/image8.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image8.png)
 
 Back on db01 I also created a new superuser:
 
@@ -237,7 +237,7 @@ backend dbpool
     server db03 10.0.5.203:3306 check
 ```
 
-![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sec440-proj3/media/image9.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image9.png)
 
 Then I restarted haproxy:
 
@@ -246,7 +246,7 @@ sudo systemctl restart haproxy
 sudo systemctl status haproxy
 ```
 
-![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sec440-proj3/media/image16.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image16.png)
 
 I would repeat this haproxy.cfg edit and restart on ha2.
 
@@ -260,7 +260,7 @@ sudo apt install mariadb-client -y
 
 I could see that my load balancers are working with `sudo mysql -h 10.0.6.10 -u olivermustoe -p -e "select @@hostname"`:
 
-![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sec440-proj3/media/image2.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image2.png)
 
 I then would create the following project using my web servers and db's to create a redundant login application. Guide to installation and files themselves found in [p3_files](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/SEC-440/p3_files).
 
