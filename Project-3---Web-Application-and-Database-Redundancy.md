@@ -262,7 +262,7 @@ I could see that my load balancers are working with `sudo mysql -h 10.0.6.10 -u 
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-proj3/media/image2.png)
 
-I then would create the following project using my web servers and db's to create a redundant login application. Guide to installation and files themselves found in [p3_files](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/SEC-440/p3_files).
+I then would create a project using my web servers and db's to create a redundant login application. Guide to this login web app's installation and files themselves found in [p3_files](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/SEC-440/p3_files).
 
 # SOURCES
 -   <https://computingforgeeks.com/install-mariadb-galera-cluster-on-ubuntu-with-proxysql>
