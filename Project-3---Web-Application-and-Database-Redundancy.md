@@ -8,7 +8,7 @@ Table of contents:
     -   [Further Galera cluster setup](#further-galera-cluster-setup)
 -   [Haproxy to DBs](#haproxy-to-dbs)
 -   [Testing from a client](#testing-from-a-client)
-
+-   [SOURCES](#sources)
 # DB server setup
 
 On each "u" server I SET THE NETWORK TO LAN, and setup a hostname, and a user:
@@ -264,8 +264,7 @@ I could see that my load balancers are working with `sudo mysql -h 10.0.6.10 -u 
 
 I then would create the following project using my web servers and db's to create a redundant login application. Guide to installation and files themselves found in [p3_files](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/tree/main/SEC-440/p3_files).
 
-SOURCES:
-
+# SOURCES
 -   <https://computingforgeeks.com/install-mariadb-galera-cluster-on-ubuntu-with-proxysql>
 
 -   <https://www.server-world.info/en/note?os=Ubuntu_22.04&p=mariadb&f=5>
