@@ -8,6 +8,8 @@ This page journals content related to SYS-350 milestone 3.
 
 -   [Mgmt1 Open VM Tools setup](#mgmt1-open-vm-tools-setup)
 
+-   [Reflection](#reflection)
+
 -   [Sources](#sources)
 
 # pfSense Open VM Tools install
@@ -94,6 +96,9 @@ I would install open-vm-tools on my mgmt:
 ```         
 sudo apt install open-vm-tools -y
 ```
+
+# Reflection
+This Project as a whole went pretty well for me. I had a fun time exploring the Managed Object Browser and seeing how the different parts of vCenter connected to one another. Using this made the scripting experience fairly easy and it gave me an oppurtunity to brush up on my Python skills. Looking at the examples from pyvmomi community I have been creating a small lib Python file for myself that might make some of the future assignments a little easier (particularly as I adapt and add certain features seen in the communities tools folder.)
 
 # Sources
 
