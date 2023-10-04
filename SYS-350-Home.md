@@ -21,10 +21,12 @@ Below is a dropdown with chronological details about each week in SYS-350
 
 ### :date: Week 3
 * Created and finished [[Milestone 3 - Nested Virtualization and Templates]] 
-</details>
 
 ### :date: Week 4
 * Created and finished [[Milestone 4.1 - Automation with pyvmomi]]
+</details>
+
+
 
 ***
 
