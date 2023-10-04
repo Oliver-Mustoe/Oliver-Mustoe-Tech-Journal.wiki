@@ -222,7 +222,7 @@ FLUSH PRIVILEGES;
 
 # Haproxy to DBs
 
-On ha01 I updated the `/etc/haproxy/haproxy.cfg` with the following (saved [haproxy.cfg](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-440/ha-configs/ha1/haproxy.proj3.cfg)to github afterwards - if used from github would have to be renamed to "haproxy.cfg" inside /etc/haproxy):
+On ha01 I updated the `/etc/haproxy/haproxy.cfg` with the following (saved [haproxy.cfg](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-440/ha-configs/ha1/haproxy.proj3.cfg) to github afterwards - if used from github would have to be renamed to "haproxy.cfg" inside /etc/haproxy):
 
 ```         
 frontend db
@@ -252,7 +252,7 @@ I would repeat this haproxy.cfg edit and restart on ha2.
 
 # Testing from a client
 
-After installing mariadb client on my xubuntula
+After installing mariadb client on my xubuntulan
 
 ``` bash
 sudo apt install mariadb-client -y
