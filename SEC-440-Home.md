@@ -34,6 +34,9 @@ Below are resources  for concepts/tools/ideas that I found helpful while complet
  
 ## :bookmark_tabs: VyOS
 * [[Vyos reference]]
+
+## :bookmark_tabs: AWS
+* [[AWS reference]]
    
 </details>
 
