@@ -4,23 +4,23 @@ Topic covered:
 
 -   [Accessing AWS Learner Lab](#accessing-aws-learner-lab)
 
-    -   [EC2](#ec2)
+-   [EC2](#ec2)
 
-        -   [Creating a Key Pair](#creating-a-key-pair)
+    -   [Creating a Key Pair](#creating-a-key-pair)
 
-        -   [Create a Security Group](#create-a-security-group)
+    -   [Create a Security Group](#create-a-security-group)
 
-        -   [Creating a Linux Instance](#creating-a-linux-instance)
+    -   [Creating a Linux Instance](#creating-a-linux-instance)
 
-            -   [Setting up Key Pair on host example](#setting-up-key-pair-on-host-example)
+        -   [Setting up Key Pair on host example](#setting-up-key-pair-on-host-example)
 
-            -   [Example - setting up HTTPd on Amazon Linux](#example---setting-up-httpd-on-amazon-linux)
+        -   [Example - setting up HTTPd on Amazon Linux](#example---setting-up-httpd-on-amazon-linux)
 
-        -   [Creating a Windows instance](#creating-a-windows-instance)
+    -   [Creating a Windows instance](#creating-a-windows-instance)
 
-        -   [Getting the login information](#getting-the-login-information)
+    -   [Getting the login information](#getting-the-login-information)
 
-        -   [Terminating instance](#terminating-instance)
+    -   [Terminating instance](#terminating-instance)
 
 # Accessing AWS Learner Lab 
 
