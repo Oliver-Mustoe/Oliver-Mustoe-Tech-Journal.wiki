@@ -21,6 +21,9 @@ Below is a dropdown with chronological details about each week in SEC-440
 ### :date: Week 2
 * Created a reflection for [[ Assignment 5-1 Availability and Redundancy Security Reflection ]]
 * Created and finished [[ Project 3 - Web Application and Database Redundancy ]]
+
+### :date: Week 7
+* Created and finished [[ Lab 7-1 Wireguard VPN ]]
    
 </details>
 
