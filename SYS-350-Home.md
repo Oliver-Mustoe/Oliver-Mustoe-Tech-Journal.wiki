@@ -24,6 +24,12 @@ Below is a dropdown with chronological details about each week in SYS-350
 
 ### :date: Week 4
 * Created and finished [[Milestone 4.1 - Automation with pyvmomi]]
+
+### :date: Week 5
+* Worked more with pyvmomi to make more functions
+
+### :date: Week 6
+* Created and finished [[Milestone 6.1 - Storage and Roles]]
 </details>
 
 
@@ -48,3 +54,4 @@ Below are journal pages for technical assignments ordered first to last in order
 * [[Milestone 1 - ESXi and Basic Networking]]
 * [[Milestone 2 - AD, vCenter, and SSO Integration]]
 * [[Milestone 3 - Nested Virtualization and Templates]]
+* [[Milestone 4.1 - Automation with pyvmomi]]
