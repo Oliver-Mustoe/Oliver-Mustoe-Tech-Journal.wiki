@@ -202,13 +202,13 @@ Back on the "shared-vms" folder I selected the restricted users group \> "EDIT":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m61/media/image40.png)
 
-I changed the role to my custom role:
+Changed the role on the folder to my "Virtual Machine console no power user" role:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m61/media/image22.png)
 
-With this set I logged in as charlie wjere I saw I was unable to power on and power off the VM!:
+With this set I logged in as charlie, where I saw I was unable to power on and power off the VM as expected!:
 
-![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m61/media/image37.png)
+![d6](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/assets/71083461/c4ec7a68-8298-43c1-91b3-58978e893c8c)
 
 Sources:
 
