@@ -143,7 +143,7 @@ Selected to use my created key pair (see [Creating a Key Pair](#creating-a%20key
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/aws/media/image58.png)
 
-Selected to use my security group (see [Create a Security Group](#create-a%20security-group)):
+Selected to use my security group (see [Create a Security Group](#create-a-security-group)):
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/aws/media/image1.png)
 
