@@ -137,7 +137,7 @@ Instance type left default:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/aws/media/image18.png)
 
-Selected to use my created key pair (see [Creating a Key Pair](#creating-a%20key-pair)):
+Selected to use my created key pair (see [Creating a Key Pair](#creating-a-key-pair)):
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/aws/media/image3.png)
 
@@ -226,7 +226,7 @@ I could then access Apache from my Amazon EC2 DNS name!:
 
 ## Creating a Windows instance
 
-I selected from the instances menu (navigated from the EC2 sidebar) \> Launch instances \> created the following instance (see [Creating a Key Pair](#creating-a%20key-pair) for how to create the added keypair):
+I selected from the instances menu (navigated from the EC2 sidebar) \> Launch instances \> created the following instance (see [Creating a Key Pair](#creating-a-key-pair) for how to create the added keypair):
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/aws/media/image28.png)
 
