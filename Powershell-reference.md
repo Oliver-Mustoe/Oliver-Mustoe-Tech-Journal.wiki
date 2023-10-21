@@ -53,3 +53,28 @@ Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain oliver.local -DnsServe
 Add-DhcpServerInDC -DnsName "ad350-oliver.oliver.local" -IpAddress 10.0.17.4
 Restart-service dhcpserver
 ```
+
+***
+## Creating OU
+``` powershell
+New-ADOrganizationalUnit -Name "350" -Path "DC=oliver,DC=local"
+```
+***
+## Creating Security Group (in OU)
+``` powershell
+New-ADGroup -Name "sys350-power-user" -SamAccountName sys350-power-user -GroupCategory Security -GroupScope Global -DisplayName "sys350-power-user" -Path "OU=Accounts,OU=350,DC=oliver,DC=local" -Description "sys350-power-user"
+```
+
+***
+## Creating AD user (in an OU)
+``` powershell
+$password = Read-Host -AsSecureString
+New-ADUser -Name bob -AccountPassword $password -Passwordneverexpires $true -Enabled $true -Path "OU=Accounts,OU=350,DC=oliver,DC=local"
+```
+
+## Add user to security group
+``` powershell
+$restricted = @("bob","charlie")
+Add-ADGroupMember -Identity "sys350-power-user" -Members alice
+Add-ADGroupMember -Identity "sys350-restricted-user" -Members $restricted
+```
