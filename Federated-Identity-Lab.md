@@ -8,6 +8,8 @@ This page journals content related to Federated Identity Lab.
 
 -   [Setting up Github and Flask app on AWS](#setting-up-github-and-flask-app-on-aws)
 
+-   [Reflection](#reflection)
+
 # Creating a Github app
 
 First I went to my "Settings" \> "Developer settings":
@@ -206,3 +208,6 @@ After authorizing the app works! (full URL includes a "/profile"!):
 (**NOTE:** I restarted the instance once and it turns out that changes the IP! As I needed to get another screenshots I turned on the instance \> got the new instance Public DNS \> changed in my Github application the URL address. Below shows that the application does work after a restart:)
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/federated/media/image4.png)
+
+# Reflection
+Federated identities with OAuth is a very interesting concept as it allows one account to be used for multiple programs. It's setup was also surprisingly easy for Github integration, as I had not problems with the setup. For the future I think it would be very interesting to see how the setup might work for something like Google gmail account OAuth or for Microsoft OAuth.
