@@ -46,7 +46,7 @@ This generate a client secret which I copied onto my xubuntuwan box:
 
 After generating my Github app, on xubuntuwan I installed python3 venv with the following:
 
-```         
+```bash      
 sudo apt update -y
 sudo apt install python3-pip build-essential libffi-dev python3-dev python3-setuptools libssl-dev -y
 sudo apt install python3.10-venv -y
@@ -55,14 +55,14 @@ pip3 install virtualenvwrapper
 
 I would then created the following "oauthlab" folder and then a "cred.json" file:
 
-```         
+```bash         
 mkdir ~/oauthlab
 vi ~/oauthlab/cred.json
 ```
 
 Filled in cred.json with the following (look above for client id, previously saved client secret to the xubuntuwan box so I copied it here):
 
-```         
+```json         
 {
     "client_id":"{INSERT_CLIENT_ID}",
     "client_secret":"{INSERT_CLIENT_SECRET}",
@@ -77,14 +77,14 @@ Then I edited a file located in `~/oauthlab/webapp.py` with `vi` to run the web 
 
 Then I installed and sourced a Python virtual environment:
 
-```         
+```bash         
 python3 -m venv ~/oauthlab/venv
 source ~/oauthlab/venv/bin/activate
 ```
 
 As well I installed the needed requirements:
 
-```         
+```bash         
 pip3 install wheel
 pip3 install Flask
 pip3 install pyOpenSSL
@@ -93,7 +93,7 @@ pip3 install requests_oauthlib
 
 Then I ran the Python webapp:
 
-```         
+```bash         
 python3 ~/oauthlab/webapp.py
 ```
 
@@ -151,7 +151,7 @@ Also generated a client secret for the new app;
 
 Back on xubuntuwan I would ssh into my new AWS instance after transferring over my created keypair:
 
-```         
+```bash         
 chmod 400 Oauth-Prod-SEC-440-OM.pem
 ssh -i Oauth-Prod-SEC-440-OM.pem ubuntu@ec2-3-93-167-162.compute-1.amazonaws.com
 ```
@@ -162,7 +162,7 @@ I would then update my webapp to be able to get the script location from any dir
 
 On the AWS instance, I created a directory structure and used wget to my webapp2.py file and install the needed pre-reqs:
 
-```         
+```bash         
 mkdir ~/oauthlab
 cat > ~/oauthlab/cred.json << EOF
 {
@@ -181,7 +181,7 @@ I would then fill in the cred.json file with the Oauth-Prod-SEC-440-OM client id
 
 Then I would setup my python virtual environment:
 
-```         
+```bash         
 sudo apt update -y
 sudo apt install python3-pip build-essential libffi-dev python3-dev python3-setuptools libssl-dev -y
 sudo apt install python3.10-venv -y
@@ -193,7 +193,7 @@ pip3 install wheel Flask pyOpenSSL requests_oauthlib
 
 And finally ran my webapp2:
 
-```         
+```bash         
 python3 ~/oauthlab/webapp2.py
 ```
 
