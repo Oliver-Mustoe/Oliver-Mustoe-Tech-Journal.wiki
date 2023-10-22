@@ -24,7 +24,9 @@ Below is a dropdown with chronological details about each week in SEC-440
 
 ### :date: Week 7
 * Created and finished [[ Lab 7-1 Wireguard VPN ]]
-   
+
+### :date: Week 8
+* Created and finished [[ Federated Identity Lab ]] 
 </details>
 
 ***
