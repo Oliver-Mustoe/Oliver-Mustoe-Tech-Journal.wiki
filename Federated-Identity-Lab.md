@@ -2,13 +2,13 @@ This page journals content related to Federated Identity Lab.
 
 **Table of contents:**
 
--   [Creating a Github app](#creating-a%20github-app)
+-   [Creating a Github app](#creating-a-github-app)
 
 -   [Setting up Flask app](#setting-up-flask-app)
 
 -   [Setting up Github and Flask app on AWS](#setting-up-github-and-flask-app-on-aws)
 
-# Creating a Github app {#creating-a-github-app}
+# Creating a Github app
 
 First I went to my "Settings" \> "Developer settings":
 
@@ -40,7 +40,7 @@ This generate a client secret which I copied onto my xubuntuwan box:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/federated/media/image20.png)
 
-# Setting up Flask app {#setting-up-flask-app}
+# Setting up Flask app
 
 After generating my Github app, on xubuntuwan I installed python3 venv with the following:
 
@@ -107,7 +107,7 @@ Once authorizing I was able to see my profile (more information included but is 
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/federated/media/image23.png)
 
-# Setting up Github and Flask app on AWS {#setting-up-github-and-flask-app-on-aws}
+# Setting up Github and Flask app on AWS
 
 I would create a new Ubuntu 22.04 LTS instance, using my [AWS guide](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/AWS-reference) as a reference to create the new key pair, instance, and security portgroup.
 
