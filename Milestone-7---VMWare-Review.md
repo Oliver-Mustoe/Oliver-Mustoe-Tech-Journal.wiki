@@ -70,7 +70,7 @@ Then I added 2 new adapters to my GW01-WAN for the MGMT and DMZ:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m7/media/image50.png)
 
-**After setting these my google remote session would cut out and I would need to do troubleshooting because for some reason some vmx's had shuffled. The steps to correct this are listed in** $$Troubleshooting 1$$. If I had not had this problem, all I would have had to do is the following:
+**After setting these my google remote session would cut out and I would need to do troubleshooting because for some reason some vmx's had shuffled. The steps to correct this are listed in [Troubleshooting 1-pfsense has a moment](#troubleshooting-1-pfsense-has-a-moment). If I had not had this problem, all I would have had to do is the following:**
 
 In GW01-WAN used option 1:
 
@@ -122,7 +122,7 @@ Then I setup OPT2, accessed from interfaces dropdown (NOTE: Originally didn't se
 
 Then save and apply
 
-**I also had another troubleshooting problem with my vcenter disconnecting repeatedly with my ESXI, this was solved in** $$Troubleshooting 2$$. I believe this problem to be related to having to change my pfsense and possibly due to restarting my ad350 - if I did not run into issues then I could skip straight to the following:
+**I also had another troubleshooting problem with my vcenter disconnecting repeatedly with my ESXI, this was solved in [Troubleshooting 2-my ESXI won't come back pls help](#troubleshooting-2-my-esxi-wont-come-back-pls-help). I believe this problem to be related to having to change my pfsense and possibly due to restarting my ad350 - if I did not run into issues then I could skip straight to the following:**
 
 After setting my interfaces I created the following folder structure for this lab in vcenter:
 
