@@ -1,3 +1,5 @@
+This page journals content related to SYS-350 milestone 7.
+
 **Table of Contents:**
 
 -   [Setting up new virtual networks](#setting-up-new-virtual-networks)
@@ -20,7 +22,7 @@
 
     -   [Troubleshooting 2-my ESXI won't come back pls help](#troubleshooting-2-my-esxi-won't-come-back-pls-help)
 
-# Setting up new virtual networks {#setting-up-new-virtual-networks}
+# Setting up new virtual networks
 
 I had to setup 2 new networks for this assignment, they were the following:
 
@@ -96,7 +98,7 @@ I also used option 3 to reset the password :)
 
 I as well restarted ad350 (not sure if this was related to my issues or not!)
 
-## Setting up new interfaces {#setting-up-new-interfaces}
+## Setting up new interfaces
 
 Then I went to [<u>https://10.0.17.2/</u>](https://10.0.17.2/) \> Interfaces \> selected OPT1:
 
@@ -126,7 +128,7 @@ After setting my interfaces I created the following folder structure for this la
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m7/media/image21.png)
 
-# Creating DMZ and MGMT VMs {#creating-dmz-and-mgmt-vms}
+# Creating DMZ and MGMT VMs
 
 Then I right clicked on my rocky.base.template \> new vm from template named "web01-oliver":
 
@@ -176,7 +178,7 @@ Made sure to put the VM on the MGMT:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m7/media/image73.png)
 
-# Setting up pfsense firewall rules for DMZ and MGMT {#setting-up-pfsense-firewall-rules-for-dmz-and-mgmt}
+# Setting up pfsense firewall rules for DMZ and MGMT
 
 I went to my pfsense web console \> then "Firewall" \> "Rules":
 
@@ -222,7 +224,7 @@ With these set in this order pfsense will block any connections from the DMZ goi
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m7/media/image76.png)
 
-# Finishing DMZ and MGMT VMs configuration {#finishing-dmz-and-mgmt-vms-configuration}
+# Finishing DMZ and MGMT VMs configuration
 
 I went to my web01-oliver \> used the command `nmtui` \> "Edit a connection" \> selected "ens33" \> edited the interface to use a different DNS server so it doesn't interact with LAN:
 
@@ -386,9 +388,9 @@ Then I selected m7 folder \> "Permissions" \> "ADD" \> added the following permi
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m7/media/image54.png)
 
-# Final checks {#final-checks}
+# Final checks
 
-### Web01/02 have IPs on DMZ and can ping the Internet and [can't connect to LAN/MGMT servers:]{.mark}
+### Web01/02 have IPs on DMZ and can ping the Internet and can't connect to LAN/MGMT servers
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m7/media/image84.png)
 
@@ -404,21 +406,21 @@ Then I selected m7 folder \> "Permissions" \> "ADD" \> added the following permi
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m7/media/image16.png)
 
-View from a webdev user:
+### View from a webdev user:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m7/media/image90.png)
 
-# Sources {#sources}
+# Sources
 
 -   <https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-rocky-linux-9>
 
 -   <https://docs.netgate.com/pfsense/en/latest/nat/outbound.html>
 
-# Troubleshooting {#troubleshooting}
+# Troubleshooting
 
 Below are troubleshooting steps taken throughout the lab
 
-## Troubleshooting 1-pfsense has a moment {#troubleshooting-1-pfsense-has-a-moment}
+## Troubleshooting 1-pfsense has a moment
 
 This cut out my google remote session to my xubuntu box, so I need to go through ESXI to my pfsense:
 
