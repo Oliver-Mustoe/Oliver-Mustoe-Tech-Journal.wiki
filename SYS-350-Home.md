@@ -30,6 +30,9 @@ Below is a dropdown with chronological details about each week in SYS-350
 
 ### :date: Week 6
 * Created and finished [[Milestone 6.1 - Storage and Roles]]
+
+### :date: Week 8
+* Created and finished [[ Milestone 7 - VMWare Review ]]
 </details>
 
 
