@@ -11,6 +11,7 @@ The following describes in short detail how to resize a VM in VMware:
 2.  Inside the system, use `cfdisk` to resize the root partition (type should be `Linux filesystem`) to the size desired
 
     1.  The command `df -h` can be used to find the root aka `/` partition
+    2.  MUST THEN REBBOT THE SYSTEM
 
 3.  Then run the command
 
