@@ -20,7 +20,7 @@ This page journals content related to SYS-350 milestone 7.
 
     -   [Troubleshooting 1-pfsense has a moment](#troubleshooting-1-pfsense-has-a-moment)
 
-    -   [Troubleshooting 2-my ESXI won't come back pls help](#troubleshooting-2-my-esxi-won't-come-back-pls-help)
+    -   [Troubleshooting 2-my ESXI won't come back pls help](#troubleshooting-2-my-esxi-wont-come-back-pls-help)
 
 # Setting up new virtual networks
 
