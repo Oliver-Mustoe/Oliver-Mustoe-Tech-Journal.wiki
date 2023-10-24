@@ -76,7 +76,7 @@ In GW01-WAN used option 1:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m7/media/image82.png)
 
-Assigned the interfaces as follows:
+Assigned the interfaces so that my previous WAN and LAN were set the same as before (see above image) and I assigned my new interfaces as well:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m7/media/image2.png)
 
@@ -96,7 +96,7 @@ Set GW01-WAN:
 
 I also used option 3 to reset the password :)
 
-I as well restarted ad350 (not sure if this was related to my issues or not!)
+As well I restarted ad350 (not sure if this had to be done because of my pfsense issues or not!)
 
 ## Setting up new interfaces
 
