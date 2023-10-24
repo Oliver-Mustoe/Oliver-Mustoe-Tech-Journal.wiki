@@ -218,7 +218,7 @@ I then applied the rules (ignore the statues columns as when these were freshly 
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m7/media/image92.png)
 
-With these set in this order pfsense will block any connections from the DMZ going to the LAN or MGMT BUT still allow DMZ to reach the internet (BTW PFSENSE FIREWALL RULES ARE SEEMINGLY ONLY FOR TRAFFIC LEAVING THAT INTERFACE).
+With these set in this order pfsense will block any connections from the DMZ going to the LAN or MGMT BUT still allow DMZ to reach the internet (BTW PFSENSE FIREWALL RULES ARE ONLY FOR TRAFFIC LEAVING THAT INTERFACE).
 
 (Fun fact: pfsense automatically sets up outbound NAT so that the address spaces from non-WAN interfaces NAT to the WAN address.)
 
