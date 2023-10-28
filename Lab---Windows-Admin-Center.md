@@ -129,7 +129,7 @@ I would power on the wks1 box and check that I received a DHCP address (required
 
 # FS01 Setup
 
-I then booted FS01 and went set the Ip address by right clicking my network adapter \> "Open Network & Internet settings" \> "Change adapter options" \> "Ethernet0" \> "Properties" \> "Internet Protocol Version 4" properties where I set the following:
+I booted FS01 and went set the Ip address by right clicking my network adapter \> "Open Network & Internet settings" \> "Change adapter options" \> "Ethernet0" \> "Properties" \> "Internet Protocol Version 4" properties where I set the following:
 
 ![](./sys350-wac/media/image19.png)
 
