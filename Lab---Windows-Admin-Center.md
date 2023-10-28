@@ -14,7 +14,7 @@ This page journals content related to SEC-440 lab for Windows Admin Center.
 
 -   [Sources](#sources)
 
-# Specification Rundown {#specification-rundown}
+# Specification Rundown
 
 Rundown of what I set up with some specifications:
 
@@ -32,7 +32,7 @@ FS01 - 10.0.5.7/24
 
 WKS1 - IP: DHCP
 
-# AD01 setup {#ad01-setup}
+# AD01 setup
 
 First on AD01 I changed my password:
 
@@ -127,7 +127,7 @@ I would power on the wks1 box and check that I received a DHCP address (required
 
 ![](./sys350-wac/media/image14.png)
 
-# FS01 Setup {#fs01-setup}
+# FS01 Setup
 
 I then booted FS01 and went set the Ip address by right clicking my network adapter \> "Open Network & Internet settings" \> "Change adapter options" \> "Ethernet0" \> "Properties" \> "Internet Protocol Version 4" properties where I set the following:
 
@@ -187,15 +187,17 @@ Installer finished:
 
 ![](./sys350-wac/media/image15.png)
 
-# WKS1 Setup {#wks1-setup}
+# WKS1 Setup
 
-Then I went wks1 and used the following command to join the domain and set the computer name ot wks01-oliver:
+I went wks1 and used the following command to join the domain and set the computer name to wks01-oliver:
 
 ```         
 Add-Computer -DomainName oliver.local -NewName wks01-oliver -Credential oliver.mustoe-adm -Restart
 ```
 
-# Windows Admin Center Setup and Usage {#windows-admin-center-setup-and-usage}
+(**NOTE**: For earlier testing did run a `ipconfig /renew` to get a DHCP address!)
+
+# Windows Admin Center Setup and Usage
 
 After the setup and a restart of WKS1 I could go to "[<u>https://fs01-oliver</u>](https://fs01-oliver)" and see my admin center:
 
@@ -359,8 +361,8 @@ Finally I installed chrome remote desktop by googling for it \> pressing to acce
 
 Ran and went through the installer \> set the name \> set a pin and disabled diagnostics \> then after logging out could access Chrome Remote Desktop.
 
-# Sources {#sources}
+# Sources
 
--   [<u>https://www.techrepublic.com/article/how-to-enable-powershell-remoting-via-group-policy/</u>](https://www.techrepublic.com/article/how-to-enable-powershell-remoting-via-group-policy/)
+-   [https://www.techrepublic.com/article/how-to-enable-powershell-remoting-via-group-policy/](https://www.techrepublic.com/article/how-to-enable-powershell-remoting-via-group-policy/)
 
--   [<u>https://4sysops.com/wiki/enable-powershell-remoting/</u>](https://4sysops.com/wiki/enable-powershell-remoting/)
+-   [https://4sysops.com/wiki/enable-powershell-remoting/](https://4sysops.com/wiki/enable-powershell-remoting/)
