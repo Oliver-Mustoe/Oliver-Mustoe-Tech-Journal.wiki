@@ -27,6 +27,9 @@ Below is a dropdown with chronological details about each week in SEC-440
 
 ### :date: Week 8
 * Created and finished [[ Federated Identity Lab ]] 
+
+### :date: Week 9
+* Created and finished [[ Lab - Windows Admin Center ]] 
 </details>
 
 ***
