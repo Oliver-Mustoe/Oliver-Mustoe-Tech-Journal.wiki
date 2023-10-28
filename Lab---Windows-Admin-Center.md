@@ -72,7 +72,7 @@ Then I pressed "OK" out of the IPv4 properties and "OK" out of the Ethernet0 pro
 
 Then I ran the following in an admin powershell to install AD:
 
-```         
+```powershell         
 Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools
 Install-ADDSForest -DomainName "oliver.local"
 ```
@@ -83,7 +83,7 @@ Install-ADDSForest -DomainName "oliver.local"
 
 Once it restarted I then installed and setup DNS with records:
 
-```         
+```powershell         
 # Setup DNS and make records
 Install-WindowsFeature DNS -IncludeManagementTools
 Add-DnsServerPrimaryZone -NetworkID 10.0.5.0/24 -ReplicationScope "Domain"
@@ -96,7 +96,7 @@ Add-DnsServerResourceRecordPtr -Name "5" -ZoneName "5.0.10.in-addr.arpa" -AllowU
 
 Then I setup my named domain admin and regular domain user:
 
-```         
+```powershell         
 # Users
 $password = Read-Host -AsSecureString
 New-ADUser -Name oliver.mustoe-adm -AccountPassword $password -Passwordneverexpires $true -Enabled $true
@@ -111,7 +111,7 @@ I would then login as as "oliver.mustoe-adm"
 
 Then I would setup DHCP IN A ADMIN POWERSHELL SESSION:
 
-```         
+```powershell         
 # DHCP
 Install-WindowsFeature DHCP -IncludeManagementTools
 netsh dhcp add securitygroups
@@ -191,7 +191,7 @@ Installer finished:
 
 I went wks1 and used the following command to join the domain and set the computer name to wks01-oliver:
 
-```         
+```powershell         
 Add-Computer -DomainName oliver.local -NewName wks01-oliver -Credential oliver.mustoe-adm -Restart
 ```
 
@@ -327,7 +327,7 @@ Left the connection default:
 
 Then on wks01 I ran in powershell:
 
-```         
+```powershell         
 gpupdate
 ```
 
