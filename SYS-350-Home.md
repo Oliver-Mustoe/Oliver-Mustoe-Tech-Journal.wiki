@@ -33,6 +33,9 @@ Below is a dropdown with chronological details about each week in SYS-350
 
 ### :date: Week 8
 * Created and finished [[ Milestone 7 - VMWare Review ]]
+
+### :date: Week 9
+* Created and finished [[ Milestone 8 - OpenStack Deploy ]]
 </details>
 
 
