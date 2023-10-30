@@ -339,13 +339,15 @@ As well on fs01 I used `start iexplore` in powershell to open explorer, download
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-wac/media/image37.png)
 
-From chrome I accessed "<https://fs01-oliver>":
+From chrome on fs01 I accessed "<https://fs01-oliver>":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-wac/media/image35.png)
 
 And then I could click on my wks1 \> "Connect":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-wac/media/image61.png)
+
+(**NOTE:** If I was prompted for a username to get into wks1, I would have had to do it in the "DOMAIN\USERNAME" format (so in this case "OLIVER\oliver.mustoe-adm")
 
 As a bonus I could also enable Remote Desktop connection in settings and get a remote desktop connection:
 
