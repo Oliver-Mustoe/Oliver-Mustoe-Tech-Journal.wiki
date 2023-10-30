@@ -78,3 +78,8 @@ $restricted = @("bob","charlie")
 Add-ADGroupMember -Identity "sys350-power-user" -Members alice
 Add-ADGroupMember -Identity "sys350-restricted-user" -Members $restricted
 ```
+
+## Add computer to domain with new name
+```powershell
+Add-Computer -DomainName oliver.local -NewName wks01-oliver -Credential oliver.mustoe-adm -Restart
+```
