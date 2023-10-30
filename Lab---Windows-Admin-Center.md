@@ -12,6 +12,8 @@ This page journals content related to SEC-440 lab for Windows Admin Center.
 
 -   [Windows Admin Center Setup and Usage](#windows-admin-center-setup-and-usage)
 
+    -   [GPO for WinRM](#gpo-for-winrm)
+
 -   [Sources](#sources)
 
 # Specification Rundown
@@ -263,6 +265,7 @@ After filling in the password I pressed "Submit" \> then pressed Enter (the key)
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-wac/media/image30.png)
 
+## GPO for WinRM
 Back on ad01 I used the "Active Directory Users and Computers" menu to setup a "workstations" OU and moved "WKS01-OLIVER" from "Computers" to "workstation" via dragging it:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/sys440-wac/media/image48.png)
