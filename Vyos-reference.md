@@ -10,7 +10,7 @@ This page contains configurations/tips on working with the VyOS.
    1. [Firewalls](#firewalls)
 
 ## Vyos configs:
-- Current SEC-440 Vyos config (All VyOS hosts): W3 -- [9-14-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/vyos_configs/9-14-23.md)
+- Current SEC-440 Vyos config (All VyOS hosts): W10 -- [10-29-23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/SEC-440/vyos_configs/10-29-23.md)
 
 - Current SEC-350 VyOS config (All VyOS hosts): W10 -- [3/26/23](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-350/Vyos_configs/3-26-23.md)
 
