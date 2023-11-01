@@ -146,7 +146,7 @@ commit
 save
 ```
 
-**^ NOTE FOR ABOVE:** First set command enables RIP on the interface AND sets the network configured for the interface to be advertised, second sets what additional network to advertise
+**^ NOTE FOR ABOVE:** BOTH commands are needed to enable rip for a network (with the `eth{NUM}` being the interface with `{IP_ADDRESS/{NETMASK}` network on it!)
 
 ### Configure VRRP:
 
