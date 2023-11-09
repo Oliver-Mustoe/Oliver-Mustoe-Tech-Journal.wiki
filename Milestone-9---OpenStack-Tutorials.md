@@ -66,7 +66,7 @@ This page journals content related to SYS-350 milestone 9.
 
     -   [Microstack openrc fix for terminal](#microstack-openrc-fix-for-terminal)
 
-# Services tutorial {#services-tutorial}
+# Services tutorial 
 
 Can see services with:
 
@@ -108,7 +108,7 @@ microstack.openstack hypervisor list
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m9/media/image5.png)
 
-# Dashboard tutorial {#dashboard-tutorial}
+# Dashboard tutorial 
 
 Can use the dropdown in the OpenStack web gui \> to change the theme:
 
@@ -138,9 +138,9 @@ Can see users in "Identity" \> "Users":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m9/media/image12.png)
 
-# Template tutorial {#template-tutorial}
+# Template tutorial 
 
-## Create images {#create-images}
+## Create images 
 
 I downloaded the focal image:
 
@@ -170,7 +170,7 @@ Then "Create Image":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m9/media/image17.png)
 
-## Create flavors {#create-flavors}
+## Create flavors 
 
 I could then create my flavor:
 
@@ -192,9 +192,9 @@ Then "Create Flavor":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m9/media/image22.png)
 
-# Identities tutorial {#identities-tutorial}
+# Identities tutorial 
 
-## Domain management {#domain-management}
+## Domain management 
 
 I created my domain "oliverdomain":
 
@@ -239,7 +239,7 @@ With this I could login as my created user in my domain:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m9/media/image28.png)
 
-## Role management {#role-management}
+## Role management 
 
 I could then create a role:
 
@@ -257,7 +257,7 @@ microstack.openstack role list
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m9/media/image30.png)
 
-## Management of projects {#management-of-projects}
+## Management of projects 
 
 I could create a project named "oliverproject" in the domain "oliverdomain":
 
@@ -287,7 +287,7 @@ After pressing "Create Project" \> project will be created like it was in the co
 
 ![A screenshot of a computer Description automatically generated](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m9/media/image35.png)
 
-## User and group management {#user-and-group-management}
+## User and group management 
 
 I created a new user in my "oliverdomain":
 
@@ -309,7 +309,7 @@ microstack.openstack group list --domain mydomain
 
 ![A screenshot of a computer Description automatically generated](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m9/media/image36.png)
 
-## Membership and assignment management {#membership-and-assignment-management}
+## Membership and assignment management 
 
 I could add my "oadmin2" user to the "olivergroup" in the "oliverdomain":
 
@@ -349,7 +349,7 @@ Then pressing "Manage Members" \> where I could add users or groups to the proje
 
 ![A screenshot of a computer Description automatically generated](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m9/media/image43.png)
 
-## Final Setup {#final-setup}
+## Final Setup 
 
 I would add my "oadmin" user to the "oliverproject" as a admin/member:
 
@@ -377,11 +377,11 @@ source ~/Downloads/oliverdomain_oadmin.sh
 
 (in [Microstack openrc fix for terminal](#microstack-openrc-fix-for-terminal) I describe a way to use this with our microstack setup!)
 
-# Multi-tenant management {#multi-tenant-management}
+# Multi-tenant management 
 
 (**NOTE:** Requires [Identities tutorial](#identities-tutorial) to be finished as this tutorial uses/references its created domains/projects/roles/users & groups!)
 
-## Setting up access to multi-environment {#setting-up-access-to-multi-environment}
+## Setting up access to multi-environment 
 
 First I set a Python virtual environment for openstack up by installing needed Python libraries:
 
@@ -403,7 +403,7 @@ After that I sourced my oadmin2 .sh file:
 source ~/Downloads/oliverdomain_oadmin2.sh
 ```
 
-## Setting up openstack SSH keypair {#setting-up-openstack-ssh-keypair}
+## Setting up openstack SSH keypair 
 
 I then created a openstack SSH keypair with the following:
 
@@ -427,7 +427,7 @@ Then pressed "Create Key Pair" and created a SSH keypair (SSH was not selected b
 
 Could then press "Create Key Pair" to create the key.
 
-# Network management {#network-management}
+# Network management 
 
 (**NOTE:** Requires [Identities tutorial](#identities-tutorial) to be finished as this tutorial uses/references its created domains/projects/roles/users & groups!)
 
@@ -442,7 +442,7 @@ After setting that up, I went to the web gui and I could navigate to the Network
 
 ![A computer screen shot of a network Description automatically generated](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m9/media/image51.png)
 
-## Create networks and subnets {#create-networks-and-subnets}
+## Create networks and subnets 
 
 In the terminal I created my own network:
 
@@ -496,7 +496,7 @@ openstack --insecure network delete 07374b42-2d6b-4c9e-a8d1-3976ec000fc3
 
 ![A computer screen with white text Description automatically generated](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m9/media/image62.png)
 
-## Create routers {#create-routers}
+## Create routers 
 
 After that I created a router with:
 
@@ -530,7 +530,7 @@ Then "Create Router":
 
 After selecting the router, I could have gone to the "Interfaces" section \> then pressed "Add interface" and chosen my subnet from the subnet dropdown.
 
-## Create floating IPs {#create-floating-ips}
+## Create floating IPs 
 
 I allocated a floating IP from the external network with the following:
 
@@ -552,7 +552,7 @@ After pressing "Allocate IP":
 
 ![A screenshot of a computer Description automatically generated](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m9/media/image69.png)
 
-## Create Security Group {#create-security-group}
+## Create Security Group 
 
 I created a security group:
 
@@ -580,7 +580,7 @@ openstack --insecure security group rule list oliversecuritygroup
 
 I also could have gone to the web gui "Project" \> "Network" \> "Security Groups". Then used the "Create Security Group" button to make a security group, then selected it and used the "Add Rule" button to add a rule for SSH (selected from the dropdown.)
 
-# Instances management {#instances-management}
+# Instances management 
 
 (**NOTE:** Requires [Identities tutorial](#identities-tutorial) to be finished as this tutorial uses/references its created domains/projects/roles/users & groups!)
 
@@ -591,7 +591,7 @@ source ~/openstack/bin/activate
 source ~/Downloads/oliverdomain_oadmin2.sh
 ```
 
-## Launch instances {#launch-instances}
+## Launch instances 
 
 Then I created 2 cirros instances (used "cirros" instead of "ubuntu" since we did not have a ubuntu image by default and seemingly the instances do not need to have certain capabilities.)
 
@@ -611,7 +611,7 @@ I also could have used the web gui by going to "Project" \> "Compute" \> "Instan
 
 -   Under "Flavor" - press UP besides oliver-flavor
 
-## Associate floating IP to instance {#associate-floating-ip-to-instance}
+## Associate floating IP to instance 
 
 I associated the floating IP to my "oliverinstance-1" I ran the following:
 
@@ -624,7 +624,7 @@ openstack --insecure server add floating ip oliverinstance-1 $IP
 
 Or I could have gone to the web gui and went to "Project" \> "Compute" \> "Instances" \> dropdown next to "Create Snapshot" on the "Actions" column for "oliverinstance-1" \> "Associate Floating IP" \> used the dropdown under "IP Address" to select an IP to associate.
 
-## Allowing security group to access instance {#allowing-security-group-to-access-instance}
+## Allowing security group to access instance 
 
 I added my security group "oliversecuritygroup" (which will allow ingress SSH) to my instance "oliverinstance-1" via the following:
 
@@ -634,7 +634,7 @@ openstack --insecure server add security group oliverinstance-1 oliversecuritygr
 
 Or I could have gone to the web gui and went to "Project" \> "Compute" \> "Instances" \> dropdown next to "Create Snapshot" on the "Actions" column for "oliverinstance-1" \> "Edit Security Groups" \> pressed the `+` button next to "oliversecuritygroup" in "Security Groups" tab \> "Save".
 
-## Accessing instance {#accessing-instance}
+## Accessing instance 
 
 After adding my security group "oliversecuritygroup" to my instance "oliverinstance-1" with `openstack --insecure server add security group oliverinstance-1 oliversecuritygroup`, I set the permissions on mykepair.pem:
 
@@ -651,7 +651,7 @@ ssh -i ~/Downloads/mykeypair.pem -o StrictHostKeyChecking=no ubuntu@$IP
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m9/media/image75.png)
 
-## Deleting instances {#deleting-instances}
+## Deleting instances 
 
 I deleted my "oliverinstance-2" by running the following:
 
@@ -663,21 +663,21 @@ openstack --insecure server delete oliverinstance-2
 
 Or I could have gone in the web gui to "Project" \> "Compute" \> "Instances" \> dropdown next to "Create Snapshot" on the "Actions" column for "oliverinstance-2" \> "Delete Instance" \> pressed the button to confirm the deletion.
 
-# Definitions {#definitions}
+# Definitions 
 
 Below are copy pasted definitions of terms used for Microstack:
 
-### Domain {#domain}
+### Domain 
 
 "Domains are high-level collections of projects, groups and users. They limit the visibility of those identities to other domains. As a result, domains serve as a basis for implementing multi-tenancy in OpenStack." - [Ubuntu](https://ubuntu.com/tutorials/use-the-concept-of-domains-roles-users-and-groups-to-manage-identities#2-manage-domains)
 
-### Projects {#projects}
+### Projects 
 
 "Projects are an abstraction used by other OpenStack services to group and isolate various types of resources (instances, volumes, and so on). One domain can have multiple projects created inside." - [Ubuntu](https://ubuntu.com/tutorials/use-the-concept-of-domains-roles-users-and-groups-to-manage-identities#4-manage-projects)
 
-# Troubleshooting {#troubleshooting}
+# Troubleshooting 
 
-### Microstack Domain Fix {#microstack-domain-fix}
+### Microstack Domain Fix 
 
 I added the following to "/var/snap/microstack/common/etc/horizon/local_settings.d/\_05_snap_tweaks.py":
 
@@ -703,7 +703,7 @@ sudo snap restart microstack.horizon-uwsgi
 
 Source: <https://discourse.charmhub.io/t/openstack-microstack-how-to-enable-multidomain-support-for-horizon/4416>
 
-### Microstack openrc fix for terminal {#microstack-openrc-fix-for-terminal}
+### Microstack openrc fix for terminal 
 
 Turns out that "microstack.openstack" overrides any environment variables you want to set (following is a snippet from a "microstack.openstack -vvv server list" command showing that openstack is still using username and domain variables that does not match up with:)
 
