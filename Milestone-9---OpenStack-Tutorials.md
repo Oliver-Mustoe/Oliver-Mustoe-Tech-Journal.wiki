@@ -151,7 +151,7 @@ wget https://cloud-images.ubuntu.com/focal/current/focal-server-cloudimg-amd64-d
 Then I created my image:
 
 ``` bash
-microstack.openstack image create --disk-format qcow2 --min-disk 8 --min-ram 512 --file ~/focal-server-cloudimg-amd64-disk-kvm.img --private ubuntu-focal
+microstack.openstack image create --disk-format qcow2 --min-disk 8 --min-ram 512 --file ~/focal-server-cloudimg-amd64-disk-kvm.img --private oliver-focal
 ```
 
 Image gets created:
