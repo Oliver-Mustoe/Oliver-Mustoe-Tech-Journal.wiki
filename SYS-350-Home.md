@@ -36,8 +36,11 @@ Below is a dropdown with chronological details about each week in SYS-350
 
 ### :date: Week 9
 * Created and finished [[ Milestone 8 - OpenStack Deploy ]]
-</details>
 
+### :date: Week 10
+* Created and finished [[ Milestone 9 - OpenStack Tutorials ]]
+
+</details>
 
 
 ***
