@@ -1,4 +1,6 @@
-**Table of Contents:**
+This page journals content related to SYS-350 milestone 10.
+
+**Table of contents:**
 
 -   [Setting up QEMU KVM](#setting-up-qemu-kvm)
 
