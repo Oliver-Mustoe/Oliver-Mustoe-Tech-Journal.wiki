@@ -40,6 +40,9 @@ Below is a dropdown with chronological details about each week in SYS-350
 ### :date: Week 10
 * Created and finished [[ Milestone 9 - OpenStack Tutorials ]]
 
+### :date: Week 11
+* Created and finished [[ Milestone 10 - OpenStack and Windows ]]
+
 </details>
 
 
@@ -64,3 +67,8 @@ Below are journal pages for technical assignments ordered first to last in order
 * [[Milestone 2 - AD, vCenter, and SSO Integration]]
 * [[Milestone 3 - Nested Virtualization and Templates]]
 * [[Milestone 4.1 - Automation with pyvmomi]]
+* [[Milestone 6.1 - Storage and Roles]]
+* [[ Milestone 7 - VMWare Review ]]
+* [[ Milestone 8 - OpenStack Deploy ]]
+* [[ Milestone 9 - OpenStack Tutorials ]]
+* [[ Milestone 10 - OpenStack and Windows ]]
