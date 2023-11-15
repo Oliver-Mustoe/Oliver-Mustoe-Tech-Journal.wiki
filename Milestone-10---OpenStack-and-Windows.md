@@ -11,6 +11,7 @@
     -   [Windows Postinstall](#windows-postinstall)
 
 -   [Debugging](#debugging)
+-   [Reflection](#reflection)
 
 # Setting up QEMU KVM 
 
@@ -282,7 +283,7 @@ Here I should have used the search bar to search for settings \> gone to the fir
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m10/media/image7.png)
 
-Did not originally which caused the image to not be able to be remote desktopable, so I had to boot the image up \> enable remote desktop \> reinstall cloudbase to sysprep \> move the image onto openstack...but better to do it here instead!
+Did not originally which caused the image to not be able to be remote desktopable, so (seen in [Debugging](#debugging)) I had to boot the image up \> enable remote desktop \> reinstall cloudbase to sysprep \> move the image onto openstack...but better to do it here instead!
 
 After I downloaded and started the cloubaseinit setup in a Admin powershell session:
 
@@ -301,7 +302,7 @@ Used the dropdown for serial port to select COM1 and checked "Run Cloudbase-init
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m10/media/image52.png)
 
-(**NOTE:** I did when reconfiguring the image not check the "Run Cloudbase-init service as LocalSystem" but from my research that would not have affected my ability to remote desktop in! Final cloudbase init configuration options can be seen below:)
+(**NOTE:** I did when reconfiguring the image (seen in [Debugging](#debugging)) not check the "Run Cloudbase-init service as LocalSystem" but from my research that would not have affected my ability to remote desktop in! Final cloudbase init configuration options can be seen below:)
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m10/media/image30.png)
 
@@ -498,3 +499,6 @@ And I am pretty sure we are using a kernel that has commit that would have messe
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m10/media/image16.png)
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m10/media/image98.png)
+
+# Reflection
+Compared to the image prep and deployment with vcenter I found openstack to be quite a bit harder. Firstly I couldn't create the image all in openstack, where I had to use QEMU/KVM to make the image then upload it to openstack, which was probably what took the most time out of the entire milestone. I also faced a openstack bug in the neutron metadata service that definitly degraded my experience as it meant the image wasn't very quickly deployed. I did enjoy that the provisioning and actually starting the image could be done with simple terminal commands in openstack and that was a much better experience compared to vcenter (not counting Powercli!)
