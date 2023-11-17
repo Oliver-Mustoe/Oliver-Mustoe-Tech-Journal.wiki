@@ -86,7 +86,7 @@ Add-Computer -DomainName oliver.local -NewName wks01-oliver -Credential oliver.m
 
 ## Install Google Chrome
 (especially good for server 2019)
-```
+```powershell
 (New-Object System.Net.WebClient).DownloadFile('https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi','chrome.msi')
 .\chrome.msi
 ```
