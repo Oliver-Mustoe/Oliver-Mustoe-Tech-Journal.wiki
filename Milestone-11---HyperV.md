@@ -36,6 +36,8 @@ This page journals content related to SYS-350 milestone 11.
 
 -   [fw-super10 DHCP setup](#fw-super10-dhcp-setup)
 
+-   [Sources](#sources)
+
 # Windows Server 2019 installation 
 
 First I Flashed SERVER_2019 onto a USB with RUFUS.
@@ -684,7 +686,7 @@ DHCP set and I can still ping google.com:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m11/media/image45.png)
 
-Sources:
+# Sources
 
 -   <https://learn.microsoft.com/en-us/powershell/module/hyper-v/add-vmnetworkadapter?view=windowsserver2022-ps>
 
