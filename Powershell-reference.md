@@ -72,6 +72,7 @@ $password = Read-Host -AsSecureString
 New-ADUser -Name bob -AccountPassword $password -Passwordneverexpires $true -Enabled $true -Path "OU=Accounts,OU=350,DC=oliver,DC=local"
 ```
 
+***
 ## Add user to security group
 ``` powershell
 $restricted = @("bob","charlie")
@@ -79,14 +80,50 @@ Add-ADGroupMember -Identity "sys350-power-user" -Members alice
 Add-ADGroupMember -Identity "sys350-restricted-user" -Members $restricted
 ```
 
+***
 ## Add computer to domain with new name
 ```powershell
 Add-Computer -DomainName oliver.local -NewName wks01-oliver -Credential oliver.mustoe-adm -Restart
 ```
 
+***
 ## Install Google Chrome
 (especially good for server 2019)
 ```powershell
 (New-Object System.Net.WebClient).DownloadFile('https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi','chrome.msi')
 .\chrome.msi
+```
+
+***
+## Fast way to extract files
+```
+```
+
+***
+## Hyper-V commands
+
+### Create a VM named "fw-super10" with a custom VHD path
+```
+New-VM -Name "fw-super10" -MemoryStartupBytes 2GB -Path "F:\VM_FILES\fw-super10" -NewVHDPath "F:\VM_FILES\fw-super10\fw-super10.vhdx" -NewVHDSizeBytes 16GB -Generation 2 -SwitchName "HyperV-WAN"
+```
+
+### Set the processor count for a a VM named "fw-super10":
+```
+Set-VMProcessor "fw-super10" -Count 2
+```
+
+### Add a network adapter named "LAN-INTERNAL" and connect it to a switch named "LAN-INTERNAL" to a VM named "fw-super10":
+```
+Add-VMNetworkAdapter -VMName "fw-super10" -Name "LAN-INTERNAL"
+Connect-VMNetworkAdapter -VMName "fw-super10" -Name "LAN-INTERNAL" -SwitchName "LAN-INTERNAL"
+```
+
+### Add a pfsense ISO to a VM named "fw-super10":
+```
+Add-VMDvdDrive -VMName "fw-super10" -Path "F:\ISO\pfsense.iso"
+```
+
+### Turn off secure boot for a VM named "fw-super10":
+```
+Set-VMFirmware -VMName "fw-super10" -DisableSecureBoot
 ```
