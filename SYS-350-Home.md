@@ -43,7 +43,7 @@ Below is a dropdown with chronological details about each week in SYS-350
 ### :date: Week 11
 * Created and finished [[ Milestone 10 - OpenStack and Windows ]]
 
-### :date: Week 11
+### :date: Week 12
 * Created and finished [[ Milestone 11 - HyperV ]]
 
 </details>
