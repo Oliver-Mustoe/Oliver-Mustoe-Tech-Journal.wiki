@@ -36,7 +36,7 @@ This page journals content related to SYS-350 milestone 11.
 
 -   [fw-super10 DHCP setup](#fw-super10-dhcp-setup)
 
-# Windows Server 2019 installation {#windows-server-2019-installation}
+# Windows Server 2019 installation 
 
 First I Flashed SERVER_2019 onto a USB with RUFUS.
 
@@ -124,7 +124,7 @@ Then I used "Macro" \> "Macro" \> "Ctrl+Alt+Del":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m11/media/image145.png)
 
-# Windows Server 2019 post-install tasks {#windows-server-2019-post-install-tasks}
+# Windows Server 2019 post-install tasks 
 
 I logged in \> showed the following:
 
@@ -213,9 +213,9 @@ Then signed in from Google Remote desktop:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m11/media/image42.png)
 
-# Hyper-V installation and configuration {#hyper-v-installation-and-configuration}
+# Hyper-V installation and configuration 
 
-## Installing Hyper-V and setting hostname {#installing-hyper-v-and-setting-hostname}
+## Installing Hyper-V and setting hostname 
 
 In Powershell I ran the following to install Hyper-V:
 
@@ -253,7 +253,7 @@ Then logged in:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m11/media/image66.png)
 
-## Setting up WAN Switch in Hyper-V {#setting-up-wan-switch-in-hyper-v}
+## Setting up WAN Switch in Hyper-V 
 
 Back in hyper-v manager \> "Virtual Switch Manager...":
 
@@ -281,7 +281,7 @@ New setup:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m11/media/image62.png)
 
-## Setting up LAN Switch in Hyper-V {#setting-up-lan-switch-in-hyper-v}
+## Setting up LAN Switch in Hyper-V 
 
 Back in the virtual switch manager \> Internal type \> "Create Virtual Switch":
 
@@ -295,7 +295,7 @@ Apply \> OK:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m11/media/image141.png)
 
-## Setting up Remote Desktop {#setting-up-remote-desktop}
+## Setting up Remote Desktop 
 
 Then went to server manager \> selected in properties "Remote Desktop" (click Disabled):
 
@@ -311,7 +311,7 @@ Then "Apply" \> "OK":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m11/media/image9.png)
 
-## Setting up nat switch {#setting-up-nat-switch}
+## Setting up nat switch 
 
 Created another virtual switch in the Virtual Switch Manager like the following:
 
@@ -337,7 +337,7 @@ Set to the following:
 
 (Then OK \> OK)
 
-# WAC setup {#wac-setup}
+# WAC setup 
 
 In Google Chrome went to <https://aka.ms/WACDownload> (this downloaded Windows Admin center) \> then started it:
 
@@ -387,7 +387,7 @@ Could scroll down and see the "Virtual machines" tab:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m11/media/image114.png)
 
-# Formatting extra drive {#formatting-extra-drive}
+# Formatting extra drive 
 
 I searched in the windows search for "Create and format hard disk partitions":
 
@@ -413,7 +413,7 @@ Went through the popup wizard with the following settings:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m11/media/image12.png)
 
-# Creating fw-super10 VM in Hyper-V {#creating-fw-super10-vm-in-hyper-v}
+# Creating fw-super10 VM in Hyper-V 
 
 Ran the following in Admin Powershell to make the needed folder structure in my new drive "F" drive and download the pfsense ISO:
 
@@ -466,7 +466,7 @@ Set up VM:
 
 # fw-super10 installation and configuration
 
-## Installation {#installation}
+## Installation 
 
 From the Hyper-V manager I right clicked on the VM \> "Start":
 
@@ -520,7 +520,7 @@ After waiting this would cause pfsense to show up with its usual install!
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m11/media/image23.png)
 
-## configuration {#configuration}
+## configuration 
 
 Selected n to VLAN setup:
 
@@ -576,9 +576,9 @@ Setup network:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m11/media/image35.png)
 
-# Creating Windows 11 Hyper-V VM {#creating-windows-11-hyper-v-vm}
+# Creating Windows 11 Hyper-V VM 
 
-## Window 11 VM creation {#window-11-vm-creation}
+## Window 11 VM creation 
 
 On my Windows Server "Super10" I went to <https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/>:
 
@@ -626,7 +626,7 @@ Windows VM started:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m11/media/image109.png)
 
-## Windows 11 VM networking setup {#windows-11-vm-networking-setup}
+## Windows 11 VM networking setup 
 
 After it was finished getting ready, I changed the adapter settings by going to the network icon in the lower left corner \> "Network and Internet settings":
 
@@ -646,7 +646,7 @@ Then I pressed "Save". With this I could ping out to the WAN!
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m11/media/image105.png)
 
-# fw-super10 DHCP setup {#fw-super10-dhcp-setup}
+# fw-super10 DHCP setup 
 
 I used the browser on my Windows 11 VM to navigate to "<https://10.0.5.2>" (advanced past the HTTPs warning) to access pfsense:
 
