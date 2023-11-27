@@ -96,7 +96,10 @@ Add-Computer -DomainName oliver.local -NewName wks01-oliver -Credential oliver.m
 
 ***
 ## Fast way to extract files
+"C:\Users\Administrator\Downloads\WinDev2311Eval.HyperV.zip" is the file to be extracted, "F:\VM_FILES\WinDev2311Eval" is where it should be extracted to (can either be a folder that already exists or a new folder where the contents will be placed)
 ```
+Add-Type -Assembly "System.IO.Compression.Filesystem"
+[System.IO.Compression.ZipFile]::ExtractToDirectory("C:\Users\Administrator\Downloads\WinDev2311Eval.HyperV.zip","F:\VM_FILES\WinDev2311Eval")
 ```
 
 ***
@@ -105,6 +108,10 @@ Add-Computer -DomainName oliver.local -NewName wks01-oliver -Credential oliver.m
 ### Create a VM named "fw-super10" with a custom VHD path
 ```
 New-VM -Name "fw-super10" -MemoryStartupBytes 2GB -Path "F:\VM_FILES\fw-super10" -NewVHDPath "F:\VM_FILES\fw-super10\fw-super10.vhdx" -NewVHDSizeBytes 16GB -Generation 2 -SwitchName "HyperV-WAN"
+```
+### Create a VM named WinDev2311Eval from a premade VHD
+```
+New-VM -Name "WinDev2311Eval" -MemoryStartupBytes 8GB -Path "F:\VM_FILES\WinDev2311Eval" -VHDPath "F:\VM_FILES\WinDev2311Eval\WinDev2311Eval.vhdx" -Generation 2 -SwitchName "LAN-INTERNAL"
 ```
 
 ### Set the processor count for a a VM named "fw-super10":
