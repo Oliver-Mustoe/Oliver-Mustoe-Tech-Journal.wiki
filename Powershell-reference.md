@@ -114,23 +114,23 @@ New-VM -Name "fw-super10" -MemoryStartupBytes 2GB -Path "F:\VM_FILES\fw-super10"
 New-VM -Name "WinDev2311Eval" -MemoryStartupBytes 8GB -Path "F:\VM_FILES\WinDev2311Eval" -VHDPath "F:\VM_FILES\WinDev2311Eval\WinDev2311Eval.vhdx" -Generation 2 -SwitchName "LAN-INTERNAL"
 ```
 
-### Set the processor count for a a VM named "fw-super10":
+### Set the processor count for a a VM named "fw-super10"
 ```
 Set-VMProcessor "fw-super10" -Count 2
 ```
 
-### Add a network adapter named "LAN-INTERNAL" and connect it to a switch named "LAN-INTERNAL" to a VM named "fw-super10":
+### Add a network adapter named "LAN-INTERNAL" and connect it to a switch named "LAN-INTERNAL" for a VM named "fw-super10"
 ```
 Add-VMNetworkAdapter -VMName "fw-super10" -Name "LAN-INTERNAL"
 Connect-VMNetworkAdapter -VMName "fw-super10" -Name "LAN-INTERNAL" -SwitchName "LAN-INTERNAL"
 ```
 
-### Add a pfsense ISO to a VM named "fw-super10":
+### Add a pfsense ISO to a VM named "fw-super10"
 ```
 Add-VMDvdDrive -VMName "fw-super10" -Path "F:\ISO\pfsense.iso"
 ```
 
-### Turn off secure boot for a VM named "fw-super10":
+### Turn off secure boot for a VM named "fw-super10"
 ```
 Set-VMFirmware -VMName "fw-super10" -DisableSecureBoot
 ```
