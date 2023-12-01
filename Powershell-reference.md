@@ -97,7 +97,7 @@ Especially good for server 2019
 ***
 ## Fast way to extract files
 "C:\Users\Administrator\Downloads\WinDev2311Eval.HyperV.zip" is the file to be extracted, "F:\VM_FILES\WinDev2311Eval" is where it should be extracted to (can either be a folder that already exists or a new folder where the contents will be placed)
-```
+```powershell
 Add-Type -Assembly "System.IO.Compression.Filesystem"
 [System.IO.Compression.ZipFile]::ExtractToDirectory("C:\Users\Administrator\Downloads\WinDev2311Eval.HyperV.zip","F:\VM_FILES\WinDev2311Eval")
 ```
@@ -106,31 +106,31 @@ Add-Type -Assembly "System.IO.Compression.Filesystem"
 ## Hyper-V commands
 
 ### Create a VM named "fw-super10" with a custom VHD path
-```
+```powershell
 New-VM -Name "fw-super10" -MemoryStartupBytes 2GB -Path "F:\VM_FILES\fw-super10" -NewVHDPath "F:\VM_FILES\fw-super10\fw-super10.vhdx" -NewVHDSizeBytes 16GB -Generation 2 -SwitchName "HyperV-WAN"
 ```
 ### Create a VM named WinDev2311Eval from a premade VHD
-```
+```powershell
 New-VM -Name "WinDev2311Eval" -MemoryStartupBytes 8GB -Path "F:\VM_FILES\WinDev2311Eval" -VHDPath "F:\VM_FILES\WinDev2311Eval\WinDev2311Eval.vhdx" -Generation 2 -SwitchName "LAN-INTERNAL"
 ```
 
 ### Set the processor count for a a VM named "fw-super10"
-```
+```powershell
 Set-VMProcessor "fw-super10" -Count 2
 ```
 
 ### Add a network adapter named "LAN-INTERNAL" and connect it to a switch named "LAN-INTERNAL" for a VM named "fw-super10"
-```
+```powershell
 Add-VMNetworkAdapter -VMName "fw-super10" -Name "LAN-INTERNAL"
 Connect-VMNetworkAdapter -VMName "fw-super10" -Name "LAN-INTERNAL" -SwitchName "LAN-INTERNAL"
 ```
 
 ### Add a pfsense ISO to a VM named "fw-super10"
-```
+```powershell
 Add-VMDvdDrive -VMName "fw-super10" -Path "F:\ISO\pfsense.iso"
 ```
 
 ### Turn off secure boot for a VM named "fw-super10"
-```
+```powershell
 Set-VMFirmware -VMName "fw-super10" -DisableSecureBoot
 ```
