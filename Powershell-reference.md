@@ -130,7 +130,7 @@ Connect-VMNetworkAdapter -VMName "fw-super10" -Name "LAN-INTERNAL" -SwitchName "
 Add-VMDvdDrive -VMName "fw-super10" -Path "F:\ISO\pfsense.iso"
 ```
 
-### Turn off secure boot for a VM named "fw-super10"
+### Turn off secure boot for a VM named "ubuntu-22.04-base"
 ```powershell
 Set-VMFirmware -VMName "ubuntu-22.04-base" -EnableSecureBoot Off
 ```
