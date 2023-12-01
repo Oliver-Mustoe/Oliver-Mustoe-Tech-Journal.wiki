@@ -132,5 +132,5 @@ Add-VMDvdDrive -VMName "fw-super10" -Path "F:\ISO\pfsense.iso"
 
 ### Turn off secure boot for a VM named "fw-super10"
 ```powershell
-Set-VMFirmware -VMName "fw-super10" -DisableSecureBoot
+Set-VMFirmware -VMName "ubuntu-22.04-base" -EnableSecureBoot Off
 ```
