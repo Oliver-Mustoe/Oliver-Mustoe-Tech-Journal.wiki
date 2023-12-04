@@ -47,6 +47,9 @@ Below is a dropdown with chronological details about each week in SYS-350
 * Created and finished [[ Milestone 11 - HyperV ]]
 * * **NOTE:** The command to disable secure boot is `Set-VMFirmware -VMName "{VM_NAME}" -EnableSecureBoot Off`, idk why I put the other command but as soon as it is graded I will make a revision for this Milestone
 
+### :date: Week 13
+* Created and finished [[ Milestone 12 - HyperV - Linked Clones and Automation 1 ]]
+
 </details>
 
 
