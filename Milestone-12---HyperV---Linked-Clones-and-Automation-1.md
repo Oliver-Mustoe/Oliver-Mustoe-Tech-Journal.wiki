@@ -22,7 +22,7 @@ First I downloaded the needed ISO:
 (New-Object System.Net.WebClient).DownloadFile('http://192.168.7.241/isos/ubuntu-22.04-live-server-amd64.iso','F:\ISO\ubuntu-22.04-live-server-amd64.iso')
 ```
 
-Then I setup the Ubuntu VM:
+Then I setup a Ubuntu VM with the ISO:
 
 ``` powershell
 New-VM -Name "ubuntu-22.04-base" -MemoryStartupBytes 2GB -Path "F:\VM_FILES\ubuntu-22.04-base" -NewVHDPath "F:\VM_FILES\ubuntu-22.04-base\ubuntu-22.04-base.vhdx" -NewVHDSizeBytes 16GB -Generation 2 -SwitchName "LAN-INTERNAL"
