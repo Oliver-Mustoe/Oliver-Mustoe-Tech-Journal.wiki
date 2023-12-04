@@ -10,7 +10,7 @@ This page journals content related to SYS-350 milestone 12.
 
 -   [Cloning Rocky VM](#cloning-rocky-vm)
 
-# Ubuntu Base VM setup {#ubuntu-base-vm-setup}
+# Ubuntu Base VM setup 
 
 First I downloaded the needed ISO:
 
@@ -29,73 +29,73 @@ Set-VMFirmware -VMName "ubuntu-22.04-base" -EnableSecureBoot Off
 Start-VM "ubuntu-22.04-base"
 ```
 
-![](./sys350-m12/media/image1.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image1.png)
 
 I would select and fullscreen my Ubuntu VM, it automatically selected to install Ubuntu server after a time:
 
-![](./sys350-m12/media/image37.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image37.png)
 
 I would go through the Ubuntu server installation with the following settings (pressed the done or next button on each step after settings is appropriately):
 
 Selected English \> continued without updating:
 
-![](./sys350-m12/media/image27.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image27.png)
 
 English keyboard selected \> installed regular Ubuntu server:
 
-![](./sys350-m12/media/image30.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image30.png)
 
 Did not configure networking (it got a DHCP address after a time):
 
-![](./sys350-m12/media/image18.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image18.png)
 
 No Proxy address \> default mirrors \> used the entire disk:
 
-![](./sys350-m12/media/image22.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image22.png)
 
 Filesystem summary:
 
-![](./sys350-m12/media/image12.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image12.png)
 
 Confirmed the destructive action:
 
-![](./sys350-m12/media/image24.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image24.png)
 
 Entered the following profile information (password entered but is hidden):
 
-![](./sys350-m12/media/image21.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image21.png)
 
 Selected to install OpenSSH server:
 
-![](./sys350-m12/media/image29.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image29.png)
 
 Nothing else:
 
-![](./sys350-m12/media/image10.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image10.png)
 
 Then the installer started to install:
 
-![](./sys350-m12/media/image8.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image8.png)
 
 Full log:
 
-![](./sys350-m12/media/image20.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image20.png)
 
 After the installer went through, I selected to reboot now:
 
-![](./sys350-m12/media/image32.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image32.png)
 
 Then I pressed enter when prompted:
 
-![](./sys350-m12/media/image17.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image17.png)
 
 Then I was met with a login (was stuck for a second and needed to press Enter):
 
-![](./sys350-m12/media/image36.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image36.png)
 
 Then I logged in:
 
-![](./sys350-m12/media/image16.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image16.png)
 
 I would then use the following in the ubuntu-22.04-base VMs command line to download and run the installer script (would answer yes to any prompts and I ran the following as root):
 
@@ -106,7 +106,7 @@ sudo bash ./hyperv-ubuntu-sealer.sh
 
 (Also pressed Enter on this)
 
-![](./sys350-m12/media/image23.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image23.png)
 
 (Had to do this twice)
 
@@ -117,7 +117,7 @@ rm hyperv-ubuntu-sealer.sh
 shutdown now
 ```
 
-# Cloning Ubuntu VM {#cloning-ubuntu-vm}
+# Cloning Ubuntu VM 
 
 In Powershell on my Windows server I ran the following to snapshot my Ubuntu base VM:
 
@@ -156,13 +156,13 @@ As well I started it:
 Start-VM "sonofubuntu"
 ```
 
-![](./sys350-m12/media/image13.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image13.png)
 
 VM booted and working:
 
-![](./sys350-m12/media/image15.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image15.png)
 
-# Rocky Base VM Setup {#rocky-base-vm-setup}
+# Rocky Base VM Setup 
 
 I would create a new Rocky base VM:
 
@@ -178,47 +178,47 @@ Set-VMFirmware -VMName "rocky-8.6-base" -EnableSecureBoot Off
 Start-VM "rocky-8.6-base"
 ```
 
-![](./sys350-m12/media/image35.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image35.png)
 
 After selecting the VM and connecting to it \> selected English has the language:
 
-![](./sys350-m12/media/image19.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image19.png)
 
 Which greeted me with this:
 
-![](./sys350-m12/media/image28.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image28.png)
 
 In the "User Creation" section I created a user like the following then pressed "Done":
 
-![](./sys350-m12/media/image2.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image2.png)
 
 In the "Installation Destination" section I did nothing but enter the menu and press "Done":
 
-![](./sys350-m12/media/image11.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image11.png)
 
 Completed screen:
 
-![](./sys350-m12/media/image3.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image3.png)
 
 I would then press "Begin Installation" which would begin the installation:
 
-![](./sys350-m12/media/image9.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image9.png)
 
 Installation completed (did get stuck and I had to click in the installer to get it to wake up):
 
-![](./sys350-m12/media/image31.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image31.png)
 
 I then pressed the "Reboot System" button which rebooted the system:
 
-![](./sys350-m12/media/image25.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image25.png)
 
 Rocky base system rebooted:
 
-![](./sys350-m12/media/image14.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image14.png)
 
 I could then login as rangeuser \> and then use `nmtui`:
 
-![](./sys350-m12/media/image26.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image26.png)
 
 (**NOTE:** Originally I temporarily activated the interface \> sysprepped \> created a clone. At the realization the clone's networking wouldn't be activated I went back and activated the interface like the following \> sysprepped. I moved this step here, retook all of the screenshots (even the ones after the interface) as this is what was done the final time.)
 
@@ -226,17 +226,17 @@ I would then press "Edit a connection" \> selected eth0 with Enter \> scrolled d
 
 Before:
 
-![](./sys350-m12/media/image38.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image38.png)
 
 After:
 
-![](./sys350-m12/media/image7.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image7.png)
 
 I then pressed "Ok" \> "Back" \> finally "Quit" on the main `nmtui` menu.
 
 With this set I would receive a DHCP address:
 
-![](./sys350-m12/media/image6.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image6.png)
 
 I would then use the following command in my Rocky VM to sysprep my Rocky VM:
 
@@ -247,11 +247,11 @@ chmod +x rhel8sealer.sh
 ./rhel8sealer.sh
 ```
 
-![](./sys350-m12/media/image4.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image4.png)
 
 This would poweroff the VM:
 
-![](./sys350-m12/media/image33.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image33.png)
 
 I would then create a snapshot of the VM:
 
@@ -259,9 +259,9 @@ I would then create a snapshot of the VM:
 Checkpoint-VM -Name "rocky-8.6-base" -SnapshotName "Base"
 ```
 
-![](./sys350-m12/media/image5.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image5.png)
 
-# Cloning Rocky VM {#cloning-rocky-vm}
+# Cloning Rocky VM 
 
 I would create a clone of the Rocky base VM in the same way I did for the sonofubuntu VM:
 
@@ -283,4 +283,4 @@ Start-VM -Name "rockyclone01"
 
 Rockyclone01 VM started and its VHDX properties showing that its parent is the Rocky base VM:
 
-![](./sys350-m12/media/image34.png)
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image34.png)
