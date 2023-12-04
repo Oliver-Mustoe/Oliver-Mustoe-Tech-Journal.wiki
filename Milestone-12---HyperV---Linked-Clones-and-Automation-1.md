@@ -10,6 +10,10 @@ This page journals content related to SYS-350 milestone 12.
 
 -   [Cloning Rocky VM](#cloning-rocky-vm)
 
+-   [Reflection](#reflection)
+
+-   [Sources](#sources)
+
 # Ubuntu Base VM setup 
 
 First I downloaded the needed ISO:
@@ -284,3 +288,11 @@ Start-VM -Name "rockyclone01"
 Rockyclone01 VM started and its VHDX properties showing that its parent is the Rocky base VM:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-350/sys350-m12/media/image34.png)
+
+# Reflection
+Compared to adhoc pyvmomi, Hyper-V Powershell as SIGNIFICANTLY EASIER. I have been using Powershell since last lab with Hyper-V and it has been an incredibly well implemented. A particular external feature that improves the Powershell Hyper-V experience is the Microsoft documentation. The documentation gives great explanations of each flag with examples showing common usage which I could quickly adapt for my own needs. This puts it an arm and a leg over pyvmomi for me as I would find myself for pyvmomi having to scrounge for documentation about why x did y, while with Hyper-V Powershell I could easily do all of the operations I needed to!
+
+# Sources
+- https://learn.microsoft.com/en-us/powershell/module/hyper-v/checkpoint-vm?view=windowsserver2022-ps
+- https://learn.microsoft.com/en-us/powershell/module/hyper-v/new-vhd?view=windowsserver2022-ps
+- https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/Powershell-reference
