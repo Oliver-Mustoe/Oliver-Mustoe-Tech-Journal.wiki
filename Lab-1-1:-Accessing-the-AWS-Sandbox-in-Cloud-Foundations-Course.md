@@ -8,7 +8,7 @@ This page journals content related to SYS-360 lab 1-1.
 
     -   [Accessing the PEM SSH key](#accessing-the-pem-ssh-key)
 
-# Accessing AWS Sandbox {#accessing-aws-sandbox}
+# Accessing AWS Sandbox 
 
 First in "AWS Academy Cloud Foundations" I went to "Modules" and pressed the "Sandbox Environment" button (loaded the tools in a new browser window):
 
@@ -34,7 +34,7 @@ Then I clicked the "AWS" button in the upper right to open the AWS console:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/lab1-1/media/image4.png)
 
-# Creating an instance {#creating-an-instance}
+# Creating an instance 
 
 I used the search bar in the AWS console to search for and select "EC2":
 
@@ -62,7 +62,7 @@ In the EC2 "Instances" tab I could see my instance (could have got there with ei
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/lab1-1/media/image20.png)
 
-## Accessing the PEM SSH key {#accessing-the-pem-ssh-key}
+## Accessing the PEM SSH key 
 
 Back in the workbench I went to "Details" \> "AWS" \> "Show":
 
