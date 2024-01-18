@@ -54,11 +54,11 @@ In the launch instance screen I set the following settings:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/lab1-1/media/image12.png)
 
-And pressed the "Launch instance" button on the right hand side:
+And pressed the "Launch instance" button on the right hand side which afterwards gave the following message that my instance launched:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/lab1-1/media/image7.png)
 
-In the EC2 "Instances" tab I could see my instance (could have got there with either the search or left hand menu):
+In the EC2 "Instances" tab I could see my instance (could have got there with either the search bar or left hand menu):
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/lab1-1/media/image20.png)
 
@@ -68,11 +68,11 @@ Back in the workbench I went to "Details" \> "AWS" \> "Show":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/lab1-1/media/image10.png)
 
-After clicking "Show" I got the following:
+After clicking "Show" I got the following popup:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/lab1-1/media/image6.png)
 
-And I clicked "Download PEM":
+And I clicked "Download PEM", which downloaded my needed PEM file:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/lab1-1/media/image11.png)
 
@@ -80,7 +80,7 @@ In "Instances" I selected my created instance \> recorded the "Public IPv4 DNS":
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/lab1-1/media/image15.png)
 
-And then SSH'd into my created instance with the SSH key:
+And then SSH'd into my created instance with the SSH key (from the downloads folder!):
 
 ``` powershell
 ssh -i .\labuser.pem ec2-user@ec2-54-158-46-148.compute-1.amazonaws.com
