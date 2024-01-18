@@ -13,7 +13,8 @@ Below is a dropdown with chronological details about each week in SYS-360
 <summary></summary>   
 
 ### :date: Week 1
-* [[DefaultJournalPageGuide]]
+* Completed lab 1-1 and lab 1-2
+* Created a tech journal for [[ Lab 1-1: Accessing the AWS Sandbox in Cloud Foundations Course ]]
    
 </details>
 
