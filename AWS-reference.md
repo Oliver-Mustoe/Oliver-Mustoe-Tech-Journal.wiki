@@ -398,8 +398,7 @@ So for this case it would be following:
 
 - The name of your Security Group: launch-wizard-2
 
-- The identifier of the AMI (image) that you want to launch (did Amazon
-  > Linux): ami-0a3c3a20c09d6f377
+- The identifier of the AMI (image) that you want to launch (did Amazon Linux): ami-0a3c3a20c09d6f377
 
 And then the command would be:
 
@@ -465,7 +464,7 @@ First add the RDP port to the security group (3389):
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update1/media/image15.png)
 
-Then I got the password:
+I get the password:
 
 ```
 aws ec2 get-password-data --instance-id i-06f23a5954def369c --priv-launch-key .\Downloads\oliver_keypair01.pem
@@ -473,7 +472,7 @@ aws ec2 get-password-data --instance-id i-06f23a5954def369c --priv-launch-key .\
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update1/media/image10.png)
 
-Then I RDP'd in (username is Administrator):
+Then I could RDP'd in (username is Administrator):
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update1/media/image17.png)
 
