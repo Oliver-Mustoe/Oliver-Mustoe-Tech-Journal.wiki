@@ -22,6 +22,16 @@ Topic covered:
 
     -   [Terminating instance](#terminating-instance)
 
+- [aws-cli](#aws-cli)
+    
+    -   [Setting up AWS CLI](#setting-up-aws-cli)
+
+    -   [Creating and terminate an EC2 instance in the CLI](#creating-and-terminate-an-ec2-instance-in-the-cli)
+
+    -   [Searching instances](#searching-instances)
+
+    -   [Get the Windows password](#get-the-windows-password)
+
 # Accessing AWS Learner Lab 
 
 Went to my AWS Learner lab (selected the only lab accessible):
@@ -300,3 +310,212 @@ Confirmation screen \> pressed "Terminate":
 Instances terminated:
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/aws/media/image49.png)
+
+# aws-cli
+## Setting up AWS CLI
+
+First installed
+[https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
+
+Showing `aws --version`:
+
+![](./aws-update1/media/image3.png)
+
+Then I turned on my Learner Lab:
+
+![](./aws-update1/media/image14.png)
+
+I got my credential from pressing "AWS Details" \> "Show":
+
+![](./aws-update1/media/image8.png)
+
+Which revealed my AWS CLI credentials:
+
+![](./aws-update1/media/image18.png)
+
+Then I created my .aws directory with `aws configure` with nonsense
+answers to the prompts (HAS TO BE SOME VALUE):
+
+![](./aws-update1/media/image2.png)
+
+After I used `notepad` to access my credentials file (in
+powershell):  
+```
+
+notepad \$env:USERPROFILE\\aws\credentials
+
+```
+
+![](./aws-update1/media/image7.png)
+
+And then I used notepad to set my region correctly:
+
+```
+
+notepad \$env:USERPROFILE\\aws\config
+
+```
+
+```
+
+The region info:
+
+\[default\]
+
+region = us-east-1
+
+```
+
+![](./aws-update1/media/image6.png)
+
+Finally I checked that my connection was working correctly:
+
+```
+
+aws sts get-caller-identity
+
+```
+
+![](./aws-update1/media/image13.png)
+
+## Creating and terminate an EC2 instance in the CLI
+
+Before launching an instance I needed to determine the following:
+
+- The name of your Key Pair
+
+- The name of your Security Group
+
+- The identifier of the AMI (image) that you want to launch:
+
+I found my key pair in "EC2" \> "Key pairs":
+
+![](./aws-update1/media/image4.png)
+
+Then I go my security group from "EC2" \> "Security Groups":
+
+![](./aws-update1/media/image16.png)
+
+And finally found my AMI in the "EC2" \> "AMI Catalog":
+
+![](./aws-update1/media/image21.png)
+
+So for this case it would be following:
+
+- The name of your Key Pair: oliver_keypair01
+
+- The name of your Security Group: launch-wizard-2
+
+- The identifier of the AMI (image) that you want to launch (did Amazon
+  > Linux): ami-0a3c3a20c09d6f377
+
+And then the command would be:
+
+```
+
+aws ec2 run-instances --image-id ami-0a3c3a20c09d6f377 --count 1
+--instance-type t2.micro --key-name oliver_keypair01 --security-groups
+launch-wizard-2 --region us-east-1
+
+```
+
+![](./aws-update1/media/image11.png)
+
+Then used the following to find the DNS:
+
+```
+
+aws ec2 describe-instances --query
+Reservations\[\].Instances\[\].PublicDnsName\[\]
+
+```
+
+![](./aws-update1/media/image12.png)
+
+After I could SSH in:
+
+![](./aws-update1/media/image5.png)
+
+Then I terminated the instance:
+
+```
+
+aws ec2 describe-instances --query
+Reservations\[\].Instances\[\].InstanceId\[\]
+
+aws ec2 terminate-instances --instance-ids i-00994a0e301186bb6
+
+```
+
+![](./aws-update1/media/image19.png)
+
+## Searching instances
+
+Below is some helpful searches for specifying instance types in AWS.
+
+Get the instance IDs of all running instances:
+
+```
+
+aws ec2 describe-instances --filter
+"Name=instance-state-name,Values=running" --query
+Reservations\[\].Instances\[\].InstanceId\[\]
+
+```
+
+![](./aws-update1/media/image1.png)
+
+Get the instance-ids and public IP address of running instances:
+
+```
+
+aws ec2 describe-instances --filter
+"Name=instance-state-name,Values=running" --query
+'Reservations\[\].Instances\[\].{InstanceId:InstanceId,PublicDnsName:PublicDnsName}'
+
+```
+
+![](./aws-update1/media/image9.png)
+
+Get all running instances IDs and public dns name BUT only Windows
+systems:
+
+```
+
+aws ec2 describe-instances --filter
+"Name=instance-state-name,Values=running"
+"Name=platform-details,Values=Windows" --query
+'Reservations\[\].Instances\[\].{InstanceId:InstanceId,PublicDnsName:PublicDnsName}'
+
+```
+
+![](./aws-update1/media/image20.png)
+
+## Get the Windows password
+
+First add the RDP port to the security group (3389):
+
+![](./aws-update1/media/image15.png)
+
+Then I got the password:
+
+```
+
+aws ec2 get-password-data --instance-id i-06f23a5954def369c
+--priv-launch-key .\Downloads\oliver_keypair01.pem
+
+```
+
+![](./aws-update1/media/image10.png)
+
+Then I RDP'd in (username is Administrator):
+
+![](./aws-update1/media/image17.png)
+
+Sources:
+
+[https://docs.aws.amazon.com/cli/latest/reference/ec2/describe-instances.html](https://docs.aws.amazon.com/cli/latest/reference/ec2/describe-instances.html)
+
+[https://docs.aws.amazon.com/cli/latest/userguide/cli-usage-filter.html](https://docs.aws.amazon.com/cli/latest/userguide/cli-usage-filter.html)
+
+[https://www.learnaws.org/2023/08/31/query-multiple-fields-with-aws-cli/](https://www.learnaws.org/2023/08/31/query-multiple-fields-with-aws-cli/)
