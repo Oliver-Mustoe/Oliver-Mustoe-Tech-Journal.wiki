@@ -356,7 +356,6 @@ The region info:
 
 ```
 [default]
-
 region = us-east-1
 ```
 
