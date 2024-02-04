@@ -55,6 +55,9 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 <summary>Tool references</summary>
 <br>   
 
+## :bookmark_tabs: AWS
+* [[AWS reference]]
+
 ## :bookmark_tabs: VyOS
 * [[Vyos reference]]
 
