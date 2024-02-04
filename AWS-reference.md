@@ -341,9 +341,7 @@ answers to the prompts (HAS TO BE SOME VALUE):
 After I used `notepad` to access my credentials file (in
 powershell):  
 ```
-
-notepad \$env:USERPROFILE\\aws\credentials
-
+notepad $env:USERPROFILE\aws\credentials
 ```
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update1/media/image7.png)
@@ -351,19 +349,15 @@ notepad \$env:USERPROFILE\\aws\credentials
 And then I used notepad to set my region correctly:
 
 ```
-
-notepad \$env:USERPROFILE\\aws\config
-
-```
-
+notepad $env:USERPROFILE\aws\config
 ```
 
 The region info:
 
-\[default\]
+```
+[default]
 
 region = us-east-1
-
 ```
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update1/media/image6.png)
@@ -371,9 +365,7 @@ region = us-east-1
 Finally I checked that my connection was working correctly:
 
 ```
-
 aws sts get-caller-identity
-
 ```
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update1/media/image13.png)
@@ -412,11 +404,7 @@ So for this case it would be following:
 And then the command would be:
 
 ```
-
-aws ec2 run-instances --image-id ami-0a3c3a20c09d6f377 --count 1
---instance-type t2.micro --key-name oliver_keypair01 --security-groups
-launch-wizard-2 --region us-east-1
-
+aws ec2 run-instances --image-id ami-0a3c3a20c09d6f377 --count 1 --instance-type t2.micro --key-name oliver_keypair01 --security-groups launch-wizard-2 --region us-east-1
 ```
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update1/media/image11.png)
@@ -424,10 +412,7 @@ launch-wizard-2 --region us-east-1
 Then used the following to find the DNS:
 
 ```
-
-aws ec2 describe-instances --query
-Reservations\[\].Instances\[\].PublicDnsName\[\]
-
+aws ec2 describe-instances --query Reservations[].Instances[].PublicDnsName[]
 ```
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update1/media/image12.png)
@@ -439,12 +424,8 @@ After I could SSH in:
 Then I terminated the instance:
 
 ```
-
-aws ec2 describe-instances --query
-Reservations\[\].Instances\[\].InstanceId\[\]
-
+aws ec2 describe-instances --query Reservations[].Instances[].InstanceId[]
 aws ec2 terminate-instances --instance-ids i-00994a0e301186bb6
-
 ```
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update1/media/image19.png)
@@ -456,11 +437,7 @@ Below is some helpful searches for specifying instance types in AWS.
 Get the instance IDs of all running instances:
 
 ```
-
-aws ec2 describe-instances --filter
-"Name=instance-state-name,Values=running" --query
-Reservations\[\].Instances\[\].InstanceId\[\]
-
+aws ec2 describe-instances --filter "Name=instance-state-name,Values=running" --query Reservations[].Instances[].InstanceId[]
 ```
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update1/media/image1.png)
@@ -468,11 +445,7 @@ Reservations\[\].Instances\[\].InstanceId\[\]
 Get the instance-ids and public IP address of running instances:
 
 ```
-
-aws ec2 describe-instances --filter
-"Name=instance-state-name,Values=running" --query
-'Reservations\[\].Instances\[\].{InstanceId:InstanceId,PublicDnsName:PublicDnsName}'
-
+aws ec2 describe-instances --filter "Name=instance-state-name,Values=running" --query 'Reservations[].Instances[].{InstanceId:InstanceId,PublicDnsName:PublicDnsName}'
 ```
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update1/media/image9.png)
@@ -481,12 +454,7 @@ Get all running instances IDs and public dns name BUT only Windows
 systems:
 
 ```
-
-aws ec2 describe-instances --filter
-"Name=instance-state-name,Values=running"
-"Name=platform-details,Values=Windows" --query
-'Reservations\[\].Instances\[\].{InstanceId:InstanceId,PublicDnsName:PublicDnsName}'
-
+aws ec2 describe-instances --filter "Name=instance-state-name,Values=running" "Name=platform-details,Values=Windows" --query 'Reservations[].Instances[].{InstanceId:InstanceId,PublicDnsName:PublicDnsName}'
 ```
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update1/media/image20.png)
@@ -500,10 +468,7 @@ First add the RDP port to the security group (3389):
 Then I got the password:
 
 ```
-
-aws ec2 get-password-data --instance-id i-06f23a5954def369c
---priv-launch-key .\Downloads\oliver_keypair01.pem
-
+aws ec2 get-password-data --instance-id i-06f23a5954def369c --priv-launch-key .\Downloads\oliver_keypair01.pem
 ```
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update1/media/image10.png)
