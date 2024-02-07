@@ -341,7 +341,7 @@ answers to the prompts (HAS TO BE SOME VALUE):
 After I used `notepad` to access my credentials file (in
 powershell):  
 ```
-notepad $env:USERPROFILE\aws\credentials
+notepad $env:USERPROFILE\.aws\credentials
 ```
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update1/media/image7.png)
@@ -349,7 +349,7 @@ notepad $env:USERPROFILE\aws\credentials
 And then I used notepad to set my region correctly:
 
 ```
-notepad $env:USERPROFILE\aws\config
+notepad $env:USERPROFILE\.aws\config
 ```
 
 The region info:
