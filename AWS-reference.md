@@ -32,6 +32,33 @@ Topic covered:
 
     -   [Get the Windows password](#get-the-windows-password)
 
+-   [Amazon S3](#amazon-s3)
+
+    -   [Creating a bucket](#creating-a-bucket)
+
+      -   [Upload a file into an S3 bucket](#upload-a-file-into-an-s3-bucket)
+
+      -   [Using aws-cli for S3 client keys](#using-aws-cli-for-s3-client-keys)
+
+    -   [Managing Key Management Service](#managing-key-management-service)
+
+-   [EBS](#ebs)
+
+    -   [Creating new EBS Volume](#creating-new-ebs-volume)
+
+    -   [Attaching volume to EC2 instance](#attaching-volume-to-ec2-instance)
+
+    -   [Make a filesystem on a EBS Volume from a Linux instance](#make-a-filesystem-on-a-ebs-volume-from-a-linux-instance)
+
+    -   [EBS Snapshots](#ebs-snapshots)
+
+        -   [Creating a snapshot](#creating-a-snapshot)
+
+        -   [Creating Volume from snapshot](#creating-volume-from-snapshot)
+
+-   [Connect to instance with Amazon EC2 connect](#connect-to-instance-with-amazon-ec2-connect)
+
+
 # Accessing AWS Learner Lab 
 
 Went to my AWS Learner lab (selected the only lab accessible):
@@ -482,3 +509,259 @@ Sources:
 [https://docs.aws.amazon.com/cli/latest/userguide/cli-usage-filter.html](https://docs.aws.amazon.com/cli/latest/userguide/cli-usage-filter.html)
 
 [https://www.learnaws.org/2023/08/31/query-multiple-fields-with-aws-cli/](https://www.learnaws.org/2023/08/31/query-multiple-fields-with-aws-cli/)
+
+# Amazon S3
+
+## Creating a bucket
+
+Opened up my management console, then navigated to S3:
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image8.png)
+
+Then I clicked "Create bucket"
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image53.png)
+
+Used the following settings (only changed the name):
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image2.png)
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image1.png)
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image38.png)
+
+Then I pressed "Create bucket":
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image27.png)
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image34.png)
+
+### Upload a file into an S3 bucket
+
+From the sidebar I navigated to buckets:
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image13.png)
+
+I then selected my bucket "om-s3-encrypt":
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image46.png)
+
+Then I selected "Upload"
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image6.png)
+
+I then pressed "Add files" and selected my file (make sure the file has some content, I didnt add any first time and had to reupload my file):
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image10.png)
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image5.png)
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image44.png)
+
+Looking in the Bucket:
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image33.png)
+
+Could have also why uploading go "Properties" \> "Server-side encryption" \> "Specify an encryption key":
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image29.png)
+
+Or I could have done it with SSE-KMS with my own key:
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image52.png)
+
+### Using aws-cli for S3 client keys
+
+Created a client key with:
+```         
+.\openssl.exe enc -aes-128-cbc -k secret -P > ~/om-client-key.key
+```
+
+Copy a file to S3:
+```         
+aws s3 cp /opt/docs/lab.txt s3://om-s3-encrypt
+```
+
+But I needed to encrypt it with my client key, so I added the "--sse-c" flags:
+```         
+aws s3 cp --sse-c --sse-c-key {{ KEY_SECTION_FROM_OPENNSL_KEY_FILE }} .\testf1.txt s3://om-s3-encrypt
+```
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image36.png)
+
+And then I could download my file:
+```  
+aws s3 cp --sse-c --sse-c-key {{ KEY_SECTION_FROM_OPENNSL_KEY_FILE }} s3://om-s3-encrypt/testf1.txt .       
+```
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image3.png)
+
+## Managing Key Management Service
+
+First I navigated to Key Management Service:
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image16.png)
+
+Then I pressed "Create a key":
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image23.png)
+
+In step 1, setup Symmetric key type:
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image51.png)
+
+Step 2: Setup a label for my key:
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image17.png)
+
+Step 3: Because of using learner lab I needed to add "vocareum" and "vocstartsoft" admin permissions:
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image4.png)
+
+Step 4: Same things needed for key usage permissions:
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image31.png)
+
+Step 5: I pressed "Finish":
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image18.png)
+
+Completed key:
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image42.png)
+
+# EBS
+
+## Creating new EBS Volume
+
+Opened management console and navigated to EC2:\
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image9.png)
+
+Then navigated to the Elastic Block Store \> Volumes:
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image21.png)
+
+Then I pressed "Create volume":
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image19.png)
+
+And set the following specifications:
+
+-   Volume Type: General Purpose SSD (gp2)
+
+-   Size (GiB): 1
+
+-   Availability Zone: us-east-1a
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image26.png)
+
+I also added a (pressed "Add tag")...
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image41.png)
+
+…With a Key of "Name" and a Value of "My Volume":
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image32.png)
+
+Finally pressed "Create volume":
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image12.png)
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image11.png)
+
+(Eventually moved into state "Available")
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image15.png)
+
+## Attaching volume to EC2 instance
+
+I selected my volume "My Volume" (clicked the checkbox to the right) \> "Actions" dropdown in the upper right \> selected "Attach volume":
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image25.png)
+
+In the instance dropdown (under "Instance") I selected my instance:
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image24.png)
+
+And then I pressed "Attach volume":
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image30.png)
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image48.png)
+
+In my EC2 instance page, I could select my instance (in this case "Lab") with the checkbox \> "Storage" tab and you could see my EBS volume (which is highlighted below):
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image22.png)
+
+(**NOTE:** check the "Volume ID" to see if your EBS volume attached, I had to press the refresh button, next to "Connect", once to get mine to show up)
+
+## Make a filesystem on a EBS Volume from a Linux instance
+
+**NOTE:** EBS Volumes device name is assumed to be "/dev/sdf" (gets renamed to "/dev/xvdf" internally on Linux), change as need be in commands below
+
+Following commands will create a filesystem, create a directory for mounting, mount the EBS Volume, and add a line to /etc/fstab so that the volume mounts on boot:
+
+```         
+sudo mkfs -t ext3 /dev/sdf
+sudo mkdir /mnt/data-store
+sudo mkdir /mnt/data-store
+echo "/dev/sdf   /mnt/data-store ext3 defaults,noatime 1 2" | sudo tee -a /etc/fstab
+```
+
+(**NOTE:** In Linux is seems you can either mount what Amazon gives you (eg "/dev/sdf") or what you can see in the system by using a tool like `lsblk` (eg "/dev/xvdf") and they will both be the same device. Useful!)
+
+## EBS Snapshots
+
+### Creating a snapshot
+
+In the the EBS Volumes screen in EC2:
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image35.png)
+
+Selected "My Volume" \> "Actions" dropdown \> "Create snapshot":
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image50.png)
+
+In the "Create snapshot" screen I added a tag (like how I did when I created an EBS Volume) like the following:\
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image47.png)
+
+Then pressed "Create snapshot":
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image45.png)
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image7.png)
+
+After a time and pressed the refresh button next to the "Recycle Bin" button:
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image20.png)
+
+### Creating Volume from snapshot
+
+In the EBS Snapshots section of EC2, I selected "My Snapshot" \> "Actions" menu \> "Create volume from snapshot":
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image14.png)
+
+Default options except I gave it a tag of Key "Name" and Value "Restored Volume":
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image43.png)
+
+Then pressed "Create volume":
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image28.png)
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image40.png)
+
+# Connect to instance with Amazon EC2 connect
+
+In EC2, select instance \> press "Connect":
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image49.png)
+
+Use EC2 Instance connect, then press "Connect":
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image39.png)
+
+Then you get connected to your instance:
+
+![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image37.png)
+
