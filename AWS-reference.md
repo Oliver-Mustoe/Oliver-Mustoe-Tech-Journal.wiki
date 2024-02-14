@@ -40,7 +40,8 @@ Topic covered:
 
       -   [Using aws-cli for S3 client keys](#using-aws-cli-for-s3-client-keys)
 
-    -   [Managing Key Management Service](#managing-key-management-service)
+-   [KMS](#kms)
+    -   [Creating a KMS key](#creating-a-kms-key)
 
 -   [EBS](#ebs)
 
@@ -596,7 +597,8 @@ aws s3 cp --sse-c --sse-c-key {{ KEY_SECTION_FROM_OPENNSL_KEY_FILE }} s3://om-s3
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SYS-360/aws-update2/media/image3.png)
 
-## Managing Key Management Service
+# KMS
+## Creating a KMS key
 
 First I navigated to Key Management Service:
 
