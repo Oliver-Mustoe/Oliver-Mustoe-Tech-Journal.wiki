@@ -61,6 +61,7 @@ This is a wiki containing tech journals with the purpose of reusing the informat
 ## :bookmark_tabs: VyOS
 * [[Vyos reference]]
 * https://docs.vyos.io/en/latest/quick-start.html#firewall
+* https://docs.vyos.io/en/latest/configuration/firewall/ipv4.html
 
 ## :bookmark_tabs: HAProxy and Keepalived
 * [[HAProxy and Keepalived reference]]
