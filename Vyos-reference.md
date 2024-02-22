@@ -1,6 +1,6 @@
 # Vyos reference
 
-This page contains configurations/tips on working with the VyOS.
+This page contains configurations/tips on working with the **VyOS 1.4**.
 
 **Table of contents**
 
