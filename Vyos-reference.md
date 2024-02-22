@@ -87,7 +87,7 @@ save
 ```
 configure
 set nat source rule 10 description "{DESCRIPTION}"
-set nat source rule 10 outbound-interface name eth{NUMBER}
+set nat source rule 10 outbound-interface eth{NUMBER}
 set nat source rule 10 source address {IP_ADDRESS}/{NETMASK}
 set nat source rule 10 translation address masquerade
 commit
