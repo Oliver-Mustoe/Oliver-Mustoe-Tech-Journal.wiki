@@ -1,4 +1,4 @@
-Old notes page - may go back to one day :)
+[Old notes page](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/wiki/NixOS-Adventures) - may go back to one day :)
 
 # Helpful commands
 
