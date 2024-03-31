@@ -104,7 +104,7 @@ Below is curated technical journals that cover tools related to password guessin
 </details>
 
 * [[ReferenceTests]]
-* [[NixOS Adventures]]
+* [[NixOS Reference]]
 * [[SYS255 Notes]]
 * [[Sources for Network Rebuild (Practical Assessment 2)]]
 * [[Tips & Tricks]]
