@@ -13,7 +13,14 @@ sudo nixos-rebuild
 sudo nixos-rebuild switch -I nixos-config=path/to/file
 ```
 
-### Clean nix store
+### Building
+#### Changing bootloader
+If changing bootloader, make sure to run the following before triggering a rebuild:
+```bash
+export NIXOS_INSTALL_BOOTLOADER=1
+```
+
+## Clean nix store
 ```bash
 nix-store --gc
 ```
