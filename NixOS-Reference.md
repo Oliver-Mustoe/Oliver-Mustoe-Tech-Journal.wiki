@@ -25,6 +25,12 @@ export NIXOS_INSTALL_BOOTLOADER=1
 nix-store --gc
 ```
 
+## Troubleshooting
+After changing the systems hostname, if a chromium reports some type of error of the "process being in use by another computer" (chromium did this after changing the hostname of my NixOS box) then all you have to do it delete the `SingletonLock` file in `~/.config/chromium`:
+```bash
+rm ~/.confg/chromium/SingletonLock
+```
+
 # Sources
 - https://nixos.wiki/wiki/Storage_optimization
 - https://nixos.wiki/wiki/Nixos-rebuild
