@@ -32,8 +32,10 @@ rm ~/.confg/chromium/SingletonLock
 ```
 
 # Good references
+## General references
 - https://nixos.wiki/wiki/Flakes - Introduction to flakes
 - https://nixos-and-flakes.thiscute.world/preface - Good guide to using flakes and home-manager
+- https://nixos.wiki/wiki/Nvidia - Nvidia go burr
 
 # Sources
 - https://nixos.wiki/wiki/Storage_optimization
