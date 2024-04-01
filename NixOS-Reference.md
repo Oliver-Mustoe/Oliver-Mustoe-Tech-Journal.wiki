@@ -31,6 +31,10 @@ After changing the systems hostname, if a chromium reports some type of error of
 rm ~/.confg/chromium/SingletonLock
 ```
 
+# Good references
+- https://nixos.wiki/wiki/Flakes - Introduction to flakes
+- https://nixos-and-flakes.thiscute.world/preface - Good guide to using flakes and home-manager
+
 # Sources
 - https://nixos.wiki/wiki/Storage_optimization
 - https://nixos.wiki/wiki/Nixos-rebuild
