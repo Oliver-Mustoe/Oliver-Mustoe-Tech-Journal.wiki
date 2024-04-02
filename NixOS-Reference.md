@@ -31,6 +31,8 @@ After changing the systems hostname, if a chromium reports some type of error of
 rm ~/.confg/chromium/SingletonLock
 ```
 
+If a flake.nix is in a github repo, and you try to run it but it says a file is not found, it means the file must be tracked by Git before you can use it :) https://github.com/NixOS/nix/issues/6642 
+
 # Good references
 ## General references
 - https://nixos.wiki/wiki/Flakes - Introduction to flakes
