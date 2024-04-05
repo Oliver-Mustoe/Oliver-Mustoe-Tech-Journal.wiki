@@ -57,6 +57,10 @@ If your getting errors with bootloader switches, troubleshoot the following:
 ## As a server
 - https://leanpub.com/nixos-in-production - production go burr
 
+## GNOME tweakin
+- https://determinate.systems/posts/declarative-gnome-configuration-with-nixos/
+- https://gitlab.com/engmark/root/-/blob/master/configuration.nix
+
 # Sources
 - https://nixos.wiki/wiki/Storage_optimization
 - https://nixos.wiki/wiki/Nixos-rebuild
