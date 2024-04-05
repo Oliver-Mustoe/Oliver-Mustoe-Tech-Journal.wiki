@@ -221,6 +221,8 @@ ssh -i Oliver-Lab_6-1_AWS_Prep.pem ec2-user@ec2-52-203-176-238.compute-1.amazona
 
 ![](https://github.com/Oliver-Mustoe/Oliver-Mustoe-Tech-Journal/blob/main/tech_journal_backups/SEC-440/aws/media/image57.png)
 
+**NOTE:** I could have included the `-A` flag to forward my SSH agent if SSH'ing across multiple boxes!
+
 ### Example - setting up HTTPd on Amazon Linux 
 
 I installed httpd and created a basic html page on the EC2 instance:
