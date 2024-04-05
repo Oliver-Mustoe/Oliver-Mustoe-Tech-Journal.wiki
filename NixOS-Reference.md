@@ -13,6 +13,11 @@ sudo nixos-rebuild
 sudo nixos-rebuild switch -I nixos-config=path/to/file
 ```
 
+### Use a flake in a non-standard directory
+```bash
+sudo nixos-rebuild switch --flake ./nixos-config/
+```
+
 ### Building
 #### Changing bootloader
 If changing bootloader, make sure to run the following before triggering a rebuild:
@@ -26,18 +31,31 @@ nix-store --gc
 ```
 
 ## Troubleshooting
+#### Chromium
 After changing the systems hostname, if a chromium reports some type of error of the "process being in use by another computer" (chromium did this after changing the hostname of my NixOS box) then all you have to do it delete the `SingletonLock` file in `~/.config/chromium`:
 ```bash
 rm ~/.confg/chromium/SingletonLock
 ```
 
-If a flake.nix is in a github repo, and you try to run it but it says a file is not found, it means the file must be tracked by Git before you can use it :) https://github.com/NixOS/nix/issues/6642 
+#### Flake issues with not finding things
+If a flake.nix is in a github repo, and you try to run it but it says a file is not found, it means the file must be tracked by Git before you can use it :) https://github.com/NixOS/nix/issues/6642.
+
+#### Bootloader baffoonery
+If your getting errors with bootloader switches, troubleshoot the following:
+1. Ensure that you have a compatible firmware (GRUB needs UEFI, and systemd-boot is needed for BIOS BuT can run on UEFI)
+2. As per [“could not find any previously installed systemd-boot”](https://discourse.nixos.org/t/could-not-find-any-previously-installed-systemd-boot/15627), remount the /boot drive (check /boot with `lsblk`)
 
 # Good references
 ## General references
 - https://nixos.wiki/wiki/Flakes - Introduction to flakes
 - https://nixos-and-flakes.thiscute.world/preface - Good guide to using flakes and home-manager
 - https://nixos.wiki/wiki/Nvidia - Nvidia go burr
+
+## Nix language references
+- https://learnxinyminutes.com/docs/nix/
+
+## As a server
+- https://leanpub.com/nixos-in-production - production go burr
 
 # Sources
 - https://nixos.wiki/wiki/Storage_optimization
