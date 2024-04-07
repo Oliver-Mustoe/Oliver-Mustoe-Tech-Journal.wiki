@@ -79,3 +79,5 @@ Below are journal pages for technical assignments ordered first to last in order
 * [[ Milestone 8 - OpenStack Deploy ]]
 * [[ Milestone 9 - OpenStack Tutorials ]]
 * [[ Milestone 10 - OpenStack and Windows ]]
+* [[ Milestone 11 - HyperV ]]
+* [[ Milestone 12 - HyperV - Linked Clones and Automation 1 ]]
