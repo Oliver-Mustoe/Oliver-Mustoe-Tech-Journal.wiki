@@ -46,28 +46,29 @@ If your getting errors with bootloader switches, troubleshoot the following:
 2. As per [“could not find any previously installed systemd-boot”](https://discourse.nixos.org/t/could-not-find-any-previously-installed-systemd-boot/15627), remount the /boot drive (check /boot with `lsblk`)
 
 # Good references
-## General references
+## General references - references that are for using NixOS or Nix in general
+- https://nix.dev/ - Good general guide for nix activities (especially with nix-shell!)
 - https://nixos.wiki/wiki/Flakes - Introduction to flakes
 - https://nixos-and-flakes.thiscute.world/preface - Good guide to using flakes and home-manager
 - https://nixos.wiki/wiki/Nvidia - Nvidia go burr
 - https://ryantm.github.io/nixpkgs/#preface - nixpkgs deep dive
 
-## Nix language references
+## Nix language references - specifically only about Nix as a functional programming language
 - https://learnxinyminutes.com/docs/nix/
 
-## As a server
+## As a server - How to use NixOS as a server
 - https://leanpub.com/nixos-in-production - production go burr
 
-## GNOME tweakin
+## GNOME tweakin - Purely for configuring GNOME as your DM
 - https://determinate.systems/posts/declarative-gnome-configuration-with-nixos/
 - https://gitlab.com/engmark/root/-/blob/master/configuration.nix
 
-## Searches
-- https://search.nixos.org/packages
-- https://noogle.dev/
-- https://home-manager-options.extranix.com/
-- https://www.nixhub.io/
+## Searches - Websites that allow you to search various Nix or NixOS items
+- https://search.nixos.org/packages - Nixos packages and options
+- https://noogle.dev/ - Nix options
+- https://home-manager-options.extranix.com/ - Home manager options
+- https://www.nixhub.io/ - Packages on NixOS (really granular with with different package versions and the github releases they came in!)
 
-# Sources
+# Sources used for my made docs
 - https://nixos.wiki/wiki/Storage_optimization
 - https://nixos.wiki/wiki/Nixos-rebuild
