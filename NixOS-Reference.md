@@ -50,6 +50,7 @@ If your getting errors with bootloader switches, troubleshoot the following:
 - https://nixos.wiki/wiki/Flakes - Introduction to flakes
 - https://nixos-and-flakes.thiscute.world/preface - Good guide to using flakes and home-manager
 - https://nixos.wiki/wiki/Nvidia - Nvidia go burr
+- https://ryantm.github.io/nixpkgs/#preface - nixpkgs deep dive
 
 ## Nix language references
 - https://learnxinyminutes.com/docs/nix/
@@ -65,6 +66,8 @@ If your getting errors with bootloader switches, troubleshoot the following:
 - https://search.nixos.org/packages
 - https://noogle.dev/
 - https://home-manager-options.extranix.com/
+
+## 
 
 # Sources
 - https://nixos.wiki/wiki/Storage_optimization
