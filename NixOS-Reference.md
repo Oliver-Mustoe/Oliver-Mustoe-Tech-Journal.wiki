@@ -61,6 +61,11 @@ If your getting errors with bootloader switches, troubleshoot the following:
 - https://determinate.systems/posts/declarative-gnome-configuration-with-nixos/
 - https://gitlab.com/engmark/root/-/blob/master/configuration.nix
 
+## Searches
+- https://search.nixos.org/packages
+- https://noogle.dev/
+- https://home-manager-options.extranix.com/
+
 # Sources
 - https://nixos.wiki/wiki/Storage_optimization
 - https://nixos.wiki/wiki/Nixos-rebuild
