@@ -66,8 +66,7 @@ If your getting errors with bootloader switches, troubleshoot the following:
 - https://search.nixos.org/packages
 - https://noogle.dev/
 - https://home-manager-options.extranix.com/
-
-## 
+- https://www.nixhub.io/
 
 # Sources
 - https://nixos.wiki/wiki/Storage_optimization
