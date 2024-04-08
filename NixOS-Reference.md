@@ -52,6 +52,7 @@ If your getting errors with bootloader switches, troubleshoot the following:
 - https://nixos-and-flakes.thiscute.world/preface - Good guide to using flakes and home-manager
 - https://nixos.wiki/wiki/Nvidia - Nvidia go burr
 - https://ryantm.github.io/nixpkgs/#preface - nixpkgs deep dive
+- https://nixos.org/manual/nixos/stable/#ch-development - modify and extend nixos
 
 ### Nix language references - specifically only about Nix as a functional programming language
 - https://learnxinyminutes.com/docs/nix/
