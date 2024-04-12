@@ -70,6 +70,13 @@ If your getting errors with bootloader switches, troubleshoot the following:
 - https://home-manager-options.extranix.com/ - Home manager options
 - https://www.nixhub.io/ - Packages on NixOS (really granular with with different package versions and the github releases they came in!)
 
+# Reading list
+Below is what I am currently planning on reading regarding Nix/NixOS
+
+1. https://nixos.org/guides/nix-pills/ - An older introduction into the Nix, want to get a solid base in Nix and then jump more into NixOS details
+1. https://nixos-and-flakes.thiscute.world/preface - Have repeadetly read the beginning of this, but I want to make a concentrated effort to get through the whole thing at least once
+1. https://nixos.org/manual/nixos/stable/#ch-development - Have read some of this but I want to like fully read it with the knowledge of Nix and see if I can start almost porting system admin stacks (like ELK) to NixOS easily in a module. I may put something before this as I go.
+
 # Sources used for my made docs
 - https://nixos.wiki/wiki/Storage_optimization
 - https://nixos.wiki/wiki/Nixos-rebuild
