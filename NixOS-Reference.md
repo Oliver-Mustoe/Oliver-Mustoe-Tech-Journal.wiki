@@ -45,6 +45,9 @@ If your getting errors with bootloader switches, troubleshoot the following:
 1. Ensure that you have a compatible firmware (GRUB needs UEFI, and systemd-boot is needed for BIOS BuT can run on UEFI)
 2. As per [“could not find any previously installed systemd-boot”](https://discourse.nixos.org/t/could-not-find-any-previously-installed-systemd-boot/15627), remount the /boot drive (check /boot with `lsblk`)
 
+##### WireGuard wackiness
+If trying to use WireGuard without using it in the Nix way, make sure that your firewall actually lets it thru as WireGuard seemingly cant access it :).
+
 # Good references
 ### General references - references that are for using NixOS or Nix in general
 - https://nix.dev/ - Good general guide for nix activities (especially with nix-shell!)
