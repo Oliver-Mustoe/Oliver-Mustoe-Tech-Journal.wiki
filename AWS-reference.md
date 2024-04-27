@@ -1,4 +1,6 @@
-This page contains resources pertaining to working with AWS. **NOTE** most of this content was recorded in the context to a lab - so if some information loops around on itself that is why.
+This page contains resources pertaining to working with AWS. **NOTE** most of this content was recorded in the context to a lab - so if some information loops around on itself.
+
+**NOTE: LOT OF UNSORTED STUFF IN MISC - WOULD RECOMMEND USING CTRL+F TO FIND THE CONTENT YOU WANT FOR THE MOMENT**
 
 Topic covered:
 
