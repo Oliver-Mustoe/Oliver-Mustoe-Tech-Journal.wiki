@@ -73,9 +73,24 @@ If changing bootloader, make sure to run the following before triggering a rebui
 export NIXOS_INSTALL_BOOTLOADER=1
 ```
 
-### Clean nix store
+### Clean nix system
+#### Clean nix store
 ```bash
 nix-store --gc
+```
+#### Optimize nix store
+Causes some repeat files to be made into one, can reclaim A LOT of space
+```bash
+sudo nix store optimise
+```
+
+#### Clean out old profiles
+**NOTE:** Does require a `nix-store --gc` after to clean out the profiles!
+```bash
+# List generation
+nix profile history --profile /nix/var/nix/profiles/system
+# Delete generations older than 14 days
+sudo nix profile wipe-history --profile /nix/var/nix/profiles/system --older-than 14d
 ```
 
 ### Troubleshooting
