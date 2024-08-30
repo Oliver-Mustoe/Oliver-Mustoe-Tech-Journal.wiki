@@ -81,7 +81,7 @@ nix-store --gc
 #### Optimize nix store
 Causes some repeat files to be made into one, can reclaim A LOT of space
 ```bash
-sudo nix store optimise
+sudo nix store optimise --extra-experimental-features nix-command
 ```
 
 #### Clean out old profiles
