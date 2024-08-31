@@ -49,7 +49,27 @@ Finally, you get your package at the Nix store path.
 ```
 
 # Helpful commands
+## TO MOVE TO SECRET PROJECT NS
+### How to find all of the packages inside a Nixpkgs commit - in JSON format
 
+**NOTE: Working with a commit in this case but really can do it with any Nixpkgs tar!!!**  
+Can get a commit from here [https://status.nixos.org/](https://status.nixos.org/) for example, really any commit works.
+
+Download the tar of the commit by putting it into the format `https://github.com/NixOS/nixpkgs/archive/<COMMIT_HASH>.tar.gz` like `https://github.com/NixOS/nixpkgs/archive/6e99f2a27d600612004fbd2c3282d614bfee6421.tar.gz`
+
+Then run `nix-env -f "https://github.com/NixOS/nixpkgs/archive/<COMMIT_HASH>.tar.gz" -qaP --json --meta '*' > <OUTPUT_LOCATION>` (you can put the output anywhere, recommend outputting somewhere though as it takes a second)
+
+With that you have a JSON formatted output with all relevant information for sea
+
+#### Flag explanations for `nix-env`
+
+From [https://nix.dev/manual/nix/2.18/command-ref/nix-env/query](https://nix.dev/manual/nix/2.18/command-ref/nix-env/query) 
+
+- `-f` - Specifies a path (can be a local path or a remote one like github, can point to a tar or a folder)  
+- `-q`- Display information about packages  
+- `-a` - Work with derivations in the active Nix expression (so the stuff in the â€œâ€)  
+- `--json` - Output in JSON  
+- `--meta` - Output full meta information about the package
 ### Build, activate, and set new configuration to boot default
 #### Using the default /etc/nixos/configuration.nix
 ```bash
