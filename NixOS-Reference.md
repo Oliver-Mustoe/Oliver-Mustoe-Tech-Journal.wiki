@@ -41,6 +41,11 @@ sudo nixos-rebuild switch --flake ./nixos-config/
 nix flake metadata
 ```
 
+#### Update a specific input in your lock file (check with metadata command above what you want to update!
+```bash
+nix flake lock --update-input nixos-cosmic
+```
+
 #### Building
 ##### Changing bootloader
 If changing bootloader, make sure to run the following before triggering a rebuild:
