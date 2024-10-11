@@ -74,6 +74,17 @@ sudo nix profile wipe-history --profile /nix/var/nix/profiles/system --older-tha
 ```
 
 ### Troubleshooting
+#### Log out/Restart
+The oldie but goodie is to log out and log back in. I have found that particularly when I am upgrading packages a log out and log back in is needed for the use of the new versions. Restart is the best option for a big upgrade like changing DE's.
+
+#### Changing Desktop Environment
+When changing Desktop Environment (DE), I would recommend using `boot` instead of `switch`, and then restarting. This makes it so your current DE can build and setup your next DE, but wont crap itself while trying to.
+
+For example:
+```bash
+sudo nixos-rebuild boot --flake ./nixos-config/
+```
+
 ##### Chromium
 After changing the systems hostname, if a chromium reports some type of error of the "process being in use by another computer" (chromium did this after changing the hostname of my NixOS box) then all you have to do it delete the `SingletonLock` file in `~/.config/chromium`:
 ```bash
