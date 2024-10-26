@@ -17,7 +17,7 @@ From [https://nix.dev/manual/nix/2.18/command-ref/nix-env/query](https://nix.dev
 
 - `-f` - Specifies a path (can be a local path or a remote one like github, can point to a tar or a folder)  
 - `-q`- Display information about packages  
-- `-a` - Work with derivations in the active Nix expression (so the stuff in the â€œâ€)  
+- `-a` - Work with derivations in the active Nix expression
 - `--json` - Output in JSON  
 - `--meta` - Output full meta information about the package
 ### Build, activate, and set new configuration to boot default
