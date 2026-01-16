@@ -45,7 +45,7 @@ nix flake metadata
 nix flake lock --update-input nixos-cosmic
 ```
 
-#### Building
+# Building
 ##### Changing bootloader
 If changing bootloader, make sure to run the following before triggering a rebuild:
 ```bash
@@ -72,7 +72,7 @@ nix profile history --profile /nix/var/nix/profiles/system
 sudo nix profile wipe-history --profile /nix/var/nix/profiles/system --older-than 14d
 ```
 
-### Troubleshooting
+# Troubleshooting
 #### Log out/Restart
 The oldie but goodie is to log out and log back in. I have found that particularly when I am upgrading packages a log out and log back in is needed for the use of the new versions. Restart is the best option for a big upgrade like changing DE's.
 
