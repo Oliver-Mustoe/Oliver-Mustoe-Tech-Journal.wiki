@@ -1,5 +1,4 @@
 # Helpful commands
-## TO MOVE TO SECRET PROJECT NS
 ### How to find all of the packages inside a Nixpkgs commit - in JSON format
 
 **NOTE: Working with a commit in this case but really can do it with any Nixpkgs tar!!!**  
@@ -9,7 +8,7 @@ Download the tar of the commit by putting it into the format `https://github.com
 
 Then run `nix-env -f "https://github.com/NixOS/nixpkgs/archive/<COMMIT_HASH>.tar.gz" -qaP --json --meta '*' > <OUTPUT_LOCATION>` (you can put the output anywhere, recommend outputting somewhere though as it takes a second)
 
-With that you have a JSON formatted output with all relevant information for sea
+With that you have a JSON formatted output with all relevant information for searching
 
 #### Flag explanations for `nix-env`
 
@@ -101,6 +100,12 @@ If your getting errors with bootloader switches, troubleshoot the following:
 
 ##### WireGuard wackiness
 If trying to use WireGuard without using it in the Nix way, make sure that your firewall actually lets it thru as WireGuard seemingly cant access it :).
+
+##### Keeping laptop from suspending
+To keep a laptop from suspending with nix (for example when you close the top) add the following to your config:
+```nix
+systemd.sleep.extraConfig = "AllowSuspend=no\nAllowHibernation=no";
+```
 
 # Good references
 ### General references - references that are for using NixOS or Nix in general
