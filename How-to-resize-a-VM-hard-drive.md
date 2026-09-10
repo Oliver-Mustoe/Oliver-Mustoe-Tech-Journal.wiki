@@ -36,3 +36,8 @@ For a quick and easy version, to add all of the available space to an lvm partit
 ```bash
 sudo lvextend -r -l +100%FREE /dev/mapper/ubuntu--vg-ubuntu--lv
 ```
+
+***
+
+Incase you run into the disk not wanting to resize after adding it to cfdisk
+<img width="680" height="549" alt="image" src="https://github.com/user-attachments/assets/4fd98066-72ef-42ef-bff8-dada6e20342d" />
