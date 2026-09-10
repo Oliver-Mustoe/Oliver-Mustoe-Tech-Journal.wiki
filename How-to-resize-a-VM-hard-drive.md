@@ -29,3 +29,10 @@ sudo lvextend -L +<AMOUNT>G /dev/<lvm_partition_path>
 ```
 
 And then use `resize2fs` to use the space!
+
+***
+
+For a quick and easy version, to add all of the available space to an lvm partition and resize in 1 command (assuming the lvm partition name, replace like above if not an ubuntu host):
+```bash
+sudo lvextend -r -l +100%FREE /dev/mapper/ubuntu--vg-ubuntu--lv
+```
